@@ -30,23 +30,6 @@ export default function Contact() {
               Hurlingham Plaza, 4th floor, Argwings Kodhek Road<br />
               P.O. Box 21202-00505, Nairobi, Kenya
             </p>
-            <p>
-              An older listing gives a different address — Suite P4, Nine
-              Planets Apartments, Kabarnet Road, off Ngong Road — so the current
-              office should be confirmed with the Forum before visiting.
-            </p>
-            <p>
-              No phone number is published on this site: the two numbers in
-              public sources conflict, and the newer one is printed without a
-              country code. Please use email until the Forum confirms a current
-              number.
-            </p>
-            <p>
-              Usalama Reforms Forum is a civil society organisation working on
-              security sector governance and reform. It is not the government&apos;s
-              Jukwaa la Usalama county forums initiative, and it is not
-              Usalama Africa (ACSGRE) — a separate organisation.
-            </p>
           </div>
           <form className="form card" onSubmit={(e) => { e.preventDefault(); window.location.href = mailto; }}>
             <h3 style={{ marginTop: 0 }}>Send a message</h3>

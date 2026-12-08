@@ -7,11 +7,11 @@ import { ChevronDownIcon, CloseIcon, MenuIcon } from "./icons";
 type MenuId = "about" | "programmes" | "research" | null;
 
 const aboutLinks = [
-  { href: "/about#who-we-are", title: "Who we are", desc: "A Nairobi-based public policy and research organisation" },
-  { href: "/about#our-history", title: "Our history", desc: "From the 2008 coalition to today" },
-  { href: "/about#vision-mission-values", title: "Vision, mission & values", desc: "What guides the Forum's work" },
-  { href: "/about#leadership", title: "Leadership", desc: "National Coordinator and the team" },
-  { href: "/about#what-we-are-not", title: "What we are not", desc: "Clearing up common confusions" },
+  { href: "/about/who-we-are", title: "Who we are", desc: "A Nairobi-based public policy and research organisation" },
+  { href: "/about/history", title: "Our history", desc: "From the 2008 coalition to today" },
+  { href: "/about/vision-mission-values", title: "Vision, mission & values", desc: "What guides the Forum's work" },
+  { href: "/about/leadership", title: "Leadership", desc: "National Coordinator and the team" },
+  { href: "/about/what-we-are-not", title: "What we are not", desc: "Clearing up common confusions" },
 ];
 
 const programmeLinks = [
