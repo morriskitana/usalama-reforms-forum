@@ -15,8 +15,7 @@ export default function Leadership() {
         <div className="wrap">
           <p>
             <strong>Caleb Wanga — National Coordinator.</strong> That is the
-            title the organisation itself uses: ICoCA profiles in 2020 and 2023
-            name him National Coordinator, and he signed the Forum&apos;s most
+            title the organisation itself uses. He signed the Forum&apos;s most
             recent public report, the Voluntary Principles annual report for
             2025, submitted on 10 April 2026. He was also listed as National
             Coordinator for a speaker event on 11 April 2026.

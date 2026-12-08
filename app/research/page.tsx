@@ -48,7 +48,7 @@ const items: {
   {
     year: "2016",
     title: "“Strengthening Institutional Engagement and Countering Violent Extremism in Kenya — Pilot Project” (report)",
-    body: "Report on the January–August 2016 pilot in Eastleigh, Garissa town and Kondele. Its launch and a round table with development partners were noted by the National Crime Research Centre on 31 March 2016.",
+    body: "Report on the January–August 2016 pilot in Eastleigh, Garissa town and Kondele. Its launch and a round table with development partners were held on 31 March 2016, with the National Crime Research Centre participating.",
   },
   {
     year: "2019",
