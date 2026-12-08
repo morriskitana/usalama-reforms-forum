@@ -9,9 +9,10 @@ export function SiteHeader() {
         </Link>
         <nav className="nav" aria-label="Main navigation">
           <Link href="/about">About</Link>
-          <Link href="/focus-areas">Focus areas</Link>
-          <Link href="/community-safety">Community safety</Link>
-          <Link href="/research">Research</Link>
+          <Link href="/programmes">Programmes</Link>
+          <Link href="/partners">Partners</Link>
+          <Link href="/research">Publications</Link>
+          <Link href="/news">News</Link>
           <Link href="/contact" className="cta">Contact us</Link>
         </nav>
       </div>
@@ -35,9 +36,11 @@ export function SiteFooter() {
         <div>
           <h4>Explore</h4>
           <p><Link href="/about">About Usalama</Link></p>
-          <p><Link href="/focus-areas">Focus areas</Link></p>
-          <p><Link href="/research">Research &amp; publications</Link></p>
-          <p><Link href="/community-safety">Community Safety Model</Link></p>
+          <p><Link href="/programmes">Programmes</Link></p>
+          <p><Link href="/partners">Partners, funders &amp; memberships</Link></p>
+          <p><Link href="/research">Publications &amp; research</Link></p>
+          <p><Link href="/news">News &amp; insights</Link></p>
+          <p><Link href="/contact">Contact us</Link></p>
         </div>
         <div>
           <h4>Frameworks</h4>
@@ -51,7 +54,7 @@ export function SiteFooter() {
       <div className="footer-bottom">
         <div className="wrap">
           <span>© {new Date().getFullYear()} Usalama Reforms Forum. All rights reserved.</span>
-          <span>Content drawn from public profiles — see About page sources.</span>
+          <span>Draft rebuild — see About page sources.</span>
         </div>
       </div>
     </footer>

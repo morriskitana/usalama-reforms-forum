@@ -26,10 +26,20 @@ export default function Contact() {
             <p><strong>Email:</strong> <a href="mailto:info@usalamaforum.org">info@usalamaforum.org</a></p>
             <p><strong>Location:</strong> Nairobi, Kenya</p>
             <p>
-              Public directories have listed different office addresses for
-              Usalama over the years, so this site does not publish a street
-              address as current — please use email until the Forum confirms
-              its present office.
+              <strong>Office (most recent public listing, 2023):</strong><br />
+              Hurlingham Plaza, 4th floor, Argwings Kodhek Road<br />
+              P.O. Box 21202-00505, Nairobi, Kenya
+            </p>
+            <p>
+              An older listing gives a different address — Suite P4, Nine
+              Planets Apartments, Kabarnet Road, off Ngong Road — so the current
+              office should be confirmed with the Forum before visiting.
+            </p>
+            <p>
+              No phone number is published on this site: the two numbers in
+              public sources conflict, and the newer one is printed without a
+              country code. Please use email until the Forum confirms a current
+              number.
             </p>
             <p>
               Usalama Reforms Forum is a civil society organisation working on
