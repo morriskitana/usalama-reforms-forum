@@ -315,7 +315,6 @@ export function SiteFooter() {
       <div className="footer-bottom">
         <div className="wrap">
           <span>© {new Date().getFullYear()} Usalama Reforms Forum. All rights reserved.</span>
-          <span>Content drawn from public profiles — see About page sources.</span>
         </div>
       </div>
     </footer>
