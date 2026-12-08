@@ -228,3 +228,21 @@ export function SlashIcon({ className }: IconProps) {
     </Base>
   );
 }
+
+export function HomeIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M3 11l9-8 9 8" />
+      <path d="M5 9.5V21h5v-6h4v6h5V9.5" />
+    </Base>
+  );
+}
+
+export function MailIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="M3 7.5l9 6 9-6" />
+    </Base>
+  );
+}

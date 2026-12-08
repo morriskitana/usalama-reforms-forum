@@ -2,32 +2,53 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
-import { ChevronDownIcon, CloseIcon, MenuIcon } from "./icons";
+import { useEffect, useRef, useState, type ComponentType } from "react";
+import {
+  ChartIcon,
+  ChevronDownIcon,
+  ClockIcon,
+  CloseIcon,
+  DocumentIcon,
+  EyeIcon,
+  HeartIcon,
+  HomeIcon,
+  LayersIcon,
+  MailIcon,
+  MenuIcon,
+  NewsIcon,
+  PeopleIcon,
+  PickIcon,
+  ScaleIcon,
+  ShieldIcon,
+  SlashIcon,
+  TargetIcon,
+} from "./icons";
+
+type NavIcon = ComponentType<{ className?: string }>;
 
 type MenuId = "about" | "programmes" | "research" | null;
 
 const aboutLinks = [
-  { href: "/about/who-we-are", title: "Who we are", desc: "A Nairobi-based public policy and research organisation" },
-  { href: "/about/history", title: "Our history", desc: "From the 2008 coalition to today" },
-  { href: "/about/vision-mission-values", title: "Vision, mission & values", desc: "What guides the Forum's work" },
-  { href: "/about/leadership", title: "Leadership", desc: "National Coordinator and the team" },
-  { href: "/about/what-we-are-not", title: "What we are not", desc: "Clearing up common confusions" },
+  { href: "/about/who-we-are", title: "Who we are", desc: "A Nairobi-based public policy and research organisation", Icon: PeopleIcon },
+  { href: "/about/history", title: "Our history", desc: "From the 2008 coalition to today", Icon: ClockIcon },
+  { href: "/about/vision-mission-values", title: "Vision, mission & values", desc: "What guides the Forum's work", Icon: TargetIcon },
+  { href: "/about/leadership", title: "Leadership", desc: "National Coordinator and the team", Icon: ShieldIcon },
+  { href: "/about/what-we-are-not", title: "What we are not", desc: "Clearing up common confusions", Icon: SlashIcon },
 ];
 
 const programmeLinks = [
-  { href: "/programmes/police-reform", title: "Police reform & accountability", desc: "Constitutional input, legislation and the 2012–2015 programme" },
-  { href: "/programmes/private-security", title: "Private security governance", desc: "Baseline Study 2019, the 2022 guide and the 2023 round table" },
-  { href: "/programmes/community-safety", title: "Community safety", desc: "The Community Safety Model and its forums" },
-  { href: "/programmes/countering-violent-extremism", title: "Countering violent extremism", desc: "The 2016 pilot in Eastleigh, Garissa and Kondele" },
-  { href: "/programmes/extractive-sectors", title: "Human rights in extractive sectors", desc: "Voluntary Principles work in western Kenya, the coast and Migori" },
-  { href: "/programmes/crime-research", title: "Crime research & surveys", desc: "Police stations, reform and organised crime" },
+  { href: "/programmes/police-reform", title: "Police reform & accountability", desc: "Constitutional input, legislation and the 2012–2015 programme", Icon: ShieldIcon },
+  { href: "/programmes/private-security", title: "Private security governance", desc: "Baseline Study 2019, the 2022 guide and the 2023 round table", Icon: ScaleIcon },
+  { href: "/programmes/community-safety", title: "Community safety", desc: "The Community Safety Model and its forums", Icon: PeopleIcon },
+  { href: "/programmes/countering-violent-extremism", title: "Countering violent extremism", desc: "The 2016 pilot in Eastleigh, Garissa and Kondele", Icon: EyeIcon },
+  { href: "/programmes/extractive-sectors", title: "Human rights in extractive sectors", desc: "Voluntary Principles work in western Kenya, the coast and Migori", Icon: PickIcon },
+  { href: "/programmes/crime-research", title: "Crime research & surveys", desc: "Police stations, reform and organised crime", Icon: ChartIcon },
 ];
 
 const researchLinks = [
-  { href: "/research", title: "Publications & research", desc: "Reports, studies and briefs, 2012–2026" },
-  { href: "/research#latest-reports", title: "Latest reports", desc: "The most recent publications" },
-  { href: "/news", title: "News & insights", desc: "Dated public mentions of the Forum" },
+  { href: "/research", title: "Publications & research", desc: "Reports, studies and briefs, 2012–2026", Icon: DocumentIcon },
+  { href: "/research#latest-reports", title: "Latest reports", desc: "The most recent publications", Icon: ClockIcon },
+  { href: "/news", title: "News & insights", desc: "Dated public mentions of the Forum", Icon: NewsIcon },
 ];
 
 export function SiteHeader() {
@@ -102,7 +123,7 @@ export function SiteHeader() {
     }
   };
 
-  const menuButton = (id: Exclude<MenuId, null>, label: string, href: string, active: boolean) => (
+  const menuButton = (id: Exclude<MenuId, null>, label: string, href: string, active: boolean, Icon: NavIcon) => (
     <div
       className="nav-item"
       onMouseEnter={() => setOpenMenu(id)}
@@ -110,6 +131,7 @@ export function SiteHeader() {
     >
       <div className="nav-top">
         <Link href={href} className={`nav-top-link${active ? " active" : ""}`} onClick={() => setOpenMenu(null)}>
+          <Icon className="nav-icon-svg" />
           {label}
         </Link>
         <button
@@ -128,8 +150,11 @@ export function SiteHeader() {
         <div className="dropdown" onKeyDown={onPanelKeyDown}>
           {(id === "about" ? aboutLinks : researchLinks).map((l) => (
             <Link href={l.href} key={l.href} className="dropdown-link" onClick={() => setOpenMenu(null)}>
-              <span className="dropdown-title">{l.title}</span>
-              <span className="dropdown-desc">{l.desc}</span>
+              <span className="menu-icon"><l.Icon className="menu-icon-svg" /></span>
+              <span>
+                <span className="dropdown-title">{l.title}</span>
+                <span className="dropdown-desc">{l.desc}</span>
+              </span>
             </Link>
           ))}
         </div>
@@ -152,8 +177,8 @@ export function SiteHeader() {
 
         <div className="nav-wrap" ref={navRef}>
           <nav className="nav" aria-label="Main navigation">
-            <Link href="/" className={section === "home" ? "active" : ""}>Home</Link>
-            {menuButton("about", "About", "/about", section === "about")}
+            <Link href="/" className={section === "home" ? "active" : ""}><HomeIcon className="nav-icon-svg" />Home</Link>
+            {menuButton("about", "About", "/about", section === "about", PeopleIcon)}
 
             <div
               className="nav-item"
@@ -162,6 +187,7 @@ export function SiteHeader() {
             >
               <div className="nav-top">
                 <Link href="/programmes" className={`nav-top-link${section === "programmes" ? " active" : ""}`} onClick={() => setOpenMenu(null)}>
+                  <LayersIcon className="nav-icon-svg" />
                   Programmes
                 </Link>
                 <button
@@ -182,8 +208,11 @@ export function SiteHeader() {
                     <div className="mega-grid">
                       {programmeLinks.map((l) => (
                         <Link href={l.href} key={l.href} className="mega-link" onClick={() => setOpenMenu(null)}>
-                          <span className="dropdown-title">{l.title}</span>
-                          <span className="dropdown-desc">{l.desc}</span>
+                          <span className="menu-icon"><l.Icon className="menu-icon-svg" /></span>
+                          <span>
+                            <span className="dropdown-title">{l.title}</span>
+                            <span className="dropdown-desc">{l.desc}</span>
+                          </span>
                         </Link>
                       ))}
                     </div>
@@ -206,11 +235,11 @@ export function SiteHeader() {
               )}
             </div>
 
-            {menuButton("research", "Research", "/research", section === "research")}
+            {menuButton("research", "Research", "/research", section === "research", DocumentIcon)}
 
-            <Link href="/partners" className={section === "partners" ? "active" : ""}>Partners</Link>
-            <Link href="/news" className={section === "news" ? "active" : ""}>News</Link>
-            <Link href="/contact" className={section === "contact" ? "cta active" : "cta"}>Contact us</Link>
+            <Link href="/partners" className={section === "partners" ? "active" : ""}><HeartIcon className="nav-icon-svg" />Partners</Link>
+            <Link href="/news" className={section === "news" ? "active" : ""}><NewsIcon className="nav-icon-svg" />News</Link>
+            <Link href="/contact" className={section === "contact" ? "cta active" : "cta"}><MailIcon className="nav-icon-svg" />Contact us</Link>
           </nav>
 
           <button
@@ -229,7 +258,7 @@ export function SiteHeader() {
       {mobileOpen && (
         <div className="mobile-menu" id="mobile-menu">
           <nav aria-label="Mobile navigation">
-            <Link href="/" className={`mobile-link${section === "home" ? " active" : ""}`} onClick={() => setMobileOpen(false)}>Home</Link>
+            <Link href="/" className={`mobile-link${section === "home" ? " active" : ""}`} onClick={() => setMobileOpen(false)}><HomeIcon className="nav-icon-svg" />Home</Link>
             <MobileSection
               id="about"
               label="About"
@@ -238,6 +267,7 @@ export function SiteHeader() {
               open={mobileSection === "about"}
               onToggle={() => setMobileSection((c) => (c === "about" ? null : "about"))}
               links={aboutLinks}
+              icon={PeopleIcon}
               onNavigate={() => setMobileOpen(false)}
             />
             <MobileSection
@@ -248,6 +278,7 @@ export function SiteHeader() {
               open={mobileSection === "programmes"}
               onToggle={() => setMobileSection((c) => (c === "programmes" ? null : "programmes"))}
               links={programmeLinks}
+              icon={LayersIcon}
               onNavigate={() => setMobileOpen(false)}
             />
             <MobileSection
@@ -258,11 +289,12 @@ export function SiteHeader() {
               open={mobileSection === "research"}
               onToggle={() => setMobileSection((c) => (c === "research" ? null : "research"))}
               links={researchLinks}
+              icon={DocumentIcon}
               onNavigate={() => setMobileOpen(false)}
             />
-            <Link href="/partners" className={`mobile-link${section === "partners" ? " active" : ""}`} onClick={() => setMobileOpen(false)}>Partners</Link>
-            <Link href="/news" className={`mobile-link${section === "news" ? " active" : ""}`} onClick={() => setMobileOpen(false)}>News</Link>
-            <Link href="/contact" className={`mobile-link mobile-cta${section === "contact" ? " active" : ""}`} onClick={() => setMobileOpen(false)}>Contact us</Link>
+            <Link href="/partners" className={`mobile-link${section === "partners" ? " active" : ""}`} onClick={() => setMobileOpen(false)}><HeartIcon className="nav-icon-svg" />Partners</Link>
+            <Link href="/news" className={`mobile-link${section === "news" ? " active" : ""}`} onClick={() => setMobileOpen(false)}><NewsIcon className="nav-icon-svg" />News</Link>
+            <Link href="/contact" className={`mobile-link mobile-cta${section === "contact" ? " active" : ""}`} onClick={() => setMobileOpen(false)}><MailIcon className="nav-icon-svg" />Contact us</Link>
           </nav>
         </div>
       )}
@@ -277,6 +309,7 @@ function MobileSection({
   open,
   onToggle,
   links,
+  icon: Icon,
   onNavigate,
 }: {
   id: string;
@@ -285,13 +318,14 @@ function MobileSection({
   active: boolean;
   open: boolean;
   onToggle: () => void;
-  links: { href: string; title: string; desc: string }[];
+  links: { href: string; title: string; desc: string; Icon: NavIcon }[];
+  icon: NavIcon;
   onNavigate: () => void;
 }) {
   return (
     <div className="mobile-section">
       <div className="mobile-section-head">
-        <Link href={href} className={`mobile-link${active ? " active" : ""}`} onClick={onNavigate}>{label}</Link>
+        <Link href={href} className={`mobile-link${active ? " active" : ""}`} onClick={onNavigate}><Icon className="nav-icon-svg" />{label}</Link>
         <button
           type="button"
           className="mobile-accordion-btn"
@@ -306,6 +340,7 @@ function MobileSection({
         <div className="mobile-submenu">
           {links.map((l) => (
             <Link href={l.href} key={l.href} className="mobile-sub-link" onClick={onNavigate}>
+              <l.Icon className="nav-icon-svg" />
               {l.title}
             </Link>
           ))}

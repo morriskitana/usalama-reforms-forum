@@ -242,3 +242,13 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
 - Stats strip numbers count up from 0 once when scrolled into view
   (`components/StatCounter.tsx`, 1.6s ease-out, IntersectionObserver).
   Reduced motion = static final values; no-JS = final values.
+
+## Menu icons (2026-12-08)
+
+- Every menu item carries a small stroke icon (same authored set as the
+  programme cards, plus Home and Mail icons). Top-level: Home, About
+  (people), Programmes (layers), Research (document), Partners (heart),
+  News (news), Contact (mail). Dropdown and mega-menu items reuse the
+  programme-card icons where they match (shield, scale, people, eye,
+  pick, chart). Icons sit left of the label; dropdown/mega icons are
+  green-dark 20px, top-level 17px. Mobile menu uses the same icons.
