@@ -1,41 +1,78 @@
 import Link from "next/link";
+import HeroSlider from "../components/HeroSlider";
+import {
+  ChartIcon,
+  EyeIcon,
+  PeopleIcon,
+  PickIcon,
+  ScaleIcon,
+  ShieldIcon,
+} from "../components/icons";
 
 const programmes = [
-  { href: "/programmes/police-reform", title: "Police reform & accountability", body: "Constitutional input, submissions on policing legislation, and the 2012–2015 Saferworld programme — the Forum's founding work." },
-  { href: "/programmes/private-security", title: "Private security governance", body: "From the 2019 Baseline Study to the 2022 civil society guide and the 2023 round table on international frameworks." },
-  { href: "/programmes/community-safety", title: "Community safety", body: "The Community Safety Model: people-centred policing through Community Safety Forums in counties across Kenya." },
-  { href: "/programmes/countering-violent-extremism", title: "Countering violent extremism", body: "A 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience and an early-warning platform." },
-  { href: "/programmes/extractive-sectors", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies in western Kenya, the coast and Migori." },
-  { href: "/programmes/crime-research", title: "Crime research & surveys", body: "Studies of police stations, the state of police reform, organised crime, and community perceptions of safety." },
+  { href: "/programmes/police-reform", title: "Police reform & accountability", body: "Constitutional input, submissions on policing legislation, and the 2012–2015 Saferworld programme — the Forum's founding work.", Icon: ShieldIcon },
+  { href: "/programmes/private-security", title: "Private security governance", body: "From the 2019 Baseline Study to the 2022 civil society guide and the 2023 round table on international frameworks.", Icon: ScaleIcon },
+  { href: "/programmes/community-safety", title: "Community safety", body: "The Community Safety Model: people-centred policing through Community Safety Forums in counties across Kenya.", Icon: PeopleIcon },
+  { href: "/programmes/countering-violent-extremism", title: "Countering violent extremism", body: "A 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience and an early-warning platform.", Icon: EyeIcon },
+  { href: "/programmes/extractive-sectors", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies in western Kenya, the coast and Migori.", Icon: PickIcon },
+  { href: "/programmes/crime-research", title: "Crime research & surveys", body: "Studies of police stations, the state of police reform, organised crime, and community perceptions of safety.", Icon: ChartIcon },
+];
+
+const stats = [
+  { value: "2008", label: "Founded as a coalition" },
+  { value: "2016", label: "Registered as an organisation" },
+  { value: "13", label: "Community Safety Forums established" },
+  { value: "6", label: "Programme strands" },
+  { value: "12", label: "Publications & reports listed" },
 ];
 
 export default function Home() {
   return (
     <>
-      <section className="hero">
-        <div className="wrap hero-inner">
-          <span className="eyebrow">Kenya · East Africa · Est. 2008</span>
-          <h1>Democratic policing for Kenya: our security, our agenda.</h1>
-          <p className="lede">
-            Usalama Reforms Forum brings citizens, civil society and security
-            institutions together so that security agencies serve the people —
-            and are accountable to them.
-          </p>
-          <div className="btn-row">
-            <Link href="/about" className="btn btn-primary">Who we are</Link>
-            <Link href="/programmes" className="btn btn-ghost">What we work on</Link>
-          </div>
-          <div className="hero-meta">
-            <div><strong>2008</strong>Founded as a coalition</div>
-            <div><strong>2016</strong>Registered as an organisation</div>
-            <div><strong>Nairobi</strong>Based in Kenya, working regionally</div>
-          </div>
+      <HeroSlider />
+
+      <section className="stats-strip" aria-label="Usalama Reforms Forum at a glance">
+        <div className="wrap stats-inner">
+          {stats.map((s) => (
+            <div className="stat" key={s.label}>
+              <strong>{s.value}</strong>
+              <span>{s.label}</span>
+            </div>
+          ))}
         </div>
       </section>
 
       <section className="section">
         <div className="wrap">
-          <div className="quote">
+          <div className="grid-2">
+            <div className="card card-feature">
+              <h2>Who we are</h2>
+              <p>
+                Usalama Reforms Forum is a Nairobi-based public policy and
+                research organisation working on security sector governance
+                and reform in Kenya and East Africa. Founded in 2008 as a
+                coalition of civil society organisations, it consolidates
+                civil society engagement in reform — and is not a security
+                provider or a government agency.
+              </p>
+              <p style={{ marginTop: 12 }}>
+                <Link href="/about" className="more">More about us →</Link>
+              </p>
+            </div>
+            <div className="card card-feature">
+              <h2>What we do</h2>
+              <p>
+                Research, policy submissions, community safety forums and
+                advocacy — across police reform, private security governance,
+                community safety, countering violent extremism, human rights
+                in extractive sectors, and crime research.
+              </p>
+              <p style={{ marginTop: 12 }}>
+                <Link href="/programmes" className="more">See our programmes →</Link>
+              </p>
+            </div>
+          </div>
+          <div className="quote" style={{ marginTop: 20 }}>
             <p>“Reformed Kenyan security agencies serve the people and are accountable to them.”</p>
             <cite>— Vision of Usalama Reforms Forum</cite>
           </div>
@@ -53,6 +90,7 @@ export default function Home() {
           <div className="grid-3">
             {programmes.map((p) => (
               <Link href={p.href} className="card card-link" key={p.href}>
+                <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
                 <h3>{p.title}</h3>
                 <p>{p.body}</p>
                 <span className="more">Read more →</span>
@@ -72,18 +110,22 @@ export default function Home() {
           </p>
           <div className="grid-2">
             <div className="card">
+              <span className="card-icon"><PeopleIcon className="card-icon-svg" /></span>
               <h3>With communities</h3>
               <p>Community policing programmes, community safety forums and engagement with police stations, community organisations and special interest groups.</p>
             </div>
             <div className="card">
+              <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
               <h3>With institutions</h3>
               <p>Engagement with the National Police Service, the National Police Service Commission, the Independent Policing Oversight Authority, the Internal Affairs Unit and other oversight and policy actors.</p>
             </div>
             <div className="card">
+              <span className="card-icon"><ScaleIcon className="card-icon-svg" /></span>
               <h3>With the private security sector</h3>
               <p>Training, awareness and monitoring around international standards, and harmonising the training curriculum for Kenya&apos;s private security industry.</p>
             </div>
             <div className="card">
+              <span className="card-icon"><ChartIcon className="card-icon-svg" /></span>
               <h3>With evidence</h3>
               <p>Research that feeds policy — from submissions on policing legislation to studies on the capacity of police stations to provide services.</p>
             </div>
@@ -177,13 +219,27 @@ export default function Home() {
             <Link href="/news" className="btn btn-primary">All news &amp; insights</Link>
             <Link href="/contact" className="btn" style={{ border: "1px solid var(--line)" }}>Get in touch</Link>
           </div>
-          <div className="source-note">
-            This site is a draft rebuild, built from public sources. The Forum
-            should confirm its current leadership, programmes and contact details
-            before a public launch. See the About page for sources.
+        </div>
+      </section>
+
+      <section className="cta-band">
+        <div className="wrap cta-inner">
+          <h2>Security reform works when citizens are part of it.</h2>
+          <p>Explore the Forum&apos;s programmes and publications, or get in touch about working together.</p>
+          <div className="btn-row">
+            <Link href="/programmes" className="btn btn-primary">Explore programmes</Link>
+            <Link href="/contact" className="btn btn-ghost">Get in touch</Link>
           </div>
         </div>
       </section>
+
+      <div className="wrap">
+        <div className="source-note">
+          This site is a draft rebuild, built from public sources. The Forum
+          should confirm its current leadership, programmes and contact details
+          before a public launch. See the About page for sources.
+        </div>
+      </div>
     </>
   );
 }

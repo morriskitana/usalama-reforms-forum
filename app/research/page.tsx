@@ -110,7 +110,7 @@ export default function Research() {
       </section>
       <section className="section">
         <div className="wrap">
-          <ul className="pub-list">
+          <ul className="pub-list" id="latest-reports">
             {items.map((i) => (
               <li key={i.title}>
                 <div className="pub-meta">{i.year}</div>
