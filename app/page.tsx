@@ -171,42 +171,56 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-alt">
+      <section className="section section-alt" id="research-hub">
         <div className="wrap">
-          <h2>Latest publications</h2>
+          <h2>Research, Surveys &amp; Legislative Submissions</h2>
           <p className="section-intro">
-            Reports and studies from the Forum&apos;s work, hosted by the
-            organisations that published them.
+            Evidence that feeds policy — reports, studies and briefs from the
+            Forum&apos;s work. <Link href="/research">Browse the full library →</Link>
           </p>
-          <ul className="pub-list">
-            <li>
-              <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
-              <div>
-              <div className="pub-meta">2025 · Voluntary Principles Initiative</div>
-              <h3>Annual Report to the Voluntary Principles on Security and Human Rights Initiative — 2025</h3>
-              <p>Community engagement in resource-rich regions, capacity building for security actors, and advocacy on violations from mining sites in western Kenya.</p>
-              <p style={{ marginTop: 10 }}><a href="https://www.voluntaryprinciples.org/wp-content/uploads/2026/07/Usalama-Reformsn-Forum-Annual-Report-2025.pdf" target="_blank" rel="noreferrer">Read the report (PDF) →</a></p>
+          <div className="spotlight-grid">
+            <div className="spotlight-card">
+              <span className="spotlight-badge">Annual Report · VPI</span>
+              <h3>Usalama Reforms Forum Annual Report to the Voluntary Principles Initiative</h3>
+              <p>
+                Key insights on community dialogues, digital human rights
+                reporting, and responsible security practices across extractive
+                zones in Kenya and East Africa. Submitted 10 April 2026,
+                reporting period 2025.
+              </p>
+              <div className="btn-row">
+                <a className="btn btn-primary" href="https://www.voluntaryprinciples.org/wp-content/uploads/2026/07/Usalama-Reformsn-Forum-Annual-Report-2025.pdf" target="_blank" rel="noreferrer">Download PDF</a>
+                <Link href="/research" className="btn btn-ghost">Read summary</Link>
               </div>
-            </li>
-            <li>
-              <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
-              <div>
-              <div className="pub-meta">March 2022 · Usalama, DCAF &amp; Private Security Governance Observatory</div>
-              <h3>Private security governance challenges and the relevance of international norms and best practices: a guide for civil society and media, Kenya</h3>
-              <p>A 76-page guide for civil society and media on private security governance, with an accompanying online course.</p>
-              <p style={{ marginTop: 10 }}><a href="https://www.privatesecurityobservatory.org/media/pdf/baseline-studies/2022-03-private-security-governance-challenges-kenya.pdf" target="_blank" rel="noreferrer">Read the guide (PDF) →</a></p>
-              </div>
-            </li>
-            <li>
-              <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
-              <div>
-              <div className="pub-meta">2019 · Usalama Reforms Forum</div>
-              <h3>Baseline Study on the Private Security Industry in Kenya</h3>
-              <p>Challenges and implementation of the new regulatory framework — launched 15 May 2019 at Ngong Hills Hotel, Nairobi.</p>
-              <p style={{ marginTop: 10 }}><a href="https://www.privatesecurityobservatory.org/media/legacy/Baseline%20Study_Kenya.pdf" target="_blank" rel="noreferrer">Read the study (PDF) →</a></p>
-              </div>
-            </li>
-          </ul>
+            </div>
+            <ul className="pub-list spotlight-list">
+              <li>
+                <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
+                <div>
+                  <div className="pub-meta">March 2022 · Guide</div>
+                  <h3>Private security governance challenges and the relevance of international norms and best practices: a guide for civil society and media, Kenya</h3>
+                  <p><a href="https://www.privatesecurityobservatory.org/media/pdf/baseline-studies/2022-03-private-security-governance-challenges-kenya.pdf" target="_blank" rel="noreferrer">Download PDF →</a></p>
+                </div>
+              </li>
+              <li>
+                <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
+                <div>
+                  <div className="pub-meta">2019 · Baseline study</div>
+                  <h3>Baseline Study on the Private Security Industry in Kenya</h3>
+                  <p>Challenges and implementation of the new regulatory framework — launched 15 May 2019 at Ngong Hills Hotel, Nairobi.</p>
+                  <p style={{ marginTop: 10 }}><a href="https://www.privatesecurityobservatory.org/media/legacy/Baseline%20Study_Kenya.pdf" target="_blank" rel="noreferrer">Download PDF →</a></p>
+                </div>
+              </li>
+              <li>
+                <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
+                <div>
+                  <div className="pub-meta">2014 · Research report</div>
+                  <h3>“Communities and their Police Station”</h3>
+                  <p>Study commissioned in 2012 with the National Police Service, on the state of police stations and the criminal justice system in Kenya. No public copy of the report was found.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
           <div className="btn-row" style={{ marginTop: 28 }}>
             <Link href="/research" className="btn btn-primary">All publications</Link>
           </div>
@@ -245,10 +259,10 @@ export default function Home() {
 
       <section className="section section-alt">
         <div className="wrap">
-          <h2>In the news</h2>
+          <h2>Latest Advocacy, Dialogues &amp; Statements</h2>
           <p className="section-intro">
             Public mentions of the Forum — press commentary and coalition
-            statements, not the Forum&apos;s own blog.
+            statements, not the Forum&apos;s own blog. <Link href="/news">All updates →</Link>
           </p>
           <ul className="news-list">
             <li>
@@ -279,7 +293,7 @@ export default function Home() {
             </li>
           </ul>
           <div className="btn-row" style={{ marginTop: 28 }}>
-            <Link href="/news" className="btn btn-primary">All news &amp; insights</Link>
+            <Link href="/news" className="btn btn-primary">All updates</Link>
             <Link href="/contact" className="btn" style={{ border: "1px solid var(--line)" }}>Get in touch</Link>
           </div>
         </div>
