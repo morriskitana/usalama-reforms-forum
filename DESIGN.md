@@ -334,3 +334,18 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
   pointer was heading for vanished mid-flight, so the click missed.
   The pending switch is cancelled when the pointer enters the open
   panel, leaves the header, scrolls, or uses the chevron.
+
+## Mobile menu positioning (2026-12-08)
+
+- The mobile menu must be `position: absolute; top: 100%` inside the
+  header (like the mega menu), with `height: calc(100dvh - 100%)`
+  (vh fallback first). NEVER `position: fixed; top: 81px` — the
+  header is ~136px tall on phones (utility bar + 72px logo), so the
+  fixed 81px top left a 54px strip: all links trapped in a tiny
+  scrollable slit and the panel covering the hamburger, so the X
+  could not be tapped. Worse, the header's `headerIn` entrance
+  animation (fill `both`) leaves a computed identity transform on
+  the header forever, which makes the header the containing block
+  for fixed descendants — so `bottom: 0` resolved against the header,
+  not the viewport. `headerIn` is now opacity-only, so the header
+  never retains a transform.
