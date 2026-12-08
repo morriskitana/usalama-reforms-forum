@@ -26,9 +26,9 @@ export default function Contact() {
             <p><strong>Email:</strong> <a href="mailto:info@usalamaforum.org">info@usalamaforum.org</a></p>
             <p><strong>Location:</strong> Nairobi, Kenya</p>
             <p>
-              <strong>Office (most recent public listing, 2023):</strong><br />
-              Hurlingham Plaza, 4th floor, Argwings Kodhek Road<br />
-              P.O. Box 21202-00505, Nairobi, Kenya
+              <strong>Office:</strong><br />
+              330 Diani Road (off Ole Odume Road)<br />
+              Kilimani, Nairobi, Kenya
             </p>
           </div>
           <form className="form card" onSubmit={(e) => { e.preventDefault(); window.location.href = mailto; }}>
