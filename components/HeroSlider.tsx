@@ -1,14 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowLeftIcon, ArrowRightIcon, PauseIcon, PlayIcon } from "./icons";
+import { useCallback, useState, type KeyboardEvent } from "react";
+import { ArrowLeftIcon, ArrowRightIcon } from "./icons";
 
 // Slider images: a mix of the Forum's own event photographs
 // (public/images/real/*.jpg, supplied by the Forum) and generated
 // stand-in photographs (public/images/slide-*.jpg). Each slide keeps a
 // navy gradient behind the photo, so the slide stays readable even if
 // an image file is missing.
+//
+// Manual slider: no auto-advance, no crossfade, no entrance animation
+// and no zoom — slides switch instantly on arrows, dots or ←/→ keys.
 const slides = [
   {
     image: "/images/slide-1.jpg",
@@ -62,29 +65,15 @@ const slides = [
 
 export default function HeroSlider() {
   const [index, setIndex] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
-  const [hovering, setHovering] = useState(false);
-  const regionRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    setReducedMotion(mq.matches);
-    const onChange = (e: MediaQueryListEvent) => setReducedMotion(e.matches);
-    mq.addEventListener("change", onChange);
-    return () => mq.removeEventListener("change", onChange);
-  }, []);
 
   const go = useCallback((next: number) => {
     setIndex(((next % slides.length) + slides.length) % slides.length);
   }, []);
 
-  // Auto-advance every 6s; paused on hover/focus, by the pause button, or under reduced motion.
-  useEffect(() => {
-    if (paused || hovering || reducedMotion) return;
-    const t = window.setInterval(() => setIndex((i) => (i + 1) % slides.length), 6000);
-    return () => window.clearInterval(t);
-  }, [paused, hovering, reducedMotion]);
+  const onKeyDown = (e: KeyboardEvent<HTMLElement>) => {
+    if (e.key === "ArrowLeft") go(index - 1);
+    if (e.key === "ArrowRight") go(index + 1);
+  };
 
   return (
     <section
@@ -92,11 +81,7 @@ export default function HeroSlider() {
       role="region"
       aria-roledescription="carousel"
       aria-label="Featured work"
-      ref={regionRef}
-      onMouseEnter={() => setHovering(true)}
-      onMouseLeave={() => setHovering(false)}
-      onFocus={() => setHovering(true)}
-      onBlur={() => setHovering(false)}
+      onKeyDown={onKeyDown}
     >
       {slides.map((s, i) => (
         <div
@@ -153,15 +138,9 @@ export default function HeroSlider() {
             />
           ))}
         </div>
-        <button
-          type="button"
-          className="slider-arrow"
-          aria-label={paused ? "Play slideshow" : "Pause slideshow"}
-          aria-pressed={paused}
-          onClick={() => setPaused((p) => !p)}
-        >
-          {paused ? <PlayIcon className="slider-arrow-icon" /> : <PauseIcon className="slider-arrow-icon" />}
-        </button>
+        <span className="slider-count" aria-hidden="true">
+          {String(index + 1).padStart(2, "0")} / {String(slides.length).padStart(2, "0")}
+        </span>
         <button
           type="button"
           className="slider-arrow"

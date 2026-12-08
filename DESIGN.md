@@ -232,3 +232,13 @@ Focus areas, About overview, Who we are, Vision/Mission/Values;
 Community safety themes take tints only — their titles are already
 numbered 1.–4.). Partner logo cards stay white; ruled lists
 (Research, News) take the hero echo only.
+
+## Hero slider (manual) & stat counters (2026-12-08)
+
+- The hero slider is MANUAL: no auto-advance, no crossfade, no text
+  entrance animation, no zoom. Slides switch instantly on arrows, dots
+  or keyboard (←/→). Controls: square (2px) arrows, bar dots
+  (26×4px, active 40px green) and a "01 / 05" counter.
+- Stats strip numbers count up from 0 once when scrolled into view
+  (`components/StatCounter.tsx`, 1.6s ease-out, IntersectionObserver).
+  Reduced motion = static final values; no-JS = final values.

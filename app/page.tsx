@@ -1,5 +1,6 @@
 import Link from "next/link";
 import HeroSlider from "../components/HeroSlider";
+import StatCounter from "../components/StatCounter";
 import {
   ChartIcon,
   CompassIcon,
@@ -23,11 +24,11 @@ const programmes = [
 ];
 
 const stats = [
-  { value: "2008", label: "Founded as a coalition" },
-  { value: "2016", label: "Registered as an organisation" },
-  { value: "13", label: "Community Safety Forums established" },
-  { value: "6", label: "Programme strands" },
-  { value: "12", label: "Publications & reports listed" },
+  { value: 2008, label: "Founded as a coalition" },
+  { value: 2016, label: "Registered as an organisation" },
+  { value: 13, label: "Community Safety Forums established" },
+  { value: 6, label: "Programme strands" },
+  { value: 12, label: "Publications & reports listed" },
 ];
 
 const featuredPartners = [
@@ -49,10 +50,7 @@ export default function Home() {
       <section className="stats-strip" aria-label="Usalama Reforms Forum at a glance">
         <div className="wrap stats-inner">
           {stats.map((s) => (
-            <div className="stat" key={s.label}>
-              <strong>{s.value}</strong>
-              <span>{s.label}</span>
-            </div>
+            <StatCounter key={s.label} value={s.value} label={s.label} />
           ))}
         </div>
       </section>

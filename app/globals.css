@@ -268,11 +268,11 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
   position: absolute; inset: 0; min-height: 560px;
   background-size: cover; background-position: center; color: var(--paper-text);
   opacity: 0; visibility: hidden; z-index: 1;
-  transition: opacity 0.7s ease, visibility 0s linear 0.7s;
+  transition: none;
 }
 .slide.active {
   position: relative; opacity: 1; visibility: visible; z-index: 2;
-  transition: opacity 0.7s ease;
+  transition: none;
 }
 .slide-inner { padding: 96px 24px 110px; max-width: 820px; }
 .slide h1 { font-size: clamp(34px, 5.4vw, 58px); margin: 0 0 18px; text-shadow: 0 2px 18px rgba(0,0,0,0.35); }
@@ -282,14 +282,15 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
   display: flex; align-items: center; justify-content: center; gap: 14px;
 }
 .slider-arrow {
-  width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.5);
+  width: 44px; height: 44px; border-radius: 2px; border: 1px solid rgba(255,255,255,0.5);
   background: rgba(10,37,64,0.45); color: var(--paper-text); cursor: pointer; display: grid; place-items: center;
 }
 .slider-arrow:hover { background: rgba(10,37,64,0.75); }
 .slider-arrow-icon { width: 20px; height: 20px; }
 .slider-dots { display: flex; gap: 8px; }
-.slider-dot { width: 12px; height: 12px; border-radius: 999px; border: none; padding: 0; background: rgba(255,255,255,0.45); cursor: pointer; }
-.slider-dot.active { background: var(--paper-text); width: 28px; }
+.slider-dot { width: 26px; height: 4px; border-radius: 2px; border: none; padding: 0; background: rgba(255,255,255,0.45); cursor: pointer; }
+.slider-dot.active { background: var(--green); width: 40px; }
+.slider-count { font-size: 13px; letter-spacing: 0.14em; color: var(--paper-text); font-weight: 700; font-variant-numeric: tabular-nums; }
 
 /* ---------- Stats strip, cards, CTA band ---------- */
 .stats-strip { background: var(--navy); color: var(--paper-text); }
@@ -461,10 +462,6 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 
 /* Hero & page-hero entrance: eyebrow, headline, lede and buttons stagger in. */
 @keyframes heroIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
-.slide.active .eyebrow { animation: heroIn 0.6s ease both 0.05s; }
-.slide.active h1 { animation: heroIn 0.6s ease both 0.15s; }
-.slide.active .lede { animation: heroIn 0.6s ease both 0.28s; }
-.slide.active .btn-row { animation: heroIn 0.6s ease both 0.4s; }
 .page-hero-inner h1 { animation: heroIn 0.6s ease both 0.05s; }
 .page-hero-inner p { animation: heroIn 0.6s ease both 0.18s; }
 .hero-inner .eyebrow { animation: heroIn 0.6s ease both 0.05s; }
@@ -483,10 +480,8 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .pub-list li, .news-list li { transition: transform 0.2s ease; }
 .pub-list li:hover, .news-list li:hover { transform: translateX(4px); }
 
-/* Slider controls: dots grow smoothly, arrows lift on hover. */
-.slider-dot { transition: width 0.25s ease, background 0.25s ease; }
-.slider-arrow { transition: background 0.15s ease, transform 0.15s ease; }
-.slider-arrow:hover { transform: scale(1.08); }
+/* Slider controls: instant state changes, no motion. */
+.slider-arrow { transition: background 0.15s ease; }
 
 /* Scroll reveal (driven by components/Reveal.tsx). */
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.7s ease, transform 0.7s ease; }
