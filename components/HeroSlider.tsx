@@ -40,7 +40,7 @@ const slides = [
   },
   {
     image: "/images/real/capacity-building-group.jpg",
-    kicker: "Private security governance",
+    kicker: "Capacity building",
     title: "Building capacity for civil society and media.",
     body: "Training civil society and media on private security governance in Kenya — the Forum's capacity-building work with the Private Security Governance Observatory.",
     cta: { href: "/programmes/private-security", label: "Explore the programme" },
@@ -48,7 +48,7 @@ const slides = [
   },
   {
     image: "/images/real/guide-launch.jpg",
-    kicker: "Private security governance",
+    kicker: "Publications & research",
     title: "The 2022 civil society guide, launched.",
     body: "Private security governance challenges and the relevance of international norms and best practices — a guide for civil society and media, Kenya.",
     cta: {
