@@ -6,6 +6,7 @@ export default function PoliceReform() {
       <section className="page-hero">
         <div className="wrap page-hero-inner">
           <Link href="/programmes" className="back-link" style={{ color: "#8fe3bd" }}>← All programmes</Link>
+          <div className="section-kicker"><span>Programmes · 01</span></div>
           <h1>Police reform &amp; accountability</h1>
           <p>The Forum&apos;s founding programme — from constitutional input in 2008 to community monitoring of policing today.</p>
         </div>

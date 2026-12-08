@@ -15,23 +15,36 @@ export default function Programmes() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>Programmes</span></div>
           <h1>Programmes</h1>
           <p>Six strands of work, built over more than fifteen years — from constitutional submissions to community safety forums.</p>
         </div>
       </section>
       <section className="section">
         <div className="wrap">
-          <div className="grid-2">
-            {strands.map((s) => (
-              <Link href={s.href} className="card card-link card-media" key={s.href}>
-                <span className="card-media-img"><img src={s.image} alt="" loading="lazy" /></span>
-                <span className="card-body">
+          <div className="feature-row">
+            <img src={strands[0].image} alt="" loading="lazy" />
+            <div>
+              <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
+              <h3><Link href={strands[0].href}>{strands[0].title}</Link></h3>
+              <p>{strands[0].body}</p>
+              <p style={{ marginTop: 12 }}>
+                <Link href={strands[0].href} className="more">Read more →</Link>
+              </p>
+            </div>
+          </div>
+          <div>
+            {strands.slice(1).map((s, i) => (
+              <div className="num-row" key={s.href}>
+                <span className="num-row-num">0{i + 1}</span>
+                <img className="num-row-thumb" src={s.image} alt="" loading="lazy" />
+                <div>
                   <span className="card-icon"><s.Icon className="card-icon-svg" /></span>
-                  <h3>{s.title}</h3>
+                  <h3><Link href={s.href}>{s.title}</Link></h3>
                   <p>{s.body}</p>
-                  <span className="more">Read more →</span>
-                </span>
-              </Link>
+                  <Link href={s.href} className="more">Read more →</Link>
+                </div>
+              </div>
             ))}
           </div>
         </div>

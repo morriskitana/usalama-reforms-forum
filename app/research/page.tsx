@@ -104,6 +104,7 @@ export default function Research() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>Research & evidence</span></div>
           <h1>Publications &amp; research</h1>
           <p>Evidence that feeds policy — reports, studies and briefs, in chronological order.</p>
         </div>

@@ -6,6 +6,7 @@ export default function ExtractiveSectors() {
       <section className="page-hero">
         <div className="wrap page-hero-inner">
           <Link href="/programmes" className="back-link" style={{ color: "#8fe3bd" }}>← All programmes</Link>
+          <div className="section-kicker"><span>Programmes · 05</span></div>
           <h1>Human rights in extractive sectors</h1>
           <p>Responsible security in mining and other high-risk sectors, under the Voluntary Principles on Security and Human Rights.</p>
         </div>

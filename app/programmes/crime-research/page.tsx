@@ -6,6 +6,7 @@ export default function CrimeResearch() {
       <section className="page-hero">
         <div className="wrap page-hero-inner">
           <Link href="/programmes" className="back-link" style={{ color: "#8fe3bd" }}>← All programmes</Link>
+          <div className="section-kicker"><span>Programmes · 06</span></div>
           <h1>Crime research &amp; surveys</h1>
           <p>Evidence on police stations, the state of police reform, organised crime — and how communities experience safety.</p>
         </div>

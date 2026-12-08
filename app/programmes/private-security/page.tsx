@@ -6,6 +6,7 @@ export default function PrivateSecurity() {
       <section className="page-hero">
         <div className="wrap page-hero-inner">
           <Link href="/programmes" className="back-link" style={{ color: "#8fe3bd" }}>← All programmes</Link>
+          <div className="section-kicker"><span>Programmes · 02</span></div>
           <h1>Private security governance</h1>
           <p>Working for responsible private security in Kenya — and across East Africa — since 2010.</p>
         </div>

@@ -116,7 +116,7 @@ text badge, not a drawn logo):
 - DCAF SHRIM — a multi-donor trust fund with no own mark.
 - NPS Internal Affairs Unit — uses the NPS crest; no standalone logo.
 - Commission for the Implementation of the Constitution — defunct (wound up 2015); archived logo unreachable (archive rate-limited).
-- KEPSA — genuine logo exists at kepsa.or.ke but the site blocks downloads (Vercel checkpoint); recoverable later via a browser session.
+- KEPSA — genuine logo downloaded 2026-12-08 from https://www.kepsa.or.ke/kepsa.png (transparent PNG, resized to 600px wide).
 - Police Reforms Working Group–Kenya — coalition with no website or logo.
 - Centre for Research and Innovations in East Africa (CRI-EA) — no wordmark on its site.
 - Outstanding Police Service Awards (OPSA) Steering Committee — an awards programme, not an organisation with a brand.

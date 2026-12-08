@@ -37,7 +37,7 @@ const featuredPartners = [
   { name: "National Police Service (NPS)", role: "Partner", logo: "/images/partners/nps-kenya.png" },
   { name: "Independent Policing Oversight Authority (IPOA)", role: "Partner", logo: "/images/partners/ipoa-kenya.png" },
   { name: "Kenya National Commission on Human Rights (KNCHR)", role: "Partner", logo: "/images/partners/knchr.png", dark: true },
-  { name: "Kenya Private Sector Alliance (KEPSA)", role: "Partner" },
+  { name: "Kenya Private Sector Alliance (KEPSA)", role: "Partner", logo: "/images/partners/kepsa.png", tall: true },
   { name: "United Nations Development Programme (UNDP)", role: "Funder, ESAP", logo: "/images/partners/undp.svg", tall: true },
 ];
 

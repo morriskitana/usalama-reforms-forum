@@ -5,6 +5,7 @@ export default function History() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>About · History</span></div>
           <h1>Our history</h1>
           <p>From the 2008 coalition to today.</p>
         </div>

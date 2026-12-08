@@ -5,6 +5,7 @@ export default function Leadership() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>About · Leadership</span></div>
           <h1>Leadership</h1>
           <p>National Coordinator and the team.</p>
         </div>

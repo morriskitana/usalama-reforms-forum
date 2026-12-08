@@ -325,6 +325,7 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .section-kicker::before { content: ""; display: block; width: 32px; height: 4px; background: var(--green); flex-shrink: 0; }
 .section-kicker span { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--green-dark); font-weight: 700; }
 .section h2 { margin-top: 0; }
+.page-hero .section-kicker span { color: #8fe3bd; }
 
 /* Numbered editorial rows: hairline rules, Fraunces number, thumb, text. */
 .num-row { border-top: 1px solid var(--line); padding: 24px 0; display: flex; gap: 24px; align-items: flex-start; }

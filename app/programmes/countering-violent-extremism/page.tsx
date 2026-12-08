@@ -6,6 +6,7 @@ export default function CVE() {
       <section className="page-hero">
         <div className="wrap page-hero-inner">
           <Link href="/programmes" className="back-link" style={{ color: "#8fe3bd" }}>← All programmes</Link>
+          <div className="section-kicker"><span>Programmes · 04</span></div>
           <h1>Countering violent extremism</h1>
           <p>A 2016 pilot in three towns — building community resilience and an early-warning platform.</p>
         </div>

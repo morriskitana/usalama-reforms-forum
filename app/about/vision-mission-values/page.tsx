@@ -6,6 +6,7 @@ export default function VisionMissionValues() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>About · Vision, mission & values</span></div>
           <h1>Vision, mission &amp; values</h1>
           <p>What guides the Forum&apos;s work.</p>
         </div>
@@ -18,10 +19,22 @@ export default function VisionMissionValues() {
             the only public source found stating them verbatim. The wording may
             date from the early coalition era.
           </p>
-          <div className="grid-3">
-            <div className="card card-media"><span className="card-media-img"><img src="/images/kenya/nairobi-skyline.jpg" alt="" loading="lazy" /></span><span className="card-body"><span className="card-icon"><EyeIcon className="card-icon-svg" /></span><h3>Vision</h3><p>Reformed Kenyan security agencies serve the people and are accountable to them.</p></span></div>
-            <div className="card card-media"><span className="card-media-img"><img src="/images/programmes/countering-violent-extremism.webp" alt="" loading="lazy" /></span><span className="card-body"><span className="card-icon"><TargetIcon className="card-icon-svg" /></span><h3>Mission</h3><p>Ensure citizens&apos; participation in security sector reform and its implementation.</p></span></div>
-            <div className="card card-media"><span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span><span className="card-body"><span className="card-icon"><HeartIcon className="card-icon-svg" /></span><h3>Values</h3><p>A citizen-centred approach is at the heart of democratic policing; civil society must have a role in security sector reform; human security is a human right.</p></span></div>
+          <div>
+            {[
+              { n: "01", img: "/images/kenya/nairobi-skyline.jpg", Icon: EyeIcon, title: "Vision", body: "Reformed Kenyan security agencies serve the people and are accountable to them." },
+              { n: "02", img: "/images/programmes/countering-violent-extremism.webp", Icon: TargetIcon, title: "Mission", body: "Ensure citizens' participation in security sector reform and its implementation." },
+              { n: "03", img: "/images/slide-1.jpg", Icon: HeartIcon, title: "Values", body: "A citizen-centred approach is at the heart of democratic policing; civil society must have a role in security sector reform; human security is a human right." },
+            ].map((r) => (
+              <div className="num-row" key={r.n}>
+                <span className="num-row-num">{r.n}</span>
+                <img className="num-row-thumb" src={r.img} alt="" loading="lazy" />
+                <div>
+                  <span className="card-icon"><r.Icon className="card-icon-svg" /></span>
+                  <h3>{r.title}</h3>
+                  <p>{r.body}</p>
+                </div>
+              </div>
+            ))}
           </div>
           <p style={{ marginTop: 20 }}>
             The full values list also includes: community engagement and

@@ -59,6 +59,7 @@ export default function News() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>Newsroom</span></div>
           <h1>News &amp; insights</h1>
           <p>Press and coalition mentions of the Forum — dated and sourced, newest first.</p>
         </div>

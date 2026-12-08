@@ -95,7 +95,7 @@ const partners: Org[] = [
     detail:
       "Partner for submissions and the Police Recruitment Watch Centre (2011)",
   },
-  { name: "Kenya Private Sector Alliance (KEPSA)", detail: "Partner; attended the April 2022 guide launch" },
+  { name: "Kenya Private Sector Alliance (KEPSA)", detail: "Partner; attended the April 2022 guide launch", logo: "/images/partners/kepsa.png", tall: true },
   { name: "Police Reforms Working Group–Kenya (PRWG-K)", detail: "Member and partner" },
   {
     name: "National Crime Research Centre (NCRC)",
@@ -179,6 +179,7 @@ export default function Partners() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>Partners</span></div>
           <h1>Partners, funders &amp; memberships</h1>
           <p>Usalama works through partnerships — but a partner is not automatically a donor. Only the funders below are explicitly described as providing financial support.</p>
         </div>

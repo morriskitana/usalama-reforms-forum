@@ -14,6 +14,7 @@ export default function About() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>About</span></div>
           <h1>About Usalama</h1>
           <p>A Kenyan public policy and research organisation consolidating civil society engagement in security sector governance and reform.</p>
         </div>
@@ -29,27 +30,19 @@ export default function About() {
             together so that security agencies serve the people and are
             accountable to them.
           </p>
-          <div className="grid-3">
-            {aboutPages.map((p) => (
-              <Link key={p.href} href={p.href} className="card card-link card-media">
-                <span className="card-media-img"><img src={p.image} alt="" loading="lazy" /></span>
-                <span className="card-body">
+          <div>
+            {[...aboutPages, { href: "/programmes", image: "/images/slide-1.jpg", title: "Our programmes", desc: "Six strands of work: police reform, private security, community safety, countering violent extremism, extractive sectors and crime research.", Icon: LayersIcon }].map((p, i) => (
+              <div className="num-row" key={p.href}>
+                <span className="num-row-num">0{i + 1}</span>
+                <img className="num-row-thumb" src={p.image} alt="" loading="lazy" />
+                <div>
                   <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
-                  <h3>{p.title}</h3>
+                  <h3><Link href={p.href}>{p.title}</Link></h3>
                   <p>{p.desc}</p>
-                  <span className="more">Read more →</span>
-                </span>
-              </Link>
+                  <Link href={p.href} className="more">Read more →</Link>
+                </div>
+              </div>
             ))}
-            <Link href="/programmes" className="card card-link card-media">
-              <span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span>
-              <span className="card-body">
-                <span className="card-icon"><LayersIcon className="card-icon-svg" /></span>
-                <h3>Our programmes</h3>
-                <p>Six strands of work: police reform, private security, community safety, countering violent extremism, extractive sectors and crime research.</p>
-                <span className="more">Explore programmes →</span>
-              </span>
-            </Link>
           </div>
           <h2 style={{ marginTop: 48 }}>Sources</h2>
           <ul>

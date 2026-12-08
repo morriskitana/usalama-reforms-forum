@@ -17,23 +17,25 @@ export default function FocusAreas() {
     <>
       <section className="page-hero">
         <div className="wrap page-hero-inner">
+          <div className="section-kicker"><span>Focus areas</span></div>
           <h1>Focus areas</h1>
           <p>Security sector governance and reform, pursued from the community level to national policy.</p>
         </div>
       </section>
       <section className="section">
         <div className="wrap">
-          <div className="grid-2">
-            {areas.map((a) => (
-              <Link href={a.href} className="card card-link card-media" key={a.title}>
-                <span className="card-media-img"><img src={a.image} alt="" loading="lazy" /></span>
-                <span className="card-body">
+          <div>
+            {areas.map((a, i) => (
+              <div className="num-row" key={a.title}>
+                <span className="num-row-num">0{i + 1}</span>
+                <img className="num-row-thumb" src={a.image} alt="" loading="lazy" />
+                <div>
                   <span className="card-icon"><a.Icon className="card-icon-svg" /></span>
-                  <h3>{a.title}</h3>
+                  <h3><Link href={a.href}>{a.title}</Link></h3>
                   <p>{a.body}</p>
-                  <span className="more">Read more →</span>
-                </span>
-              </Link>
+                  <Link href={a.href} className="more">Read more →</Link>
+                </div>
+              </div>
             ))}
           </div>
           <h2 style={{ marginTop: 48 }}>International frameworks we work with</h2>
