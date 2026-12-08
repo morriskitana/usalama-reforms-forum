@@ -80,7 +80,7 @@ export function SiteHeader() {
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.key === "Escape") {
-        setOpenMenu(null);
+        closeMenus();
         setMobileOpen(false);
       }
     }
@@ -105,8 +105,28 @@ export function SiteHeader() {
     };
   }, [mobileOpen]);
 
-  const toggle = (id: Exclude<MenuId, null>) =>
+  // Hover opens a menu; the chevron click must not then immediately
+  // toggle it shut again. The first click after a hover-open only
+  // confirms it open; the next click closes it.
+  const openedByHover = useRef(false);
+  const openByHover = (id: Exclude<MenuId, null>) => {
+    if (openMenu !== id) {
+      setOpenMenu(id);
+      openedByHover.current = true;
+    }
+  };
+  const toggle = (id: Exclude<MenuId, null>) => {
+    if (openMenu === id && openedByHover.current) {
+      openedByHover.current = false;
+      return;
+    }
+    openedByHover.current = false;
     setOpenMenu((cur) => (cur === id ? null : id));
+  };
+  const closeMenus = () => {
+    openedByHover.current = false;
+    setOpenMenu(null);
+  };
 
   const onItemKeyDown = (e: React.KeyboardEvent, id: Exclude<MenuId, null>) => {
     if (e.key === "ArrowDown" || e.key === "Enter" || e.key === " ") {

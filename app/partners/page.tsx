@@ -84,7 +84,11 @@ const partners: Org[] = [
     logo: "/images/partners/ipoa-kenya.jpg",
     white: true,
   },
-  { name: "NPS Internal Affairs Unit (IAU)", detail: "Partner" },
+  {
+    name: "NPS Internal Affairs Unit (IAU)",
+    detail: "Partner",
+    logo: "/images/partners/nps-kenya.png",
+  },
   {
     name: "Kenya National Commission on Human Rights (KNCHR)",
     detail:

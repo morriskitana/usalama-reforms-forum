@@ -274,3 +274,18 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
 - Nav spacing tightened: 2px gaps, 8–9px horizontal link padding.
   (Also fixed: the icon rule used `.nav a` and caught the mega-feature
   card — now scoped to `.nav > a`.)
+
+## History lineage (2026-12-08)
+
+- The History page is a lineage in four eras (Foundations 2008–2011,
+  Building the programme 2012–2016, Evidence & standards 2019–2023,
+  Rights & accountability 2026–today): year in Fraunces at left, a
+  vertical rail with green square dots, tinted icon cards, and a navy
+  "Today" card. 14 entries, all sourced from the research report.
+  On mobile the rail hides and the year sits above the card.
+- Chevron fix (same round): hover opens a menu and the first click
+  after a hover-open only confirms it open — the old toggle shut it
+  again, which read as an unresponsive chevron.
+- Contact CTA keeps white text when it is the active page
+  (`.nav a.cta.active`); the generic active green-dark colour made
+  the label unreadable on the green button.

@@ -120,7 +120,7 @@ lockup (all-white silhouette, built 2026-12-08).
 Text-badge fallbacks (no genuine standalone logo found — shown as a styled
 text badge, not a drawn logo):
 - DCAF SHRIM — a multi-donor trust fund with no own mark.
-- NPS Internal Affairs Unit — uses the NPS crest; no standalone logo.
+- NPS Internal Affairs Unit — uses the NPS logo (no standalone IAU mark).
 - Police Reforms Working Group–Kenya — coalition with no website or logo.
 - Outstanding Police Service Awards (OPSA) Steering Committee — an awards programme, not an organisation with a brand.
 - Private security providers and industry associations — a generic grouping, not one organisation.

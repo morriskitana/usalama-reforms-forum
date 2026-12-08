@@ -96,11 +96,30 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .quote { background: var(--green-soft); border-left: 5px solid var(--green); border-radius: 0 2px 2px 0; padding: 28px 32px; }
 .quote p { font-family: "Fraunces", Georgia, serif; font-size: 24px; line-height: 1.4; color: var(--navy); margin: 0 0 10px; }
 .quote cite { color: var(--muted); font-style: normal; font-size: 14px; }
-.timeline { border-left: 2px solid var(--line); margin: 8px 0 0 8px; padding-left: 0; list-style: none; }
-.timeline li { position: relative; padding: 0 0 28px 28px; }
-.timeline li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--green); }
-.timeline strong { color: var(--navy); }
-.timeline p { margin: 4px 0 0; color: var(--muted); }
+/* History lineage: era sections, year rail, tinted cards, navy "Today" card. */
+.lineage-era { margin-bottom: 44px; }
+.lineage-era:last-child { margin-bottom: 0; }
+.lineage-era-years { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--green-dark); font-weight: 700; }
+.lineage-era-head h2 { font-family: "Fraunces", Georgia, serif; font-size: 28px; margin: 6px 0 6px; }
+.lineage-era-head p { color: var(--muted); margin: 0 0 20px; max-width: 640px; }
+.lineage-list { list-style: none; margin: 0; padding: 0; }
+.lineage-item { display: grid; grid-template-columns: 92px 28px 1fr; align-items: start; margin-bottom: 16px; }
+.lineage-item:last-child { margin-bottom: 0; }
+.lineage-year { font-family: "Fraunces", Georgia, serif; font-size: 26px; font-weight: 600; color: var(--navy); text-align: right; padding-top: 20px; font-variant-numeric: tabular-nums; }
+.lineage-rail { position: relative; height: 100%; }
+.lineage-rail::before { content: ""; position: absolute; left: 50%; top: 0; bottom: -16px; width: 2px; background: var(--line); transform: translateX(-50%); }
+.lineage-item:last-child .lineage-rail::before { bottom: 0; }
+.lineage-dot { position: absolute; left: 50%; top: 28px; width: 12px; height: 12px; background: var(--green); border-radius: 2px; transform: translateX(-50%); }
+.lineage-card { margin: 0; }
+.lineage-card--today { background: var(--navy); border-color: var(--navy); }
+.lineage-card--today h3 { color: var(--paper-text); }
+.lineage-card--today p { color: #c8d6e2; }
+.lineage-card--today .card-icon { background: rgba(244, 241, 234, 0.12); color: #8fe3bd; }
+@media (max-width: 820px) {
+  .lineage-item { grid-template-columns: 1fr; }
+  .lineage-year { text-align: left; padding-top: 0; font-size: 22px; }
+  .lineage-rail { display: none; }
+}
 .pill-list { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; margin: 0; }
 .pill-list li { border: 1px solid var(--line); border-radius: 2px; padding: 9px 14px; background: var(--paper); font-size: 14px; }
 .page-hero { background: var(--navy); color: var(--paper-text); position: relative; overflow: hidden; }
@@ -426,6 +445,7 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 }
 .nav a:not(.cta):hover::after { transform: scaleX(1); }
 .nav a.active { color: var(--green-dark); font-weight: 600; }
+.nav a.cta.active { color: var(--paper-text); }
 .nav a.active::after { transform: scaleX(1); }
 .mobile-link.active { color: var(--green-dark); }
 /* The featured mega-menu card is itself a nav link: keep its navy card look
