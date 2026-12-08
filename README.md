@@ -89,9 +89,12 @@ Logos remain the property of their owners.
 | UNDP | `undp.svg` | https://upload.wikimedia.org/wikipedia/commons/9/9f/UNDP_logo.svg |
 | Open Society Foundations (OSIEA) | `osiea.svg` | https://upload.wikimedia.org/wikipedia/commons/4/4b/Open_Society_Foundations_Logo.svg |
 | ICoCA | `icoca.png` | https://icoca.ch/wp-content/uploads/2024/05/ICoCA_2022_Full-White-Text@3x-1024x459.png |
-| National Police Service (NPS) | `nps-kenya.png` | http://www.nationalpolice.go.ke/sites/default/files/nps-logo_1_0.png |
+| National Police Service (NPS) | `nps-kenya.png` | http://www.nationalpolice.go.ke/sites/default/files/nps-logo_1_0.png (Morris supplied the same lockup 2026-12-08 at 512px; the existing 1800px file was kept) |
 | National Police Service Commission (NPSC) | `npsc-kenya.png` | https://npsc.go.ke/wp-content/uploads/2020/07/npsclogo.png |
-| Independent Policing Oversight Authority (IPOA) | `ipoa-kenya.png` | https://www.ipoa.go.ke/frontAssets/uploads/2020/05/logo-dark.png |
+| Independent Policing Oversight Authority (IPOA) | `ipoa-kenya.jpg` | Supplied by Morris 2026-12-08 — full official lockup (coat of arms + IPOA letters + full name), white background shown on a white tile (`white: true`) |
+| Commission for the Implementation of the Constitution (CIC) | `cic.jpg` | Supplied by Morris 2026-12-08 — official lockup, white background shown on a white tile (`white: true`) |
+| Centre for Research and Innovations in East Africa (CRI-EA) | `cri-east-africa.png` | Supplied by Morris 2026-12-08 — official globe wordmark (transparent PNG) |
+| Protective Services Industry Association (PSIA) | `psia.png` | Supplied by Morris 2026-12-08 — official mark (transparent PNG) |
 | Kenya National Commission on Human Rights (KNCHR) | `knchr.png` | https://www.knchr.org/Portals/0/Logo.png |
 | National Crime Research Centre (NCRC) | `ncrc-kenya.png` | https://www.crimeresearch.go.ke/wp-content/uploads/2025/02/UpdatedNCRC_Logo.jpg |
 | Fight for Peace International | `fight-for-peace.png` | https://fightforpeace.net/wp-content/uploads/2026/09/cropped-FFP-New-Logo-No-Background-192x192.png |
@@ -109,16 +112,16 @@ are shown on navy tiles; KNCHR's orange mark is also on a navy tile for
 contrast. UNDP's lockup is vertical, so it gets a taller frame. The
 Observatory logo has a solid green background. ACCA (220px) and Grassroots
 Justice Network (196px) are the only sizes their official sites serve.
-VPI's official logo is greyscale.
+VPI's official logo is greyscale. CIC and IPOA logos have white
+backgrounds, so they sit on white tiles (`white: true`). The footer uses a
+white version of the Forum logo (`logo-white.png`), made from the official
+lockup (all-white silhouette, built 2026-12-08).
 
 Text-badge fallbacks (no genuine standalone logo found — shown as a styled
 text badge, not a drawn logo):
 - DCAF SHRIM — a multi-donor trust fund with no own mark.
 - NPS Internal Affairs Unit — uses the NPS crest; no standalone logo.
-- Commission for the Implementation of the Constitution — defunct (wound up 2015); archived logo unreachable (archive rate-limited).
-- KEPSA — genuine logo downloaded 2026-12-08 from https://www.kepsa.or.ke/kepsa.png (transparent PNG, resized to 600px wide).
 - Police Reforms Working Group–Kenya — coalition with no website or logo.
-- Centre for Research and Innovations in East Africa (CRI-EA) — no wordmark on its site.
 - Outstanding Police Service Awards (OPSA) Steering Committee — an awards programme, not an organisation with a brand.
 - Private security providers and industry associations — a generic grouping, not one organisation.
 

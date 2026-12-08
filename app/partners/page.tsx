@@ -4,12 +4,13 @@ type Org = {
   logo?: string;
   dark?: boolean;
   tall?: boolean;
+  white?: boolean;
 };
 
 function LogoCard({ org }: { org: Org }) {
   return (
     <li className="logo-card">
-      <div className={`logo-frame${org.dark ? " logo-dark" : ""}${org.tall ? " logo-tall" : ""}`}>
+      <div className={`logo-frame${org.dark ? " logo-dark" : ""}${org.tall ? " logo-tall" : ""}${org.white ? " logo-white" : ""}`}>
         {org.logo ? (
           <img src={org.logo} alt={`${org.name} logo`} loading="lazy" />
         ) : (
@@ -80,7 +81,8 @@ const partners: Org[] = [
   {
     name: "Independent Policing Oversight Authority (IPOA)",
     detail: "Partner",
-    logo: "/images/partners/ipoa-kenya.png",
+    logo: "/images/partners/ipoa-kenya.jpg",
+    white: true,
   },
   { name: "NPS Internal Affairs Unit (IAU)", detail: "Partner" },
   {
@@ -94,6 +96,8 @@ const partners: Org[] = [
     name: "Commission for the Implementation of the Constitution (CIC)",
     detail:
       "Partner for submissions and the Police Recruitment Watch Centre (2011)",
+    logo: "/images/partners/cic.jpg",
+    white: true,
   },
   { name: "Kenya Private Sector Alliance (KEPSA)", detail: "Partner; attended the April 2022 guide launch", logo: "/images/partners/kepsa.png", tall: true },
   { name: "Police Reforms Working Group–Kenya (PRWG-K)", detail: "Member and partner" },
@@ -112,6 +116,7 @@ const partners: Org[] = [
     name: "Centre for Research and Innovations in East Africa (CRI-EA)",
     detail:
       "Monitoring, evaluation and learning technical partner, CVE pilot 2016",
+    logo: "/images/partners/cri-east-africa.png",
   },
   {
     name: "Embassy of Switzerland in Nairobi",
@@ -128,6 +133,11 @@ const partners: Org[] = [
     detail: "Founding member of the Forum; programme partner 2012–2015 and earlier",
     logo: "/images/partners/saferworld.svg",
     dark: true,
+  },
+  {
+    name: "Protective Services Industry Association (PSIA)",
+    detail: "Private security industry association",
+    logo: "/images/partners/psia.png",
   },
   {
     name: "Private security providers and industry associations in Kenya",

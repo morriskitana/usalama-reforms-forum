@@ -320,6 +320,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="wrap footer-inner">
         <div>
+          <Link href="/"><img src="/logo-white.png" alt="Usalama Reforms Forum" className="footer-logo" /></Link>
           <h4>Usalama Reforms Forum</h4>
           <p>
             Democratic policing for Kenya: our security, our agenda.

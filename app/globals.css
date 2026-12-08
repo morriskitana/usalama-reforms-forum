@@ -179,6 +179,8 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .logo-frame.logo-tall { height: 100px; }
 .logo-frame.logo-tall img { max-height: 96px; }
 .logo-frame.logo-dark { background: var(--navy); border-radius: 2px; padding: 10px 14px; }
+.logo-frame.logo-white { background: #fff; border-radius: 2px; padding: 10px 14px; }
+.footer-logo { width: 200px; height: auto; display: block; margin: 2px 0 18px; }
 .logo-fallback-text { font-weight: 800; color: var(--navy); font-size: 17px; line-height: 1.25; text-align: center; }
 .logo-name { font-weight: 700; color: var(--navy); font-size: 15px; line-height: 1.3; }
 .logo-role { color: var(--muted); font-size: 13px; margin: 4px 0 0; }

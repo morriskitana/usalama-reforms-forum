@@ -35,7 +35,7 @@ const featuredPartners = [
   { name: "International Code of Conduct Association (ICoCA)", role: "CSO member since September 2016", logo: "/images/partners/icoca.png", dark: true },
   { name: "Saferworld", role: "Founding member & programme partner", logo: "/images/partners/saferworld.svg", dark: true },
   { name: "National Police Service (NPS)", role: "Partner", logo: "/images/partners/nps-kenya.png" },
-  { name: "Independent Policing Oversight Authority (IPOA)", role: "Partner", logo: "/images/partners/ipoa-kenya.png" },
+  { name: "Independent Policing Oversight Authority (IPOA)", role: "Partner", logo: "/images/partners/ipoa-kenya.jpg", white: true },
   { name: "Kenya National Commission on Human Rights (KNCHR)", role: "Partner", logo: "/images/partners/knchr.png", dark: true },
   { name: "Kenya Private Sector Alliance (KEPSA)", role: "Partner", logo: "/images/partners/kepsa.png", tall: true },
   { name: "United Nations Development Programme (UNDP)", role: "Funder, ESAP", logo: "/images/partners/undp.svg", tall: true },
@@ -227,7 +227,7 @@ export default function Home() {
           <ul className="logo-grid">
             {featuredPartners.map((p) => (
               <li className="logo-card" key={p.name}>
-                <div className={`logo-frame${p.dark ? " logo-dark" : ""}${p.tall ? " logo-tall" : ""}`}>
+                <div className={`logo-frame${p.dark ? " logo-dark" : ""}${p.tall ? " logo-tall" : ""}${p.white ? " logo-white" : ""}`}>
                   {p.logo ? (
                     <img src={p.logo} alt={`${p.name} logo`} loading="lazy" />
                   ) : (
