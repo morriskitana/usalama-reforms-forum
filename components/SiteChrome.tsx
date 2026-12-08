@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./icons";
 
@@ -35,6 +36,16 @@ export function SiteHeader() {
   const [mobileSection, setMobileSection] = useState<MenuId>(null);
   const [scrolled, setScrolled] = useState(false);
   const navRef = useRef<HTMLDivElement>(null);
+  const pathname = usePathname();
+  const section =
+    pathname === "/" ? "home"
+    : pathname.startsWith("/about") ? "about"
+    : pathname.startsWith("/programmes") || pathname === "/community-safety" || pathname === "/focus-areas" ? "programmes"
+    : pathname.startsWith("/research") ? "research"
+    : pathname.startsWith("/partners") ? "partners"
+    : pathname.startsWith("/news") ? "news"
+    : pathname.startsWith("/contact") ? "contact"
+    : null;
 
   // Tighten the header (smaller logo, stronger shadow) once the page scrolls.
   useEffect(() => {
@@ -91,14 +102,14 @@ export function SiteHeader() {
     }
   };
 
-  const menuButton = (id: Exclude<MenuId, null>, label: string, href: string) => (
+  const menuButton = (id: Exclude<MenuId, null>, label: string, href: string, active: boolean) => (
     <div
       className="nav-item"
       onMouseEnter={() => setOpenMenu(id)}
       onMouseLeave={() => setOpenMenu(null)}
     >
       <div className="nav-top">
-        <Link href={href} className="nav-top-link" onClick={() => setOpenMenu(null)}>
+        <Link href={href} className={`nav-top-link${active ? " active" : ""}`} onClick={() => setOpenMenu(null)}>
           {label}
         </Link>
         <button
@@ -135,7 +146,8 @@ export function SiteHeader() {
 
         <div className="nav-wrap" ref={navRef}>
           <nav className="nav" aria-label="Main navigation">
-            {menuButton("about", "About", "/about")}
+            <Link href="/" className={section === "home" ? "active" : ""}>Home</Link>
+            {menuButton("about", "About", "/about", section === "about")}
 
             <div
               className="nav-item"
@@ -143,7 +155,7 @@ export function SiteHeader() {
               onMouseLeave={() => setOpenMenu(null)}
             >
               <div className="nav-top">
-                <Link href="/programmes" className="nav-top-link" onClick={() => setOpenMenu(null)}>
+                <Link href="/programmes" className={`nav-top-link${section === "programmes" ? " active" : ""}`} onClick={() => setOpenMenu(null)}>
                   Programmes
                 </Link>
                 <button
@@ -188,11 +200,11 @@ export function SiteHeader() {
               )}
             </div>
 
-            {menuButton("research", "Research", "/research")}
+            {menuButton("research", "Research", "/research", section === "research")}
 
-            <Link href="/partners">Partners</Link>
-            <Link href="/news">News</Link>
-            <Link href="/contact" className="cta">Contact us</Link>
+            <Link href="/partners" className={section === "partners" ? "active" : ""}>Partners</Link>
+            <Link href="/news" className={section === "news" ? "active" : ""}>News</Link>
+            <Link href="/contact" className={section === "contact" ? "cta active" : "cta"}>Contact us</Link>
           </nav>
 
           <button
@@ -211,10 +223,12 @@ export function SiteHeader() {
       {mobileOpen && (
         <div className="mobile-menu" id="mobile-menu">
           <nav aria-label="Mobile navigation">
+            <Link href="/" className={`mobile-link${section === "home" ? " active" : ""}`} onClick={() => setMobileOpen(false)}>Home</Link>
             <MobileSection
               id="about"
               label="About"
               href="/about"
+              active={section === "about"}
               open={mobileSection === "about"}
               onToggle={() => setMobileSection((c) => (c === "about" ? null : "about"))}
               links={aboutLinks}
@@ -224,6 +238,7 @@ export function SiteHeader() {
               id="programmes"
               label="Programmes"
               href="/programmes"
+              active={section === "programmes"}
               open={mobileSection === "programmes"}
               onToggle={() => setMobileSection((c) => (c === "programmes" ? null : "programmes"))}
               links={programmeLinks}
@@ -233,14 +248,15 @@ export function SiteHeader() {
               id="research"
               label="Research"
               href="/research"
+              active={section === "research"}
               open={mobileSection === "research"}
               onToggle={() => setMobileSection((c) => (c === "research" ? null : "research"))}
               links={researchLinks}
               onNavigate={() => setMobileOpen(false)}
             />
-            <Link href="/partners" className="mobile-link" onClick={() => setMobileOpen(false)}>Partners</Link>
-            <Link href="/news" className="mobile-link" onClick={() => setMobileOpen(false)}>News</Link>
-            <Link href="/contact" className="mobile-link mobile-cta" onClick={() => setMobileOpen(false)}>Contact us</Link>
+            <Link href="/partners" className={`mobile-link${section === "partners" ? " active" : ""}`} onClick={() => setMobileOpen(false)}>Partners</Link>
+            <Link href="/news" className={`mobile-link${section === "news" ? " active" : ""}`} onClick={() => setMobileOpen(false)}>News</Link>
+            <Link href="/contact" className={`mobile-link mobile-cta${section === "contact" ? " active" : ""}`} onClick={() => setMobileOpen(false)}>Contact us</Link>
           </nav>
         </div>
       )}
@@ -251,6 +267,7 @@ export function SiteHeader() {
 function MobileSection({
   label,
   href,
+  active,
   open,
   onToggle,
   links,
@@ -259,6 +276,7 @@ function MobileSection({
   id: string;
   label: string;
   href: string;
+  active: boolean;
   open: boolean;
   onToggle: () => void;
   links: { href: string; title: string; desc: string }[];
@@ -267,7 +285,7 @@ function MobileSection({
   return (
     <div className="mobile-section">
       <div className="mobile-section-head">
-        <Link href={href} className="mobile-link" onClick={onNavigate}>{label}</Link>
+        <Link href={href} className={`mobile-link${active ? " active" : ""}`} onClick={onNavigate}>{label}</Link>
         <button
           type="button"
           className="mobile-accordion-btn"
