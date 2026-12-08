@@ -301,3 +301,14 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
   menu the moment the mouse crosses the header's bottom edge into it
   (the menu hangs below the header box), so menus close via Escape,
   outside click, link click, or the chevron.
+
+## Menus close on mouse-leave & scroll (2026-12-08)
+
+- The header carries `onMouseLeave={closeMenus}`: moving the pointer
+  away from the nav closes any open dropdown or mega menu. Moving
+  INTO the mega menu does not close it — it is a DOM child of the
+  header, so React's leave check (relatedTarget inside the header)
+  suppresses the event. Correction to the earlier note: the fear
+  that a header leave-handler would kill the mega menu was wrong.
+- Scrolling the page also closes any open menu (listener added only
+  while a menu is open). The mobile menu is unaffected.

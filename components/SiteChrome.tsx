@@ -97,6 +97,14 @@ export function SiteHeader() {
     };
   }, []);
 
+  // Close menus when the page scrolls (only while one is open).
+  useEffect(() => {
+    if (!openMenu) return;
+    const onScrollClose = () => closeMenus();
+    window.addEventListener("scroll", onScrollClose, { passive: true });
+    return () => window.removeEventListener("scroll", onScrollClose);
+  }, [openMenu]);
+
   // Lock body scroll while the mobile menu is open.
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
@@ -182,7 +190,7 @@ export function SiteHeader() {
   );
 
   return (
-    <header className={`site-header${scrolled ? " scrolled" : ""}`}>
+    <header className={`site-header${scrolled ? " scrolled" : ""}`} onMouseLeave={closeMenus}>
       <div className="utility-bar">
         <div className="wrap utility-inner">
           <span><a href="mailto:info@usalamaforum.org">info@usalamaforum.org</a> · Nairobi, Kenya</span>
