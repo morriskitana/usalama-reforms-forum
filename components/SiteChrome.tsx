@@ -139,6 +139,12 @@ export function SiteHeader() {
 
   return (
     <header className={`site-header${scrolled ? " scrolled" : ""}`}>
+      <div className="utility-bar">
+        <div className="wrap utility-inner">
+          <span><a href="mailto:info@usalamaforum.org">info@usalamaforum.org</a> · Nairobi, Kenya</span>
+          <Link href="/contact">Get in touch →</Link>
+        </div>
+      </div>
       <div className="wrap header-inner">
         <Link href="/" className="brand" aria-label="Usalama Reforms Forum — home">
           <img src="/logo.webp" alt="The Usalama Reforms Forum" className="brand-logo" />

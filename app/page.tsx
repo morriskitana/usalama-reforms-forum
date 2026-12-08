@@ -105,6 +105,7 @@ export default function Home() {
       <section className="section section-alt" style={{ paddingTop: 0 }}>
         <div className="wrap">
           <div className="section-kicker"><span>01 · Our programmes</span></div>
+          <span className="section-echo" aria-hidden="true">Programmes</span>
           <h2>Six strands of work</h2>
           <p className="section-intro">
             Built over more than fifteen years — from constitutional
@@ -130,27 +131,25 @@ export default function Home() {
       <section className="section">
         <div className="wrap">
           <div className="section-kicker"><span>02 · How we work</span></div>
+          <span className="section-echo" aria-hidden="true">Work</span>
           <h2>Four ways in</h2>
           <p className="section-intro">
             Usalama is a coordination and campaigning space for Kenyan and
             international civil society actors interested in security sector
             and police reform — not a security provider itself.
           </p>
-          <div>
+          <div className="tint-grid">
             {[
-              { n: "01", img: "/images/slide-1.jpg", Icon: PeopleIcon, title: "With communities", body: "Community policing programmes, community safety forums and engagement with police stations, community organisations and special interest groups." },
-              { n: "02", img: "/images/kenya/kicc.jpg", Icon: ShieldIcon, title: "With institutions", body: "Engagement with the National Police Service, the National Police Service Commission, the Independent Policing Oversight Authority, the Internal Affairs Unit and other oversight and policy actors." },
-              { n: "03", img: "/images/real/guard-gate.jpg", Icon: ScaleIcon, title: "With the private security sector", body: "Training, awareness and monitoring around international standards, and harmonising the training curriculum for Kenya's private security industry." },
-              { n: "04", img: "/images/programmes/crime-research.webp", Icon: ChartIcon, title: "With evidence", body: "Research that feeds policy — from submissions on policing legislation to studies on the capacity of police stations to provide services." },
+              { n: "01", tint: "tint-1", Icon: PeopleIcon, title: "With communities", body: "Community policing programmes, community safety forums and engagement with police stations, community organisations and special interest groups." },
+              { n: "02", tint: "tint-2", Icon: ShieldIcon, title: "With institutions", body: "Engagement with the National Police Service, the National Police Service Commission, the Independent Policing Oversight Authority, the Internal Affairs Unit and other oversight and policy actors." },
+              { n: "03", tint: "tint-3", Icon: ScaleIcon, title: "With the private security sector", body: "Training, awareness and monitoring around international standards, and harmonising the training curriculum for Kenya's private security industry." },
+              { n: "04", tint: "tint-4", Icon: ChartIcon, title: "With evidence", body: "Research that feeds policy — from submissions on policing legislation to studies on the capacity of police stations to provide services." },
             ].map((r) => (
-              <div className="num-row" key={r.n}>
-                <span className="num-row-num">{r.n}</span>
-                <img className="num-row-thumb" src={r.img} alt="" loading="lazy" />
-                <div>
-                  <span className="card-icon"><r.Icon className="card-icon-svg" /></span>
-                  <h3>{r.title}</h3>
-                  <p>{r.body}</p>
-                </div>
+              <div className={`tint-card ${r.tint}`} key={r.n}>
+                <span className="tint-num" aria-hidden="true">{r.n}</span>
+                <span className="card-icon"><r.Icon className="card-icon-svg" /></span>
+                <h3>{r.title}</h3>
+                <p>{r.body}</p>
               </div>
             ))}
           </div>
@@ -160,6 +159,7 @@ export default function Home() {
       <section className="section section-alt" id="research-hub">
         <div className="wrap">
           <div className="section-kicker"><span>03 · Research &amp; evidence</span></div>
+          <span className="section-echo" aria-hidden="true">Research</span>
           <h2>Research, Surveys &amp; Legislative Submissions</h2>
           <p className="section-intro">
             Evidence that feeds policy — reports, studies and briefs from the
@@ -217,6 +217,7 @@ export default function Home() {
       <section className="section">
         <div className="wrap">
           <div className="section-kicker"><span>04 · Partners</span></div>
+          <span className="section-echo" aria-hidden="true">Partners</span>
           <h2>Working with others</h2>
           <p className="section-intro">
             Usalama works through partnerships — with oversight bodies, government,
@@ -248,6 +249,7 @@ export default function Home() {
       <section className="section section-alt">
         <div className="wrap">
           <div className="section-kicker"><span>05 · Newsroom</span></div>
+          <span className="section-echo" aria-hidden="true">Newsroom</span>
           <h2>Latest Advocacy, Dialogues &amp; Statements</h2>
           <p className="section-intro">
             Public mentions of the Forum — press commentary and coalition

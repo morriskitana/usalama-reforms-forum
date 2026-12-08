@@ -198,3 +198,23 @@ When building or changing UI on this site:
    ahead of any reference system.
 4. Build, then verify live in a real browser after deploy
    propagation; a fresh load can still show the old deploy.
+
+## 10. Borrowed from NairoBits Trust (2026-12-08)
+
+Studied https://www.nairobitstrust.org/ on Morris's instruction
+("borrow heavily"). Devices taken, adapted to the Forum brand:
+- **Two-tier sticky header**: slim navy utility bar above the main
+  bar (email + Nairobi, Kenya left; Get in touch right).
+- **Pastel tint cards**: How we work is four tinted cards
+  (`.tint-grid`, `.tint-card` tint-1 paper / tint-2 pale green /
+  tint-3 pale blue / tint-4 pale gold) with a big pale Fraunces
+  number top-right — the NairoBits "Four ways" device.
+- **Echo text**: a faint oversized outlined word behind each home
+  section heading (`.section-echo`, 10% navy stroke, hidden ≤820px).
+- **Footer headings**: small-caps green, NairoBits-style amber
+  uppercase column headings translated to the Forum's green.
+Adaptation rules (brand beats reference): navy/green palette stays,
+Fraunces display + Archivo body stay, radius stays 2px, no shadows,
+no pill buttons, no serif removal. Not borrowed: the photo slider
+stays (Morris asked for it), no newsletter form (none exists),
+no language/dark-mode toggles, no accessibility button.
