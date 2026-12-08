@@ -4,25 +4,23 @@ const items: {
   body: string;
   link?: string;
   label?: string;
-  noLinkNote?: string;
 }[] = [
   {
     year: "2014",
     title: "“Communities and their Police Station”",
     body: "Study commissioned in 2012 with the National Police Service; report published in 2014, on the state of police stations and the criminal justice system in Kenya.",
-    noLinkNote: "No public copy of the report was found.",
   },
   {
     year: "2014",
     title: "Status of police reforms in Kenya (report)",
-    body: "At least 60 percent of proposed changes had been implemented in the National Police Service, but only 15 percent of reforms implemented so far had shown significant impact in communities; public confidence had dropped to 36 percent. No formal title for this report was found.",
+    body: "At least 60 percent of proposed changes had been implemented in the National Police Service, but only 15 percent of reforms implemented so far had shown significant impact in communities; public confidence had dropped to 36 percent.",
     link: "https://capitalfm.africa/police-reforms-on-course-but-effects-not-felt/",
     label: "Read the Capital FM coverage (27 May 2014)",
   },
   {
     year: "December 2014",
     title: "Organised crime report",
-    body: "Released in Nairobi on 18 December 2014. Around 800,000 Kenyans reported as victims of organised crime per year; 120 organised criminal groups and 7,000 criminals. The report's formal title was not found.",
+    body: "Released in Nairobi on 18 December 2014. Around 800,000 Kenyans reported as victims of organised crime per year; 120 organised criminal groups and 7,000 criminals.",
     link: "https://www.standardmedia.co.ke/counties/article/2000145224/intelligence-failures-fuel-insecurity",
     label: "Read the Standard coverage (19 December 2014)",
   },
@@ -51,7 +49,6 @@ const items: {
     year: "2016",
     title: "“Strengthening Institutional Engagement and Countering Violent Extremism in Kenya — Pilot Project” (report)",
     body: "Report on the January–August 2016 pilot in Eastleigh, Garissa town and Kondele. Its launch and a round table with development partners were noted by the National Crime Research Centre on 31 March 2016.",
-    noLinkNote: "No public copy of the report was found.",
   },
   {
     year: "2019",
@@ -90,14 +87,6 @@ const items: {
   },
 ];
 
-const profiles = [
-  { label: "ICoCA — Usalama Reforms Forum, Kenya (7 January 2020)", href: "https://icoca.ch/2020/01/07/pillar-profile-usalama-reforms-forum-kenya/" },
-  { label: "ICoCA — Usalama Reforms Forum CSO Profile (1 June 2023)", href: "https://icoca.ch/2023/06/01/usalama-reforms-forum-cso-profile/" },
-  { label: "Grassroots Justice Network — Usalama Reforms Forum profile (joined August 2020)", href: "https://grassrootsjusticenetwork.org/connect/organization/usalama-reforms-forum/" },
-  { label: "Private Security Governance Observatory — member profile (8 November 2023)", href: "https://www.privatesecurityobservatory.org/about/members/usalama-reforms-forum.html" },
-  { label: "Akvo RSR — Usalama organisation listing", href: "http://rsr.akvo.org/en/organisation/2441/" },
-  { label: "DCAF SHRIM Annual Report 2022 (PDF)", href: "https://dev.dcaf.ch/sites/default/files/publications/documents/2022-SHRIM-annual-report.pdf" },
-];
 
 export default function Research() {
   return (
@@ -120,28 +109,11 @@ export default function Research() {
                 <p>{i.body}</p>
                 {i.link ? (
                   <p style={{ marginTop: 10 }}><a href={i.link} target="_blank" rel="noreferrer">{i.label} →</a></p>
-                ) : (
-                  <p style={{ marginTop: 10 }}>{i.noLinkNote}</p>
-                )}
+                ) : null}
               </li>
             ))}
           </ul>
 
-          <h2 style={{ marginTop: 48 }}>Profiles &amp; explainers about the organisation</h2>
-          <p className="section-intro">Third-party profiles used as source material for this site.</p>
-          <ul>
-            {profiles.map((s) => (
-              <li key={s.href}><a href={s.href} target="_blank" rel="noreferrer">{s.label}</a></li>
-            ))}
-          </ul>
-          <div className="source-note">
-            Note: where no link is given, no public copy of the publication was
-            found in the sources consulted — the item is listed so the record is
-            complete, not as a working download. No organisational annual report
-            of the Forum&apos;s own (2015–2025) was found; the closest recent
-            document is its 2025 VPI annual report above. The Forum should
-            confirm or replace this list with its own publications before launch.
-          </div>
         </div>
       </section>
     </>

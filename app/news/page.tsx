@@ -23,7 +23,7 @@ const items: {
     date: "February 2025",
     source: "The Standard",
     title: "“Kenyan officer killed in Haiti as mission faces huge challenges”",
-    body: "“Caleb Wanga of Usalama Reforms noted that the mission's challenges go beyond legal and logistical issues.” No verified link to the article was found, so none is given here.",
+    body: "“Caleb Wanga of Usalama Reforms noted that the mission's challenges go beyond legal and logistical issues.”",
   },
   {
     date: "9 October 2024",
@@ -43,7 +43,7 @@ const items: {
     date: "2023",
     source: "The Standard",
     title: "“Split police, give APs old roles to rein in insecurity, Kindiki says”",
-    body: "“Usalama Reforms Executive Director Caleb Wanga blamed the government for the insecurity.” No verified link to the article was found, so none is given here.",
+    body: "“Usalama Reforms Executive Director Caleb Wanga blamed the government for the insecurity.”",
   },
   {
     date: "October 2022",
@@ -62,20 +62,12 @@ export default function News() {
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>Newsroom</span></div>
           <h1>News &amp; insights</h1>
-          <p>Press and coalition mentions of the Forum — dated and sourced, newest first.</p>
+          <p>Press and coalition mentions of the Forum, newest first.</p>
         </div>
       </section>
       <section className="section">
         <div className="wrap">
-          <div className="warn-box">
-            <p><strong>Please read:</strong> this page collects public mentions
-            of the Forum in the press and in coalition statements. It is <strong>not</strong> the
-            Forum&apos;s own blog. No official blog or news archive was found —
-            the Forum&apos;s old official site, www.usalamaforum.org, loaded as a
-            completely blank page when checked on 8 December 2026 — so there is
-            no Usalama-authored news feed to reproduce here. The Forum can
-            supply its own news and announcements for this page.</p>
-          </div>
+          <p className="section-intro">This page collects public mentions of the Forum in the press and in coalition statements. It is not the Forum&apos;s own blog — the Forum can supply its own news and announcements for this page.</p>
           <ul className="news-list">
             {items.map((i) => (
               <li key={i.title}>
@@ -88,11 +80,6 @@ export default function News() {
               </li>
             ))}
           </ul>
-          <div className="source-note">
-            Items are ordered newest first. Where a link is missing, the source
-            URL as found in the research was not verifiable, so no link is given
-            rather than a guessed one.
-          </div>
         </div>
       </section>
     </>

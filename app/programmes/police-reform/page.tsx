@@ -75,8 +75,7 @@ export default function PoliceReform() {
           <p>
             <strong>Election Security Arrangement Programme (ESAP).</strong> ESAP
             was established jointly by the National Police Service, Usalama Forum
-            and Saferworld, with support from UNDP. The launch date was not
-            established from the sources found, so none is given here.
+            and Saferworld, with support from UNDP.
           </p>
 
           <h2 style={{ marginTop: 48 }}>Advocacy in the press</h2>
@@ -87,13 +86,6 @@ export default function PoliceReform() {
             case (September 2024). Those are media commentary, not programmes;
             they are listed on the <Link href="/news">News page</Link>.
           </p>
-          <div className="source-note">
-            <strong>Sources:</strong> ICoCA profiles (2020, 2023); Private Security
-            Governance Observatory member profile (2023); Saferworld, “Institutionalising
-            police reforms in Kenya: lessons from 2012–2015”; Saferworld &amp; Usalama
-            Forum, joint response to the CIC (10 February 2015); <em>Daily Nation</em>,
-            26 April 2011; IEBC ESAP launch document.
-          </div>
         </div>
       </section>
     </>

@@ -36,9 +36,6 @@ export default function History() {
           <p style={{ marginTop: 32 }}>
             <Link href="/about">← Back to About Usalama</Link> · <Link href="/about/vision-mission-values">Vision, mission &amp; values →</Link>
           </p>
-          <div className="source-note">
-            Sources: ICoCA profiles (2020, 2023); Saferworld programme publications; Private Security Governance Observatory; Voluntary Principles Initiative Annual Report 2025.
-          </div>
         </div>
       </section>
     </>

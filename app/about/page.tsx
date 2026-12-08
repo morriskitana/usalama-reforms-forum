@@ -55,12 +55,6 @@ export default function About() {
               </span>
             </Link>
           </div>
-          <div className="source-note">
-            This site is a draft rebuild: the Forum should confirm current
-            leadership, programmes and contact details before a public launch.
-            Leadership, address and phone details differ between older and newer
-            sources; where they conflict, this site dates the claim or leaves it out.
-          </div>
         </div>
       </section>
     </>

@@ -52,9 +52,6 @@ export default function WhoWeAre() {
           <p style={{ marginTop: 32 }}>
             <Link href="/about">← Back to About Usalama</Link> · <Link href="/about/history">Our history →</Link>
           </p>
-          <div className="source-note">
-            Sources: ICoCA profiles (2020, 2023); Private Security Governance Observatory member profile (2023); Baseline Study on the Private Security Industry in Kenya (2019).
-          </div>
         </div>
       </section>
     </>

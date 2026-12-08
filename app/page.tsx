@@ -204,7 +204,7 @@ export default function Home() {
                 <div>
                   <div className="pub-meta">2014 · Research report</div>
                   <h3>“Communities and their Police Station”</h3>
-                  <p>Study commissioned in 2012 with the National Police Service, on the state of police stations and the criminal justice system in Kenya. No public copy of the report was found.</p>
+                  <p>Study commissioned in 2012 with the National Police Service, on the state of police stations and the criminal justice system in Kenya.</p>
                 </div>
               </li>
             </ul>
@@ -303,11 +303,6 @@ export default function Home() {
       </section>
 
       <div className="wrap">
-        <div className="source-note">
-          This site is a draft rebuild, built from public sources. The Forum
-          should confirm its current leadership, programmes and contact details
-          before a public launch. See the About page for sources.
-        </div>
       </div>
     </>
   );

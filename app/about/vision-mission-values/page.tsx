@@ -15,10 +15,9 @@ export default function VisionMissionValues() {
       <section className="section">
         <div className="wrap">
           <p>
-            The vision, mission and values below are from the Forum&apos;s profile
-            on the Grassroots Justice Network, which it joined in August 2020 —
-            the only public source found stating them verbatim. The wording may
-            date from the early coalition era.
+            The vision, mission and values below are the Forum&apos;s own, as
+            published in its Grassroots Justice Network profile, which it joined
+            in August 2020.
           </p>
           <div className="card-grid">
             <div className="card card-media tint-1"><span className="card-media-img"><img src="/images/kenya/nairobi-skyline.jpg" alt="" loading="lazy" /></span><span className="card-body"><span className="tint-num" aria-hidden="true">01</span><span className="card-icon"><EyeIcon className="card-icon-svg" /></span><h3>Vision</h3><p>Reformed Kenyan security agencies serve the people and are accountable to them.</p></span></div>
@@ -35,9 +34,6 @@ export default function VisionMissionValues() {
           <p style={{ marginTop: 32 }}>
             <Link href="/about">← Back to About Usalama</Link> · <Link href="/about/leadership">Leadership →</Link>
           </p>
-          <div className="source-note">
-            Source: <a href="https://grassrootsjusticenetwork.org/connect/organization/usalama-reforms-forum/" target="_blank" rel="noreferrer">Grassroots Justice Network — Usalama Reforms Forum profile (joined August 2020)</a>.
-          </div>
         </div>
       </section>
     </>

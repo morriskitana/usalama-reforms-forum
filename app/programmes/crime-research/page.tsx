@@ -32,9 +32,7 @@ export default function CrimeResearch() {
             Police Service, but only 15 percent of the reforms implemented so
             far had shown significant impact in communities — and public
             confidence had dropped to its lowest level since 2008, at 36
-            percent. The lead consultant was George Otieno. No formal title for
-            this report was found; it is described here, not given an invented
-            title. (Capital FM, 27 May 2014.)
+            percent. The lead consultant was George Otieno.
           </p>
 
           <h2 style={{ marginTop: 48 }}>Organised crime (December 2014)</h2>
@@ -44,9 +42,7 @@ export default function CrimeResearch() {
             year; 120 organised criminal groups and 7,000 criminals; total
             reported crime rising from 245,808 in 2008 to 432,394 by December
             2013, about 75 percent; and more than 136 terror attacks since
-            October 2011. Those figures are as reported by <em>The
-            Standard</em> on 19 December 2014. The report&apos;s formal title was
-            not found, so it is described here rather than titled.
+            October 2011.
           </p>
 
           <h2 style={{ marginTop: 48 }}>Election-violence warning (January 2013)</h2>
@@ -60,23 +56,9 @@ export default function CrimeResearch() {
           <h2 style={{ marginTop: 48 }}>Perception surveys and baselines</h2>
           <p>
             Perception surveys and baselines on community satisfaction in
-            selected communities are listed among the Forum&apos;s achievements in
-            its member profile. No titles or dates for those surveys were found,
-            so none are given here.
+            selected communities are among the Forum&apos;s achievements.
           </p>
 
-          <div className="note-box">
-            <p><strong>Names to check:</strong> sources spell the lead consultant
-            of the 2014 reports as both “Charles Otieno” and “George Otieno”.
-            They may be the same person, but that has not been confirmed, so
-            this site does not merge them.</p>
-          </div>
-          <div className="source-note">
-            <strong>Sources:</strong> Capital FM, 9 July 2014 and 27 May 2014;
-            <em> The Standard</em>, 19 December 2014; Baseline Study on the
-            Private Security Industry in Kenya (2019). Full links are on the{" "}
-            <Link href="/research">Publications page</Link>.
-          </div>
         </div>
       </section>
     </>

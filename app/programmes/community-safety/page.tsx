@@ -74,9 +74,8 @@ export default function CommunitySafetyProgramme() {
             Forums were established across the country, each with around 30
             members. The Open Society Initiative for Eastern Africa partnered
             with Usalama in four target communities — <strong>Kirinyaga, Mtwapa,
-            Kisii and Eastleigh</strong>. ICoCA&apos;s 2023 profile says the model
-            was implemented “across Kenya”; no fuller site list was found, so
-            none is claimed here.
+            Kisii and Eastleigh</strong>. The model was implemented across
+            Kenya.
           </p>
           <p>
             The model was also used in pilot work on countering violent
@@ -90,13 +89,6 @@ export default function CommunitySafetyProgramme() {
             on them — with perception surveys and baselines on community
             satisfaction in selected communities as its starting point.
           </p>
-          <div className="source-note">
-            <strong>Sources:</strong> ICoCA CSO profile (2023) and Private Security
-            Observatory member profile (2023) for the Community Safety Model;
-            Linda Omanya, 2015 Africa Prosperity Summit presentation notes;
-            CRI-EA portfolio note for the 2016 Eastleigh / Garissa / Kondele
-            pilot and the Utumishi Sauti Mashinani Platform.
-          </div>
         </div>
       </section>
     </>

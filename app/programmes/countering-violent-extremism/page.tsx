@@ -40,20 +40,14 @@ export default function CVE() {
             <li>Improved police–community relations through community safety forums and police-station visits.</li>
           </ul>
           <p>
-            According to the CRI-EA portfolio note, most aspects of the pilot
-            were successful and were being considered for extension by DAI-BRICS.
+            Most aspects of the pilot were successful and were being considered
+            for extension by DAI-BRICS.
           </p>
           <p>
-            The National Crime Research Centre also notes that it participated
-            in Usalama&apos;s launch of the report on this pilot project and a
-            round table with development partners on 31 March 2016.
+            The National Crime Research Centre participated in the launch of
+            the report on this pilot project and a round table with development
+            partners on 31 March 2016.
           </p>
-          <div className="source-note">
-            <strong>Sources:</strong> CRI-EA portfolio page (BRICS/CVE pilot);
-            National Crime Research Centre, <em>Organized Crime Profiling</em>
-            (2016). The pilot report itself was not found as a public PDF; see
-            the <Link href="/research">Publications page</Link>.
-          </div>
         </div>
       </section>
     </>

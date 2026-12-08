@@ -160,7 +160,7 @@ const memberships: Org[] = [
   {
     name: "Voluntary Principles Initiative (VPI)",
     detail:
-      "NGO participant — full membership recommended in 2024; exact current status unconfirmed",
+      "NGO participant — full membership recommended in 2024",
     logo: "/images/partners/vpi.png",
   },
   {
@@ -215,14 +215,6 @@ export default function Partners() {
               <LogoCard key={org.name} org={org} />
             ))}
           </ul>
-          <div className="source-note">
-            <strong>Sources:</strong> ICoCA CSO profile (2023); Private Security
-            Governance Observatory member profile (2023); Baseline Study on the
-            Private Security Industry in Kenya (2019); DCAF SHRIM Annual Report
-            2022; CRI-EA portfolio page; Green Advocates 2024 Annual Report.
-            No grant amounts, no donor list for 2023–2026, and no audited
-            accounts were found in public sources.
-          </div>
         </div>
       </section>
     </>

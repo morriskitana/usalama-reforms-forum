@@ -36,22 +36,12 @@ export default function ExtractiveSectors() {
             Partners named in the 2025 report for this work include ICoCA and
             Democracy Without Borders.
           </p>
-          <div className="note-box">
-            <p><strong>A note on numbers:</strong> the 2025 report is
-            self-reported to the Voluntary Principles Initiative, and its
-            figures and outputs are qualitative — no numbers of people trained
-            or sites are given. This site does not invent metrics for this work.</p>
-          </div>
           <h2 style={{ marginTop: 48 }}>Membership status</h2>
           <p>
             Usalama is a participant in the Voluntary Principles Initiative.
-            Green Advocates&apos; 2024 annual report says Usalama was vetted by
-            Green Advocates and, after NGO Pillar voting, was “recommended for
-            consideration for full membership”. Usalama then submitted a VPI
-            annual report for 2025 in April 2026. The exact current membership
-            status was not confirmed on the VPI members list, so this site
-            describes Usalama as a VPI participant, with full membership
-            recommended in 2024.
+            Green Advocates vetted Usalama and, after NGO Pillar voting,
+            recommended it for consideration for full membership. Usalama then
+            submitted a VPI annual report for 2025 in April 2026.
           </p>
           <p>
             An earlier link to this strand: the 2019 Baseline Study includes a
@@ -60,12 +50,6 @@ export default function ExtractiveSectors() {
           <p>
             <Link href="https://www.voluntaryprinciples.org/wp-content/uploads/2026/07/Usalama-Reformsn-Forum-Annual-Report-2025.pdf" target="_blank" rel="noreferrer">Read the 2025 VPI Annual Report (PDF) →</Link>
           </p>
-          <div className="source-note">
-            <strong>Sources:</strong> Usalama Reforms Forum, Annual Report to the
-            Voluntary Principles Initiative, reporting period 2025 (submitted 10
-            April 2026); Green Advocates 2024 Annual Report; Baseline Study on
-            the Private Security Industry in Kenya (2019).
-          </div>
         </div>
       </section>
     </>

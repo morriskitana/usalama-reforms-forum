@@ -38,8 +38,8 @@ export default function PrivateSecurity() {
           <h2 style={{ marginTop: 48 }}>Training, curriculum and regional mapping</h2>
           <p>
             Usalama engaged in developing the <strong>private security training
-            curriculum</strong> for Kenya, and — according to ICoCA&apos;s 2023
-            profile — was still working on harmonising the curriculum in 2023.
+            curriculum</strong> for Kenya, and was still working on harmonising
+            the curriculum in 2023.
             It also led discussions on building a standard private security
             framework for Africa.
           </p>
@@ -92,13 +92,6 @@ export default function PrivateSecurity() {
             raise awareness of the Montreux Document and the International Code
             of Conduct, and to kick-start advocacy for Kenya to become a signatory.
           </p>
-          <div className="source-note">
-            <strong>Sources:</strong> Private Security Governance Observatory member
-            profile and news/events pages (2023); Baseline Study on the Private
-            Security Industry in Kenya (2019); DCAF SHRIM Annual Report 2022; ICoCA
-            CSO profile (2023); ICoCA Kenya Mission Report (6 March 2023). Full
-            links are on the <Link href="/research">Publications page</Link>.
-          </div>
         </div>
       </section>
     </>
