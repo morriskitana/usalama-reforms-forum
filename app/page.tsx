@@ -104,23 +104,36 @@ export default function Home() {
 
       <section className="section section-alt" style={{ paddingTop: 0 }}>
         <div className="wrap">
-          <h2>Our programmes</h2>
+          <div className="section-kicker"><span>01 · Our programmes</span></div>
+          <h2>Six strands of work</h2>
           <p className="section-intro">
-            Six strands of work, built over more than fifteen years — from
-            constitutional submissions to community safety forums and research
-            that feeds policy.
+            Built over more than fifteen years — from constitutional
+            submissions to community safety forums and research that feeds
+            policy. The founding strand leads; the rest follow in number.
           </p>
-          <div className="grid-3">
-            {programmes.map((p) => (
-              <Link href={p.href} className="card card-link card-media" key={p.href}>
-                <span className="card-media-img"><img src={p.image} alt="" loading="lazy" /></span>
-                <span className="card-body">
+          <div className="feature-row">
+            <img src={programmes[0].image} alt="" loading="lazy" />
+            <div>
+              <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
+              <h3><Link href={programmes[0].href}>{programmes[0].title}</Link></h3>
+              <p>{programmes[0].body}</p>
+              <p style={{ marginTop: 12 }}>
+                <Link href={programmes[0].href} className="more">Read more →</Link>
+              </p>
+            </div>
+          </div>
+          <div>
+            {programmes.slice(1).map((p, i) => (
+              <div className="num-row" key={p.href}>
+                <span className="num-row-num">0{i + 1}</span>
+                <img className="num-row-thumb" src={p.image} alt="" loading="lazy" />
+                <div>
                   <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
-                  <h3>{p.title}</h3>
+                  <h3><Link href={p.href}>{p.title}</Link></h3>
                   <p>{p.body}</p>
-                  <span className="more">Read more →</span>
-                </span>
-              </Link>
+                  <Link href={p.href} className="more">Read more →</Link>
+                </div>
+              </div>
             ))}
           </div>
         </div>
@@ -128,51 +141,37 @@ export default function Home() {
 
       <section className="section">
         <div className="wrap">
-          <h2>How we work</h2>
+          <div className="section-kicker"><span>02 · How we work</span></div>
+          <h2>Four ways in</h2>
           <p className="section-intro">
             Usalama is a coordination and campaigning space for Kenyan and
             international civil society actors interested in security sector
             and police reform — not a security provider itself.
           </p>
-          <div className="grid-2">
-            <div className="card card-media">
-              <span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span>
-              <span className="card-body">
-              <span className="card-icon"><PeopleIcon className="card-icon-svg" /></span>
-              <h3>With communities</h3>
-              <p>Community policing programmes, community safety forums and engagement with police stations, community organisations and special interest groups.</p>
-              </span>
-            </div>
-            <div className="card card-media">
-              <span className="card-media-img"><img src="/images/kenya/kicc.jpg" alt="" loading="lazy" /></span>
-              <span className="card-body">
-              <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
-              <h3>With institutions</h3>
-              <p>Engagement with the National Police Service, the National Police Service Commission, the Independent Policing Oversight Authority, the Internal Affairs Unit and other oversight and policy actors.</p>
-              </span>
-            </div>
-            <div className="card card-media">
-              <span className="card-media-img"><img src="/images/real/guard-gate.jpg" alt="" loading="lazy" /></span>
-              <span className="card-body">
-              <span className="card-icon"><ScaleIcon className="card-icon-svg" /></span>
-              <h3>With the private security sector</h3>
-              <p>Training, awareness and monitoring around international standards, and harmonising the training curriculum for Kenya&apos;s private security industry.</p>
-              </span>
-            </div>
-            <div className="card card-media">
-              <span className="card-media-img"><img src="/images/programmes/crime-research.webp" alt="" loading="lazy" /></span>
-              <span className="card-body">
-              <span className="card-icon"><ChartIcon className="card-icon-svg" /></span>
-              <h3>With evidence</h3>
-              <p>Research that feeds policy — from submissions on policing legislation to studies on the capacity of police stations to provide services.</p>
-              </span>
-            </div>
+          <div>
+            {[
+              { n: "01", img: "/images/slide-1.jpg", Icon: PeopleIcon, title: "With communities", body: "Community policing programmes, community safety forums and engagement with police stations, community organisations and special interest groups." },
+              { n: "02", img: "/images/kenya/kicc.jpg", Icon: ShieldIcon, title: "With institutions", body: "Engagement with the National Police Service, the National Police Service Commission, the Independent Policing Oversight Authority, the Internal Affairs Unit and other oversight and policy actors." },
+              { n: "03", img: "/images/real/guard-gate.jpg", Icon: ScaleIcon, title: "With the private security sector", body: "Training, awareness and monitoring around international standards, and harmonising the training curriculum for Kenya's private security industry." },
+              { n: "04", img: "/images/programmes/crime-research.webp", Icon: ChartIcon, title: "With evidence", body: "Research that feeds policy — from submissions on policing legislation to studies on the capacity of police stations to provide services." },
+            ].map((r) => (
+              <div className="num-row" key={r.n}>
+                <span className="num-row-num">{r.n}</span>
+                <img className="num-row-thumb" src={r.img} alt="" loading="lazy" />
+                <div>
+                  <span className="card-icon"><r.Icon className="card-icon-svg" /></span>
+                  <h3>{r.title}</h3>
+                  <p>{r.body}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
       <section className="section section-alt" id="research-hub">
         <div className="wrap">
+          <div className="section-kicker"><span>03 · Research &amp; evidence</span></div>
           <h2>Research, Surveys &amp; Legislative Submissions</h2>
           <p className="section-intro">
             Evidence that feeds policy — reports, studies and briefs from the
@@ -229,6 +228,7 @@ export default function Home() {
 
       <section className="section">
         <div className="wrap">
+          <div className="section-kicker"><span>04 · Partners</span></div>
           <h2>Working with others</h2>
           <p className="section-intro">
             Usalama works through partnerships — with oversight bodies, government,
@@ -259,6 +259,7 @@ export default function Home() {
 
       <section className="section section-alt">
         <div className="wrap">
+          <div className="section-kicker"><span>05 · Newsroom</span></div>
           <h2>Latest Advocacy, Dialogues &amp; Statements</h2>
           <p className="section-intro">
             Public mentions of the Forum — press commentary and coalition

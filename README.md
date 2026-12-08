@@ -136,6 +136,25 @@ Card photos come from two sources:
 
 **Generated illustrative photographs** (made for this site; not real places, people or events) — hero slider `public/images/slide-1.jpg` (community forum), `slide-2.jpg` (guards at a building entrance, Nairobi dusk), `slide-3.jpg` (mining landscape, western Kenya), and `public/images/programmes/police-reform.webp`, `countering-violent-extremism.webp`, `crime-research.webp`. These are reused on programme, focus-area and community-safety cards where no suitable real photograph was found.
 
+## Design system
+
+`DESIGN.md` is the source of truth for every UI decision on this site
+(direction, tokens, components, do's and don'ts). In short: Warm Swiss
+Editorial adapted to the Forum brand — warm ivory paper, hairline rules
+instead of cards, numbered editorial rows, one green accent used only at
+decision points, no shadows anywhere, radius capped at 2px.
+
+Type is self-hosted (Latin subsets, `font-display: swap`):
+`public/fonts/fraunces-latin.woff2` (Fraunces, display) and
+`public/fonts/archivo-latin.woff2` (Archivo, body/UI). Both are open
+SIL OFL fonts from Google Fonts, downloaded 2026-12-08.
+
+The design was audited with the free Anti-Slop Design scanner
+(2026-12-08): 41/100 (grade C) before the revamp, 7/100 (grade A,
+zero high findings) after. The one remaining low finding is the
+programme/about cards, which are discrete destinations with photos —
+kept deliberately.
+
 ## Develop
 
 ```bash

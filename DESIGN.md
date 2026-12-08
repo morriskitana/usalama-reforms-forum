@@ -1,0 +1,191 @@
+# Usalama Reforms Forum — DESIGN.md
+
+Design system for the Usalama Reforms Forum website (Next.js, plain CSS).
+Source of truth for every UI decision on this site. When building or
+changing any page, follow this file; do not invent colours, fonts, spacing
+or component styles outside it.
+
+Built 2026-12-08 from three free Agensi skills (all free, no purchase):
+- DESIGN.md skill (Shogun Labs) — brand references pulled with the
+  `getdesign` CLI: Al Jazeera (flat news paper, hairline rules, one accent
+  as a marker, numbered rows) and Anthropic (warm ivory paper, sans lead
+  into serif sentence, ruled lists, no shadows).
+- Frontend Design skill (Shogun Labs) — commit to one bold direction.
+- Anti-Slop Design (Tanish Sharma) — scanned the codebase first
+  (41/100, grade C) and fixed the structural tells.
+
+## Direction
+
+**Warm Swiss Editorial, adapted to the Forum brand.** The site reads like
+a printed annual report: warm paper, hairline rules instead of cards,
+numbered rows, one green accent used as a marker pen, display serif
+headlines with negative tracking over a cold grotesque body. Brand
+guideline beats any reference: the Forum's navy and green stay.
+
+Three non-negotiables:
+1. **No shadows anywhere; separation by hairline rules only.**
+2. **One green accent, only at decision points** (CTAs, active states,
+   key numerals, the section eyebrow bar). Gold appears only on the
+   research spotlight badge.
+3. **Display type is Fraunces with negative tracking; body is Archivo;
+   every home section carries a number in the margin (01–06).**
+
+One memorable thing: the number-led editorial spine — big Fraunces
+numerals and hairline rules down the whole home page, like a report
+you can skim by the numbers.
+
+## 1. Visual theme & atmosphere
+
+A printed research journal, not a SaaS dashboard. Warm paper, dense
+real photography with square corners, type carrying the hierarchy.
+Light, light, dark rhythm: ivory bands end in the navy footer and the
+navy stats ledger. No gradients as decoration (the hero/CTA navy
+bands are flat brand colour), no blurred blobs, no glass.
+
+## 2. Colour palette & roles
+
+| Token | Hex | Role |
+|---|---|---|
+| `--navy` | #0a2540 | Dark bands, footer, spotlight card, headings on light |
+| `--navy-2` | #0e3357 | Dark band variation |
+| `--green` | #0f9d6a | The one accent: CTAs, links, active states, eyebrow bar |
+| `--green-dark` | #0b7a52 | Accent hover, meta labels |
+| `--green-soft` | #e6f5ee | Icon tiles, tinted panel |
+| `--paper` | #f8f7f2 | Page background (warm ivory) |
+| `--panel` | #efede6 | Alt-section background |
+| `--paper-text` | #f4f1ea | Text on dark surfaces (tinted off-white, never pure #fff) |
+| `--ink` | #14202c | Body text (tinted near-black, never pure #000) |
+| `--muted` | #5b6b7a | Secondary text |
+| `--line` | #dcd8cb | Hairline rules (warm-tinted) |
+| `--gold` | #c9a227 | Support only: research spotlight badge, warning boxes |
+
+Pure `#000` / `#fff` never appear as text or surface colour.
+
+## 3. Typography rules
+
+Self-hosted, Latin subsets only, `font-display: swap`:
+- **Fraunces** (variable, opsz 9–144, wght 400–900) —
+  `public/fonts/fraunces-latin.woff2`. Display face: h1, h2, quotes,
+  stats numerals, section numbers.
+- **Archivo** (variable, wght 400–700) —
+  `public/fonts/archivo-latin.woff2`. Text face: body, UI, labels,
+  buttons, metadata.
+
+| Token | Face | Size | Weight | Line height | Tracking | Use |
+|---|---|---|---|---|---|---|
+| Display | Fraunces | clamp(38px, 6vw, 64px) | 600 | 1.05 | -0.03em | Hero h1 |
+| H2 | Fraunces | clamp(28px, 4vw, 40px) | 600 | 1.15 | -0.03em | Section titles |
+| H3 | Fraunces | 20–24px | 600 | 1.25 | -0.02em | Card / row titles |
+| Lead | Archivo | 20px | 400 | 1.6 | 0 | Hero lede |
+| Body | Archivo | 16–17px | 400 | 1.6 | 0 | Body copy |
+| Small | Archivo | 14px | 400 | 1.5 | 0 | Secondary copy |
+| Label | Archivo | 12–13px | 700 | 1.35 | +0.12em uppercase | Kickers, meta, eyebrows |
+| Numeral | Fraunces | 34–40px | 600 | 1.1 | -0.02em | Stats, row numbers |
+
+Body measure for reading copy: 62–68ch. Never set body below 15px.
+
+## 4. Component stylings
+
+- **Buttons**: rectangular, radius 2px, padding 12px 20px, Archivo 600.
+  Primary: green fill, paper text. Ghost on dark: 1px paper border,
+  paper text. Hover: lift 2px, no shadow. No pill buttons.
+- **Header**: solid paper background, 1px hairline bottom border, no
+  blur, no shadow (scrolled state keeps the hairline only). Logo
+  72px, 52px when scrolled. Nav links get a green underline that
+  draws in on hover.
+- **Cards**: 1px hairline border, radius 2px, paper background.
+  No shadow on hover — border turns green instead. Cards are for
+  genuinely discrete objects only (destinations with a photo);
+  rows of text are numbered rows, not cards.
+- **Numbered rows** (`.num-row`): hairline top rule, big Fraunces
+  number (01–06) in green-dark, thumb at left (120px, square
+  corners), title + body + "Read more →". Used for programmes
+  (after the feature) and How we work.
+- **Feature row** (`.feature-row`): 7/5 split — photo left, text
+  right, hairline rule above and below. The lead item of a list.
+- **Section eyebrow lockup** (`.section-kicker`): an 8px green bar
+  flush against an uppercase label with its section number
+  ("01 · Our programmes"). Every home section opens with one.
+- **Stats ledger** (`.stats-inner`): one ruled row, Fraunces
+  numerals, hairline dividers between items, no boxes.
+- **Spotlight card**: navy fill, paper text, radius 2px, gold badge.
+- **Partner logos**: 4-column ruled index, logo on paper, name +
+  role below; dark logos sit on a navy tile.
+- **Dropdowns / mega menu**: paper background, 1px hairline border,
+  radius 2px, no shadow. Mega-menu feature panel stays navy.
+- **Icon tiles**: 48px, green-soft fill, green-dark glyph; turn
+  solid green with paper glyph on hover.
+- **Forms**: inputs 1px hairline border, radius 2px, paper fill.
+- **Footer**: navy, paper-muted text, hairline top rule on the
+  bottom bar.
+
+## 5. Layout principles
+
+- Container: 1120px, 24px gutters. Sections: 80px desktop, 48px mobile.
+- One alignment spine: everything left-aligned to the container edge.
+  Centering is a deliberate exception for one block (the CTA band),
+  never the default.
+- Asymmetry over thirds: 7/5 splits beat 6/6; feature + rows beat
+  three identical columns. No `repeat(3, 1fr)` grid anywhere.
+- Space rhythm: tight group 4/8/12/16; breath 48/80/128. Uniform
+  spacing everywhere is a flat page — vary density: tight block,
+  then air.
+- Breakpoints: 1020px (grids step down), 820px (single column,
+  hamburger menu), 480px (tight spacing). Mobile is a reflow, not a
+  shrink: decide what disappears at 320px.
+
+## 6. Depth & elevation
+
+Borders **or** shadows, never both — this system chooses borders.
+One elevation rule: none. Hairlines at 1px `--line`; strong rules
+at 2px navy for section boundaries. Photography supplies all depth.
+Dropdowns and menus use a 1px border only.
+
+## 7. Do's and don'ts
+
+Do:
+- Keep green to decision points; let hairlines and type do the rest.
+- Open every home section with the eyebrow lockup (green bar +
+  number + uppercase label).
+- Number rows (01, 02, 03) with the number in Fraunces.
+- Keep photography square-cornered and dense; real photos first,
+  generated images only where labelled as such in the README.
+- Set long copy in Archivo at 16–17px / 1.6; keep the 62–68ch measure.
+
+Don't:
+- Don't use shadows, blur, gradients or glass anywhere.
+- Don't round anything beyond 2px; no pill buttons or pill badges.
+- Don't use pure #000 / #fff as text or surface.
+- Don't use system font stacks, Inter, Roboto or Arial.
+- Don't add a third column of identical cards, a dark-mode toggle,
+  or any unrequested section, link or widget.
+- Don't use filler vocabulary (seamless, unleash, elevate, empower,
+  cutting-edge, robust, leverage, game-changer, next-gen).
+- Don't invent facts, metrics, dates, names, testimonials, partners
+  or logos. Real content or nothing.
+
+## 8. Responsive behaviour
+
+- ≤1020px: feature rows stack, partner index drops to 2 columns,
+  mega menu collapses to one column.
+- ≤820px: single column everywhere; nav hides behind the hamburger;
+  slider and stats reflow to one/two columns; section padding 48px.
+- ≤480px: tight gutters, hero type scales down, stats ledger wraps
+  to two columns.
+- Touch targets ≥44px. Focus ring: 3px green outline on every stop.
+- `prefers-reduced-motion`: all entrance animation rests, nothing
+  hidden without JavaScript.
+
+## 9. Agent prompt guide
+
+When building or changing UI on this site:
+1. Read this file first. Colours, fonts, spacing, radius and
+   component styles come from here only.
+2. Check the change against the Anti-Slop scan:
+   `python3 /tmp/slop_scan_run.py app components --top 8`
+   (script is a temp file, not part of the repo). Ship at grade A
+   (≤10, zero high findings) or B (≤24, no high findings).
+3. Keep the Forum brand (navy/green, official logo, real photos)
+   ahead of any reference system.
+4. Build, then verify live in a real browser after deploy
+   propagation; a fresh load can still show the old deploy.
