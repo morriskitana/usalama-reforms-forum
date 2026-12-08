@@ -4,6 +4,7 @@ export default function WhatWeAreNot() {
   return (
     <>
       <section className="page-hero page-hero--media" style={{ backgroundImage: "linear-gradient(90deg, rgba(10,37,64,0.97) 0%, rgba(10,37,64,0.88) 60%, rgba(10,37,64,0.62) 100%), url(/images/kenya/kenyatta-avenue.jpg)" }}>
+        <span className="page-echo" aria-hidden="true">Identity</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>About · What we are not</span></div>
           <h1>What we are not</h1>

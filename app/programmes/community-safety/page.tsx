@@ -5,6 +5,7 @@ export default function CommunitySafetyProgramme() {
   return (
     <>
       <section className="page-hero page-hero--media" style={{ backgroundImage: "linear-gradient(90deg, rgba(10,37,64,0.97) 0%, rgba(10,37,64,0.88) 60%, rgba(10,37,64,0.62) 100%), url(/images/slide-1.jpg)" }}>
+        <span className="page-echo" aria-hidden="true">Community</span>
         <div className="wrap page-hero-inner">
           <Link href="/programmes" className="back-link" style={{ color: "#8fe3bd" }}>← All programmes</Link>
           <div className="section-kicker"><span>Programmes · 03</span></div>
@@ -33,7 +34,7 @@ export default function CommunitySafetyProgramme() {
             associations, health facilities, local administration and police.
           </p>
           <div className="grid-2">
-            <div className="card card-media">
+            <div className="card card-media tint-1">
               <span className="card-media-img"><img src="/images/kenya/supreme-court.jpg" alt="" loading="lazy" /></span>
               <span className="card-body">
               <span className="card-icon"><ScaleIcon className="card-icon-svg" /></span>
@@ -41,7 +42,7 @@ export default function CommunitySafetyProgramme() {
               <p>Working through court users committees and elders to make justice reachable for communities.</p>
               </span>
             </div>
-            <div className="card card-media">
+            <div className="card card-media tint-2">
               <span className="card-media-img"><img src="/images/programmes/police-reform.webp" alt="" loading="lazy" /></span>
               <span className="card-body">
               <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
@@ -49,7 +50,7 @@ export default function CommunitySafetyProgramme() {
               <p>An accountability team connecting communities with policing services — and a way to challenge them.</p>
               </span>
             </div>
-            <div className="card card-media">
+            <div className="card card-media tint-3">
               <span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span>
               <span className="card-body">
               <span className="card-icon"><PeopleIcon className="card-icon-svg" /></span>
@@ -57,7 +58,7 @@ export default function CommunitySafetyProgramme() {
               <p>Youth-based prevention (including out-of-school youth in informal business), school-based prevention (guidance and counselling teachers, student delinquency) and women and gender-based prevention.</p>
               </span>
             </div>
-            <div className="card card-media">
+            <div className="card card-media tint-4">
               <span className="card-media-img"><img src="/images/programmes/crime-research.webp" alt="" loading="lazy" /></span>
               <span className="card-body">
               <span className="card-icon"><EyeIcon className="card-icon-svg" /></span>

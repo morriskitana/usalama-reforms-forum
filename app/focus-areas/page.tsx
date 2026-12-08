@@ -16,6 +16,7 @@ export default function FocusAreas() {
   return (
     <>
       <section className="page-hero">
+        <span className="page-echo" aria-hidden="true">Focus</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>Focus areas</span></div>
           <h1>Focus areas</h1>
@@ -25,10 +26,11 @@ export default function FocusAreas() {
       <section className="section">
         <div className="wrap">
           <div className="grid-2">
-            {areas.map((a) => (
-              <Link href={a.href} className="card card-link card-media" key={a.title}>
+            {areas.map((a, i) => (
+              <Link href={a.href} className={`card card-link card-media tint-${(i % 4) + 1}`} key={a.title}>
                 <span className="card-media-img"><img src={a.image} alt="" loading="lazy" /></span>
                 <span className="card-body">
+                  <span className="tint-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                   <span className="card-icon"><a.Icon className="card-icon-svg" /></span>
                   <h3>{a.title}</h3>
                   <p>{a.body}</p>

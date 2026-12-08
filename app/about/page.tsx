@@ -13,6 +13,7 @@ export default function About() {
   return (
     <>
       <section className="page-hero">
+        <span className="page-echo" aria-hidden="true">About</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>About</span></div>
           <h1>About Usalama</h1>
@@ -31,10 +32,11 @@ export default function About() {
             accountable to them.
           </p>
           <div className="card-grid">
-            {aboutPages.map((p) => (
-              <Link key={p.href} href={p.href} className="card card-link card-media">
+            {aboutPages.map((p, i) => (
+              <Link key={p.href} href={p.href} className={`card card-link card-media tint-${(i % 4) + 1}`}>
                 <span className="card-media-img"><img src={p.image} alt="" loading="lazy" /></span>
                 <span className="card-body">
+                  <span className="tint-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                   <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
                   <h3>{p.title}</h3>
                   <p>{p.desc}</p>
@@ -42,9 +44,10 @@ export default function About() {
                 </span>
               </Link>
             ))}
-            <Link href="/programmes" className="card card-link card-media">
+            <Link href="/programmes" className="card card-link card-media tint-2">
               <span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span>
               <span className="card-body">
+                <span className="tint-num" aria-hidden="true">06</span>
                 <span className="card-icon"><LayersIcon className="card-icon-svg" /></span>
                 <h3>Our programmes</h3>
                 <p>Six strands of work: police reform, private security, community safety, countering violent extremism, extractive sectors and crime research.</p>

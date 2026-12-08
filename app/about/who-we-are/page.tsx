@@ -5,6 +5,7 @@ export default function WhoWeAre() {
   return (
     <>
       <section className="page-hero page-hero--media" style={{ backgroundImage: "linear-gradient(90deg, rgba(10,37,64,0.97) 0%, rgba(10,37,64,0.88) 60%, rgba(10,37,64,0.62) 100%), url(/images/kenya/nairobi-skyline.jpg)" }}>
+        <span className="page-echo" aria-hidden="true">People</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>About · Who we are</span></div>
           <h1>Who we are</h1>
@@ -35,10 +36,11 @@ export default function WhoWeAre() {
               { href: "/programmes/countering-violent-extremism", image: "/images/programmes/countering-violent-extremism.webp", title: "Countering violent extremism", body: "The 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience.", Icon: EyeIcon },
               { href: "/programmes/extractive-sectors", image: "/images/slide-3.jpg", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies.", Icon: PickIcon },
               { href: "/programmes/crime-research", image: "/images/programmes/crime-research.webp", title: "Crime research & surveys", body: "Studies of police stations, the state of police reform and organised crime.", Icon: ChartIcon },
-            ].map((c) => (
-              <Link href={c.href} className="card card-link card-media" key={c.href}>
+            ].map((c, i) => (
+              <Link href={c.href} className={`card card-link card-media tint-${(i % 4) + 1}`} key={c.href}>
                 <span className="card-media-img"><img src={c.image} alt="" loading="lazy" /></span>
                 <span className="card-body">
+                  <span className="tint-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                   <span className="card-icon"><c.Icon className="card-icon-svg" /></span>
                   <h3>{c.title}</h3>
                   <p>{c.body}</p>

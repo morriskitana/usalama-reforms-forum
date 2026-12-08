@@ -218,3 +218,17 @@ Fraunces display + Archivo body stay, radius stays 2px, no shadows,
 no pill buttons, no serif removal. Not borrowed: the photo slider
 stays (Morris asked for it), no newsletter form (none exists),
 no language/dark-mode toggles, no accessibility button.
+
+Sitewide rollout (2026-12-08, Morris: "do the same to each and
+every page"): the utility bar and green footer caps are sitewide by
+construction (SiteChrome + global CSS). The echo device is now on
+every page hero (`.page-echo`, light paper stroke on the navy hero,
+hidden ≤820px) with a single-word echo per page: About, History,
+People, Identity, Leadership, Values, Focus, Research, Contact,
+Programmes, Reform, Security, Community, Peace, Extractive,
+Partners, News. Listing-card grids cycle the four tints with a big
+pale number in the card body (home programmes, Programmes index,
+Focus areas, About overview, Who we are, Vision/Mission/Values;
+Community safety themes take tints only — their titles are already
+numbered 1.–4.). Partner logo cards stay white; ruled lists
+(Research, News) take the hero echo only.

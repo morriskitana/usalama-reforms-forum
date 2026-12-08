@@ -14,6 +14,7 @@ export default function Programmes() {
   return (
     <>
       <section className="page-hero">
+        <span className="page-echo" aria-hidden="true">Programmes</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>Programmes</span></div>
           <h1>Programmes</h1>
@@ -23,10 +24,11 @@ export default function Programmes() {
       <section className="section">
         <div className="wrap">
           <div className="grid-2">
-            {strands.map((s) => (
-              <Link href={s.href} className="card card-link card-media" key={s.href}>
+            {strands.map((s, i) => (
+              <Link href={s.href} className={`card card-link card-media tint-${(i % 4) + 1}`} key={s.href}>
                 <span className="card-media-img"><img src={s.image} alt="" loading="lazy" /></span>
                 <span className="card-body">
+                  <span className="tint-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                   <span className="card-icon"><s.Icon className="card-icon-svg" /></span>
                   <h3>{s.title}</h3>
                   <p>{s.body}</p>

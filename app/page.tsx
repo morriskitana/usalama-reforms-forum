@@ -113,10 +113,11 @@ export default function Home() {
             policy.
           </p>
           <div className="card-grid">
-            {programmes.map((p) => (
-              <Link href={p.href} className="card card-link card-media" key={p.href}>
+            {programmes.map((p, i) => (
+              <Link href={p.href} className={`card card-link card-media tint-${(i % 4) + 1}`} key={p.href}>
                 <span className="card-media-img"><img src={p.image} alt="" loading="lazy" /></span>
                 <span className="card-body">
+                  <span className="tint-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                   <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
                   <h3>{p.title}</h3>
                   <p>{p.body}</p>

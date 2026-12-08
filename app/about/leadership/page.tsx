@@ -4,6 +4,7 @@ export default function Leadership() {
   return (
     <>
       <section className="page-hero page-hero--media" style={{ backgroundImage: "linear-gradient(90deg, rgba(10,37,64,0.97) 0%, rgba(10,37,64,0.88) 60%, rgba(10,37,64,0.62) 100%), url(/images/kenya/parliament.jpg)" }}>
+        <span className="page-echo" aria-hidden="true">Leadership</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>About · Leadership</span></div>
           <h1>Leadership</h1>

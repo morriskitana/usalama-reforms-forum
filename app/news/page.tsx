@@ -58,6 +58,7 @@ export default function News() {
   return (
     <>
       <section className="page-hero">
+        <span className="page-echo" aria-hidden="true">News</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>Newsroom</span></div>
           <h1>News &amp; insights</h1>

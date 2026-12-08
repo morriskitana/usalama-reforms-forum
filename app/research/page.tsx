@@ -103,6 +103,7 @@ export default function Research() {
   return (
     <>
       <section className="page-hero">
+        <span className="page-echo" aria-hidden="true">Research</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>Research & evidence</span></div>
           <h1>Publications &amp; research</h1>

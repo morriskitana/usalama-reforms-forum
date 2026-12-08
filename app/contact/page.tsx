@@ -14,6 +14,7 @@ export default function Contact() {
   return (
     <>
       <section className="page-hero">
+        <span className="page-echo" aria-hidden="true">Contact</span>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>Contact</span></div>
           <h1>Contact us</h1>
