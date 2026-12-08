@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   description:
     "Usalama Reforms Forum is a Kenyan public policy and research organisation working on security sector governance and reform, police accountability, private security governance and community safety.",
   icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: "/favicon.ico?v=2",
+    apple: "/apple-touch-icon.png?v=2",
   },
 };
 
