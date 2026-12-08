@@ -312,3 +312,15 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
   that a header leave-handler would kill the mega menu was wrong.
 - Scrolling the page also closes any open menu (listener added only
   while a menu is open). The mobile menu is unaffected.
+
+## Mega menu links must navigate (2026-12-08)
+
+- The outside-click dismiss listener must listen for `click`, NOT
+  `mousedown`. The mega menu sits outside `navRef`, so a `mousedown`
+  on one of its links closed the menu and unmounted the link before
+  the click event could complete — the link never navigated. With
+  `click`, the link navigates first and the menu closes after. The
+  About/Research dropdowns live inside `navRef`, which is why only
+  the mega menu was broken. (The earlier claim that "clicking inside
+  the mega menu counts as an outside-click, desired on navigation
+  anyway" was wrong — it killed the navigation.)

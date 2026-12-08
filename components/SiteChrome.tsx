@@ -90,10 +90,10 @@ export function SiteHeader() {
       }
     }
     document.addEventListener("keydown", onKey);
-    document.addEventListener("mousedown", onClick);
+    document.addEventListener("click", onClick);
     return () => {
       document.removeEventListener("keydown", onKey);
-      document.removeEventListener("mousedown", onClick);
+      document.removeEventListener("click", onClick);
     };
   }, []);
 
