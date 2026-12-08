@@ -90,8 +90,12 @@ export default function HeroSlider() {
           aria-hidden={i !== index}
           role="img"
           aria-label={i === index ? s.alt : undefined}
-          style={{ backgroundImage: `linear-gradient(100deg, rgba(10,37,64,0.92) 0%, rgba(10,37,64,0.62) 55%, rgba(10,37,64,0.25) 100%), url(${s.image})` }}
         >
+          <div
+            className="slide-bg"
+            aria-hidden="true"
+            style={{ backgroundImage: `linear-gradient(100deg, rgba(10,37,64,0.92) 0%, rgba(10,37,64,0.62) 55%, rgba(10,37,64,0.25) 100%), url(${s.image})` }}
+          />
           <div className="wrap slide-inner">
             <span className="eyebrow">{s.kicker}</span>
             <h1>{s.title}</h1>

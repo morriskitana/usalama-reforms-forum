@@ -252,3 +252,14 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
   programme-card icons where they match (shield, scale, people, eye,
   pick, chart). Icons sit left of the label; dropdown/mega icons are
   green-dark 20px, top-level 17px. Mobile menu uses the same icons.
+
+## Hero slider height & photo zoom (2026-12-08)
+
+- The slider never resizes between slides: all slides stack in one
+  grid cell (`display: grid` on `.slider`, every `.slide` at
+  `grid-area: 1 / 1`), so the height is always the tallest slide's
+  height. (The old absolute/relative switch let the height follow
+  whichever slide was active.)
+- The active slide's photo zooms in slowly (Ken Burns, scale 1 → 1.06
+  over 7s, `.slide-bg` element behind the text). No zoom under
+  reduced motion.
