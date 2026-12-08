@@ -29,7 +29,7 @@ export default function WhoWeAre() {
           <div className="grid-3">
             {[
               { href: "/programmes/police-reform", image: "/images/programmes/police-reform.webp", title: "Police reform & accountability", body: "Constitutional input, submissions on policing legislation, and the 2012–2015 programme with Saferworld.", Icon: ShieldIcon },
-              { href: "/programmes/private-security", image: "/images/slide-2.jpg", title: "Private security governance", body: "Research and advocacy for a regulated private security industry, from the 2019 Baseline Study to the 2022 guide.", Icon: ScaleIcon },
+              { href: "/programmes/private-security", image: "/images/real/guard-gate.jpg", title: "Private security governance", body: "Research and advocacy for a regulated private security industry, from the 2019 Baseline Study to the 2022 guide.", Icon: ScaleIcon },
               { href: "/programmes/community-safety", image: "/images/slide-1.jpg", title: "Community safety", body: "The Community Safety Model: people-centred policing through Community Safety Forums.", Icon: PeopleIcon },
               { href: "/programmes/countering-violent-extremism", image: "/images/programmes/countering-violent-extremism.webp", title: "Countering violent extremism", body: "The 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience.", Icon: EyeIcon },
               { href: "/programmes/extractive-sectors", image: "/images/slide-3.jpg", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies.", Icon: PickIcon },

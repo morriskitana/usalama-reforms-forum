@@ -15,7 +15,7 @@ import {
 
 const programmes = [
   { href: "/programmes/police-reform", image: "/images/programmes/police-reform.webp", title: "Police reform & accountability", body: "Constitutional input, submissions on policing legislation, and the 2012–2015 Saferworld programme — the Forum's founding work.", Icon: ShieldIcon },
-  { href: "/programmes/private-security", image: "/images/slide-2.jpg", title: "Private security governance", body: "From the 2019 Baseline Study to the 2022 civil society guide and the 2023 round table on international frameworks.", Icon: ScaleIcon },
+  { href: "/programmes/private-security", image: "/images/real/guard-gate.jpg", title: "Private security governance", body: "From the 2019 Baseline Study to the 2022 civil society guide and the 2023 round table on international frameworks.", Icon: ScaleIcon },
   { href: "/programmes/community-safety", image: "/images/slide-1.jpg", title: "Community safety", body: "The Community Safety Model: people-centred policing through Community Safety Forums in counties across Kenya.", Icon: PeopleIcon },
   { href: "/programmes/countering-violent-extremism", image: "/images/programmes/countering-violent-extremism.webp", title: "Countering violent extremism", body: "A 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience and an early-warning platform.", Icon: EyeIcon },
   { href: "/programmes/extractive-sectors", image: "/images/slide-3.jpg", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies in western Kenya, the coast and Migori.", Icon: PickIcon },
@@ -152,7 +152,7 @@ export default function Home() {
               </span>
             </div>
             <div className="card card-media">
-              <span className="card-media-img"><img src="/images/slide-2.jpg" alt="" loading="lazy" /></span>
+              <span className="card-media-img"><img src="/images/real/guard-gate.jpg" alt="" loading="lazy" /></span>
               <span className="card-body">
               <span className="card-icon"><ScaleIcon className="card-icon-svg" /></span>
               <h3>With the private security sector</h3>

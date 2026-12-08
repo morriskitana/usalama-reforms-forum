@@ -4,9 +4,11 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowLeftIcon, ArrowRightIcon, PauseIcon, PlayIcon } from "./icons";
 
-// Slider images are generated stand-in photographs (public/images/slide-*.jpg),
-// not the Forum's own photographs. Each slide keeps a navy gradient behind the
-// photo, so the slide stays readable even if an image file is missing.
+// Slider images: a mix of the Forum's own event photographs
+// (public/images/real/*.jpg, supplied by the Forum) and generated
+// stand-in photographs (public/images/slide-*.jpg). Each slide keeps a
+// navy gradient behind the photo, so the slide stays readable even if
+// an image file is missing.
 const slides = [
   {
     image: "/images/slide-1.jpg",
@@ -17,12 +19,12 @@ const slides = [
     alt: "A community safety forum meeting in a circle of chairs under an acacia tree",
   },
   {
-    image: "/images/slide-2.jpg",
+    image: "/images/real/guard-gate.jpg",
     kicker: "Private security governance",
     title: "Accountable private security, governed by international standards.",
     body: "From the 2019 Baseline Study to the 2022 civil society guide — research and advocacy for a regulated private security industry in Kenya.",
     cta: { href: "/programmes/private-security", label: "Explore the programme" },
-    alt: "Private security guards outside a glass office building in Nairobi at dusk",
+    alt: "A private security guard in a high-visibility vest at a gate in Nairobi",
   },
   {
     image: "/images/slide-3.jpg",
@@ -35,6 +37,26 @@ const slides = [
       external: true,
     },
     alt: "Small-scale gold-mining landscape in western Kenya at golden hour",
+  },
+  {
+    image: "/images/real/capacity-building-group.jpg",
+    kicker: "Private security governance",
+    title: "Building capacity for civil society and media.",
+    body: "Training civil society and media on private security governance in Kenya — the Forum's capacity-building work with the Private Security Governance Observatory.",
+    cta: { href: "/programmes/private-security", label: "Explore the programme" },
+    alt: "Participants of a Usalama capacity-building session on private security governance, group photo in front of the Forum's banner",
+  },
+  {
+    image: "/images/real/guide-launch.jpg",
+    kicker: "Private security governance",
+    title: "The 2022 civil society guide, launched.",
+    body: "Private security governance challenges and the relevance of international norms and best practices — a guide for civil society and media, Kenya.",
+    cta: {
+      href: "https://www.privatesecurityobservatory.org/media/pdf/baseline-studies/2022-03-private-security-governance-challenges-kenya.pdf",
+      label: "Read the guide (PDF)",
+      external: true,
+    },
+    alt: "The 2022 private security governance guide being presented at its launch",
   },
 ];
 
