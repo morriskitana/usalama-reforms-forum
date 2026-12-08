@@ -51,6 +51,23 @@ export default function Contact() {
           </form>
         </div>
       </section>
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <h2>Find us</h2>
+          <p className="section-intro">330 Diani Road (off Ole Odume Road), Kilimani, Nairobi.</p>
+          <div className="map-frame">
+            <iframe
+              title="Map — Usalama Reforms Forum office, 330 Diani Road, Kilimani, Nairobi"
+              src="https://maps.google.com/maps?q=330%20Diani%20Road%2C%20Kilimani%2C%20Nairobi%2C%20Kenya&z=16&output=embed"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+          <p style={{ marginTop: 16 }}>
+            <a className="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=330+Diani+Road%2C+Kilimani%2C+Nairobi%2C+Kenya" target="_blank" rel="noreferrer">Get directions</a>
+          </p>
+        </div>
+      </section>
     </>
   );
 }
