@@ -122,6 +122,20 @@ text badge, not a drawn logo):
 - Outstanding Police Service Awards (OPSA) Steering Committee — an awards programme, not an organisation with a brand.
 - Private security providers and industry associations — a generic grouping, not one organisation.
 
+## Photographs
+
+Card photos come from two sources:
+
+**Real photographs of Kenya (Wikimedia Commons)** — in `public/images/kenya/`:
+- `nairobi-skyline.jpg` — Nairobi skyline (KICC visible). Photo: Cynthia Omondi, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Skyline_of_Nairobi_05.jpg
+- `kicc.jpg` — Kenyatta International Convention Centre, Nairobi. Photo: IndicibleEspace, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Kenyatta_International_Convention_Centre,_Nairobi,_by_Karl_Henrik_N%C3%B8stvik_architect,_general.jpg
+- `supreme-court.jpg` — Supreme Court of Kenya, Nairobi (KICC behind). Photo: Francis Akuka for the Wikimedia Foundation, CC0. Source: https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Kenya_05.jpg
+- `parliament.jpg` — Parliament Buildings, Nairobi. Photo: Jorge Láscar, CC BY-SA 2.0. Source: https://commons.wikimedia.org/wiki/File:Parliament_Buildings,_Nairobi,_Kenya-21April2010.jpg
+- `kenyatta-avenue.jpg` — Kenyatta Avenue, Nairobi (matatus, traffic police, city towers). Photo: Bahnfrend, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Kenyatta_Avenue,_Nairobi,_2025_(03).jpg
+- `uhuru-gardens.jpg` — Uhuru Gardens National Monument and Museum, Nairobi. Photo: Netram01, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Uhuru-Gardens-National-Monument-and-Museum-Nairobi.jpg
+
+**Generated illustrative photographs** (made for this site; not real places, people or events) — hero slider `public/images/slide-1.jpg` (community forum), `slide-2.jpg` (guards at a building entrance, Nairobi dusk), `slide-3.jpg` (mining landscape, western Kenya), and `public/images/programmes/police-reform.webp`, `countering-violent-extremism.webp`, `crime-research.webp`. These are reused on programme, focus-area and community-safety cards where no suitable real photograph was found.
+
 ## Develop
 
 ```bash

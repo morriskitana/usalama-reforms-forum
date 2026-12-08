@@ -19,9 +19,9 @@ export default function VisionMissionValues() {
             date from the early coalition era.
           </p>
           <div className="grid-3">
-            <div className="card"><span className="card-icon"><EyeIcon className="card-icon-svg" /></span><h3>Vision</h3><p>Reformed Kenyan security agencies serve the people and are accountable to them.</p></div>
-            <div className="card"><span className="card-icon"><TargetIcon className="card-icon-svg" /></span><h3>Mission</h3><p>Ensure citizens&apos; participation in security sector reform and its implementation.</p></div>
-            <div className="card"><span className="card-icon"><HeartIcon className="card-icon-svg" /></span><h3>Values</h3><p>A citizen-centred approach is at the heart of democratic policing; civil society must have a role in security sector reform; human security is a human right.</p></div>
+            <div className="card card-media"><span className="card-media-img"><img src="/images/kenya/nairobi-skyline.jpg" alt="" loading="lazy" /></span><span className="card-body"><span className="card-icon"><EyeIcon className="card-icon-svg" /></span><h3>Vision</h3><p>Reformed Kenyan security agencies serve the people and are accountable to them.</p></span></div>
+            <div className="card card-media"><span className="card-media-img"><img src="/images/programmes/countering-violent-extremism.webp" alt="" loading="lazy" /></span><span className="card-body"><span className="card-icon"><TargetIcon className="card-icon-svg" /></span><h3>Mission</h3><p>Ensure citizens&apos; participation in security sector reform and its implementation.</p></span></div>
+            <div className="card card-media"><span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span><span className="card-body"><span className="card-icon"><HeartIcon className="card-icon-svg" /></span><h3>Values</h3><p>A citizen-centred approach is at the heart of democratic policing; civil society must have a role in security sector reform; human security is a human right.</p></span></div>
           </div>
           <p style={{ marginTop: 20 }}>
             The full values list also includes: community engagement and

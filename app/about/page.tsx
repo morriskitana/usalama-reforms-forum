@@ -2,11 +2,11 @@ import Link from "next/link";
 import { ClockIcon, CompassIcon, EyeIcon, LayersIcon, PeopleIcon, SlashIcon } from "../../components/icons";
 
 const aboutPages = [
-  { href: "/about/who-we-are", title: "Who we are", desc: "A Nairobi-based public policy and research organisation", Icon: CompassIcon },
-  { href: "/about/history", title: "Our history", desc: "From the 2008 coalition to today", Icon: ClockIcon },
-  { href: "/about/vision-mission-values", title: "Vision, mission & values", desc: "What guides the Forum's work", Icon: EyeIcon },
-  { href: "/about/leadership", title: "Leadership", desc: "National Coordinator and the team", Icon: PeopleIcon },
-  { href: "/about/what-we-are-not", title: "What we are not", desc: "Clearing up common confusions", Icon: SlashIcon },
+  { href: "/about/who-we-are", image: "/images/kenya/nairobi-skyline.jpg", title: "Who we are", desc: "A Nairobi-based public policy and research organisation", Icon: CompassIcon },
+  { href: "/about/history", image: "/images/kenya/uhuru-gardens.jpg", title: "Our history", desc: "From the 2008 coalition to today", Icon: ClockIcon },
+  { href: "/about/vision-mission-values", image: "/images/programmes/countering-violent-extremism.webp", title: "Vision, mission & values", desc: "What guides the Forum's work", Icon: EyeIcon },
+  { href: "/about/leadership", image: "/images/kenya/parliament.jpg", title: "Leadership", desc: "National Coordinator and the team", Icon: PeopleIcon },
+  { href: "/about/what-we-are-not", image: "/images/kenya/kenyatta-avenue.jpg", title: "What we are not", desc: "Clearing up common confusions", Icon: SlashIcon },
 ];
 
 export default function About() {
@@ -31,18 +31,24 @@ export default function About() {
           </p>
           <div className="grid-3">
             {aboutPages.map((p) => (
-              <Link key={p.href} href={p.href} className="card card-link">
-                <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
-                <h3>{p.title}</h3>
-                <p>{p.desc}</p>
-                <span className="more">Read more →</span>
+              <Link key={p.href} href={p.href} className="card card-link card-media">
+                <span className="card-media-img"><img src={p.image} alt="" loading="lazy" /></span>
+                <span className="card-body">
+                  <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
+                  <h3>{p.title}</h3>
+                  <p>{p.desc}</p>
+                  <span className="more">Read more →</span>
+                </span>
               </Link>
             ))}
-            <Link href="/programmes" className="card card-link">
-              <span className="card-icon"><LayersIcon className="card-icon-svg" /></span>
-              <h3>Our programmes</h3>
-              <p>Six strands of work: police reform, private security, community safety, countering violent extremism, extractive sectors and crime research.</p>
-              <span className="more">Explore programmes →</span>
+            <Link href="/programmes" className="card card-link card-media">
+              <span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span>
+              <span className="card-body">
+                <span className="card-icon"><LayersIcon className="card-icon-svg" /></span>
+                <h3>Our programmes</h3>
+                <p>Six strands of work: police reform, private security, community safety, countering violent extremism, extractive sectors and crime research.</p>
+                <span className="more">Explore programmes →</span>
+              </span>
             </Link>
           </div>
           <h2 style={{ marginTop: 48 }}>Sources</h2>

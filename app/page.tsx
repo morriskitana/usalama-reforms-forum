@@ -60,7 +60,9 @@ export default function Home() {
       <section className="section">
         <div className="wrap">
           <div className="grid-2">
-            <div className="card card-feature">
+            <div className="card card-feature card-media">
+              <span className="card-media-img"><img src="/images/kenya/nairobi-skyline.jpg" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><CompassIcon className="card-icon-svg" /></span>
               <h2>Who we are</h2>
               <p>
@@ -74,8 +76,11 @@ export default function Home() {
               <p style={{ marginTop: 12 }}>
                 <Link href="/about" className="more">More about us →</Link>
               </p>
+              </span>
             </div>
-            <div className="card card-feature">
+            <div className="card card-feature card-media">
+              <span className="card-media-img"><img src="/images/kenya/parliament.jpg" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><LayersIcon className="card-icon-svg" /></span>
               <h2>What we do</h2>
               <p>
@@ -87,6 +92,7 @@ export default function Home() {
               <p style={{ marginTop: 12 }}>
                 <Link href="/programmes" className="more">See our programmes →</Link>
               </p>
+              </span>
             </div>
           </div>
           <div className="quote" style={{ marginTop: 20 }}>
@@ -129,25 +135,37 @@ export default function Home() {
             and police reform — not a security provider itself.
           </p>
           <div className="grid-2">
-            <div className="card">
+            <div className="card card-media">
+              <span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><PeopleIcon className="card-icon-svg" /></span>
               <h3>With communities</h3>
               <p>Community policing programmes, community safety forums and engagement with police stations, community organisations and special interest groups.</p>
+              </span>
             </div>
-            <div className="card">
+            <div className="card card-media">
+              <span className="card-media-img"><img src="/images/kenya/kicc.jpg" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
               <h3>With institutions</h3>
               <p>Engagement with the National Police Service, the National Police Service Commission, the Independent Policing Oversight Authority, the Internal Affairs Unit and other oversight and policy actors.</p>
+              </span>
             </div>
-            <div className="card">
+            <div className="card card-media">
+              <span className="card-media-img"><img src="/images/slide-2.jpg" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><ScaleIcon className="card-icon-svg" /></span>
               <h3>With the private security sector</h3>
               <p>Training, awareness and monitoring around international standards, and harmonising the training curriculum for Kenya&apos;s private security industry.</p>
+              </span>
             </div>
-            <div className="card">
+            <div className="card card-media">
+              <span className="card-media-img"><img src="/images/programmes/crime-research.webp" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><ChartIcon className="card-icon-svg" /></span>
               <h3>With evidence</h3>
               <p>Research that feeds policy — from submissions on policing legislation to studies on the capacity of police stations to provide services.</p>
+              </span>
             </div>
           </div>
         </div>

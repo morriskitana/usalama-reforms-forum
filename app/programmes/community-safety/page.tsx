@@ -32,25 +32,37 @@ export default function CommunitySafetyProgramme() {
             associations, health facilities, local administration and police.
           </p>
           <div className="grid-2">
-            <div className="card">
+            <div className="card card-media">
+              <span className="card-media-img"><img src="/images/kenya/supreme-court.jpg" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><ScaleIcon className="card-icon-svg" /></span>
               <h3>1. Access to justice</h3>
               <p>Working through court users committees and elders to make justice reachable for communities.</p>
+              </span>
             </div>
-            <div className="card">
+            <div className="card card-media">
+              <span className="card-media-img"><img src="/images/programmes/police-reform.webp" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
               <h3>2. Access to policing &amp; accountability</h3>
               <p>An accountability team connecting communities with policing services — and a way to challenge them.</p>
+              </span>
             </div>
-            <div className="card">
+            <div className="card card-media">
+              <span className="card-media-img"><img src="/images/slide-1.jpg" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><PeopleIcon className="card-icon-svg" /></span>
               <h3>3. Community safety initiatives</h3>
               <p>Youth-based prevention (including out-of-school youth in informal business), school-based prevention (guidance and counselling teachers, student delinquency) and women and gender-based prevention.</p>
+              </span>
             </div>
-            <div className="card">
+            <div className="card card-media">
+              <span className="card-media-img"><img src="/images/programmes/crime-research.webp" alt="" loading="lazy" /></span>
+              <span className="card-body">
               <span className="card-icon"><EyeIcon className="card-icon-svg" /></span>
               <h3>4. Crime Observatory — the “crime clock”</h3>
               <p>The chief, children&apos;s officer, Administration Police and Kenya Police sharing data on crime trends.</p>
+              </span>
             </div>
           </div>
 
