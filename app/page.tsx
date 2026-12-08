@@ -33,7 +33,7 @@ const stats = [
 const featuredPartners = [
   { name: "Geneva Centre for Security Sector Governance (DCAF)", role: "Funder & technical partner", logo: "/images/partners/dcaf.png", dark: true },
   { name: "International Code of Conduct Association (ICoCA)", role: "CSO member since September 2016", logo: "/images/partners/icoca.png", dark: true },
-  { name: "Saferworld", role: "Founding member & programme partner", logo: "/images/partners/saferworld.png" },
+  { name: "Saferworld", role: "Founding member & programme partner", logo: "/images/partners/saferworld.svg", dark: true },
   { name: "National Police Service (NPS)", role: "Partner", logo: "/images/partners/nps-kenya.png" },
   { name: "Independent Policing Oversight Authority (IPOA)", role: "Partner", logo: "/images/partners/ipoa-kenya.png" },
   { name: "Kenya National Commission on Human Rights (KNCHR)", role: "Partner", logo: "/images/partners/knchr.png", dark: true },

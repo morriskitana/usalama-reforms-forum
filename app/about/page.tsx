@@ -55,16 +55,6 @@ export default function About() {
               </span>
             </Link>
           </div>
-          <h2 style={{ marginTop: 48 }}>Sources</h2>
-          <ul>
-            <li><a href="https://icoca.ch/2020/01/07/pillar-profile-usalama-reforms-forum-kenya/" target="_blank" rel="noreferrer">ICoCA — “USALAMA REFORMS FORUM, KENYA” (7 January 2020)</a></li>
-            <li><a href="https://icoca.ch/2023/06/01/usalama-reforms-forum-cso-profile/" target="_blank" rel="noreferrer">ICoCA — “USALAMA REFORMS FORUM – CSO PROFILE” (1 June 2023)</a></li>
-            <li><a href="https://grassrootsjusticenetwork.org/connect/organization/usalama-reforms-forum/" target="_blank" rel="noreferrer">Grassroots Justice Network — Usalama Reforms Forum profile (vision, mission, values; joined August 2020)</a></li>
-            <li><a href="https://www.privatesecurityobservatory.org/about/members/usalama-reforms-forum.html" target="_blank" rel="noreferrer">Private Security Governance Observatory — member profile (8 November 2023)</a></li>
-            <li><a href="https://www.voluntaryprinciples.org/wp-content/uploads/2026/07/Usalama-Reformsn-Forum-Annual-Report-2025.pdf" target="_blank" rel="noreferrer">Voluntary Principles Initiative — Usalama Reforms Forum Annual Report 2025 (PDF, submitted 10 April 2026)</a></li>
-            <li><a href="https://www.democracywithoutborders.org/team_member/caleb-wanga/" target="_blank" rel="noreferrer">Democracy Without Borders — Caleb Wanga profile</a></li>
-            <li><a href="https://rsr.akvo.org/organisation/2441/" target="_blank" rel="noreferrer">Akvo RSR — Usalama organisation listing</a></li>
-          </ul>
           <div className="source-note">
             This site is a draft rebuild: the Forum should confirm current
             leadership, programmes and contact details before a public launch.

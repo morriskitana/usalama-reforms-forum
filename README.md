@@ -97,7 +97,7 @@ Logos remain the property of their owners.
 | Fight for Peace International | `fight-for-peace.png` | https://fightforpeace.net/wp-content/uploads/2026/09/cropped-FFP-New-Logo-No-Background-192x192.png |
 | Embassy of Switzerland in Nairobi | `switzerland.svg` | https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_Switzerland.svg (Swiss federal arms; the FDFA site blocked downloads) |
 | Democracy Without Borders | `democracy-without-borders.svg` | https://www.democracywithoutborders.org/files/dwb_logo.svg |
-| Saferworld | `saferworld.png` | https://graph.facebook.com/Saferworld/picture?width=500&height=500 (official Facebook avatar — the "S" mark only; the full wordmark could not be retrieved, saferworld sites block downloads) |
+| Saferworld | `saferworld.svg` | Supplied by Morris 2026-12-08 — official white wordmark lockup ("SAFERWORLD" + "PREVENTING VIOLENT CONFLICT. BUILDING SAFER LIVES."), shown on a navy tile (`dark: true`) because the mark is white |
 | African Private Security Governance Observatory | `psg-observatory.png` | https://www.privatesecurityobservatory.org/media/images/logo/en.png |
 | Africa Coalition for Corporate Accountability (ACCA) | `acca.png` | https://accahumanrights.org/images/logo/accalogo.png |
 | Voluntary Principles Initiative (VPI) | `vpi.png` | https://www.voluntaryprinciples.org/wp-content/themes/voluntaryprinciples2019/img/logo@2x.png |

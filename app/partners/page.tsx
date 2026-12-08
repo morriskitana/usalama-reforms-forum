@@ -126,7 +126,8 @@ const partners: Org[] = [
   {
     name: "Saferworld",
     detail: "Founding member of the Forum; programme partner 2012–2015 and earlier",
-    logo: "/images/partners/saferworld.png",
+    logo: "/images/partners/saferworld.svg",
+    dark: true,
   },
   {
     name: "Private security providers and industry associations in Kenya",
