@@ -127,7 +127,6 @@ export function SiteHeader() {
     <div
       className="nav-item"
       onMouseEnter={() => setOpenMenu(id)}
-      onMouseLeave={() => setOpenMenu(null)}
     >
       <div className="nav-top">
         <Link href={href} className={`nav-top-link${active ? " active" : ""}`} onClick={() => setOpenMenu(null)}>
@@ -183,8 +182,7 @@ export function SiteHeader() {
             <div
               className="nav-item"
               onMouseEnter={() => setOpenMenu("programmes")}
-              onMouseLeave={() => setOpenMenu(null)}
-            >
+                    >
               <div className="nav-top">
                 <Link href="/programmes" className={`nav-top-link${section === "programmes" ? " active" : ""}`} onClick={() => setOpenMenu(null)}>
                   <LayersIcon className="nav-icon-svg" />
@@ -202,37 +200,7 @@ export function SiteHeader() {
                   <ChevronDownIcon className={`nav-chevron${openMenu === "programmes" ? " open" : ""}`} />
                 </button>
               </div>
-              {openMenu === "programmes" && (
-                <div className="mega-menu" onKeyDown={onPanelKeyDown}>
-                  <div className="wrap mega-inner">
-                    <div className="mega-grid">
-                      {programmeLinks.map((l) => (
-                        <Link href={l.href} key={l.href} className="mega-link" onClick={() => setOpenMenu(null)}>
-                          <span className="menu-icon"><l.Icon className="menu-icon-svg" /></span>
-                          <span>
-                            <span className="dropdown-title">{l.title}</span>
-                            <span className="dropdown-desc">{l.desc}</span>
-                          </span>
-                        </Link>
-                      ))}
-                    </div>
-                    <a
-                      className="mega-feature"
-                      href="https://www.voluntaryprinciples.org/wp-content/uploads/2026/07/Usalama-Reformsn-Forum-Annual-Report-2025.pdf"
-                      target="_blank"
-                      rel="noreferrer"
-                      onClick={() => setOpenMenu(null)}
-                    >
-                      <span className="mega-feature-kicker">Featured report · 2025</span>
-                      <span className="mega-feature-title">Annual Report to the Voluntary Principles Initiative</span>
-                      <span className="mega-feature-desc">
-                        Human rights work in extractive-sector security in western Kenya, the coast and Migori County.
-                      </span>
-                      <span className="mega-feature-more">Read the report (PDF) →</span>
-                    </a>
-                  </div>
-                </div>
-              )}
+
             </div>
 
             {menuButton("research", "Research", "/research", section === "research", DocumentIcon)}
@@ -254,6 +222,38 @@ export function SiteHeader() {
           </button>
         </div>
       </div>
+
+      {openMenu === "programmes" && (
+        <div className="mega-menu" onKeyDown={onPanelKeyDown}>
+          <div className="wrap mega-inner">
+            <div className="mega-grid">
+              {programmeLinks.map((l) => (
+                <Link href={l.href} key={l.href} className="mega-link" onClick={() => setOpenMenu(null)}>
+                  <span className="menu-icon"><l.Icon className="menu-icon-svg" /></span>
+                  <span>
+                    <span className="dropdown-title">{l.title}</span>
+                    <span className="dropdown-desc">{l.desc}</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+            <a
+              className="mega-feature"
+              href="https://www.voluntaryprinciples.org/wp-content/uploads/2026/07/Usalama-Reformsn-Forum-Annual-Report-2025.pdf"
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => setOpenMenu(null)}
+            >
+              <span className="mega-feature-kicker">Featured report · 2025</span>
+              <span className="mega-feature-title">Annual Report to the Voluntary Principles Initiative</span>
+              <span className="mega-feature-desc">
+                Human rights work in extractive-sector security in western Kenya, the coast and Migori County.
+              </span>
+              <span className="mega-feature-more">Read the report (PDF) →</span>
+            </a>
+          </div>
+        </div>
+      )}
 
       {mobileOpen && (
         <div className="mobile-menu" id="mobile-menu">

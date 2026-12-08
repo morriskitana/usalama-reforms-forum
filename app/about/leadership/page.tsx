@@ -28,12 +28,6 @@ export default function Leadership() {
             <strong>Size:</strong> a dedicated team of four officers (2023),
             working with partners and volunteers across different communities.
           </p>
-          <p>
-            <strong>Earlier leadership (historical, not current):</strong> in
-            2011 the Forum&apos;s chair was Peter Kariuki, with Jacob Atiang on the
-            secretariat and Philip Onguje as coordinator. In 2015 Linda Omanya
-            was Coordinator of the Usalama Forum.
-          </p>
           <p style={{ marginTop: 32 }}>
             <Link href="/about">← Back to About Usalama</Link> · <Link href="/about/what-we-are-not">What we are not →</Link>
           </p>

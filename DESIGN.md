@@ -263,3 +263,14 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
 - The active slide's photo zooms in slowly (Ken Burns, scale 1 → 1.06
   over 7s, `.slide-bg` element behind the text). No zoom under
   reduced motion.
+
+## Mega menu & nav spacing (2026-12-08)
+
+- The mega menu is a direct child of the header, absolutely positioned
+  at `top: 100%` — it always sits directly below the whole header,
+  never overlapping the nav row. (The old `position: fixed; top: 81px`
+  predated the utility bar and covered the nav labels once the header
+  grew taller.) Menus close when the mouse leaves the header.
+- Nav spacing tightened: 2px gaps, 8–9px horizontal link padding.
+  (Also fixed: the icon rule used `.nav a` and caught the mega-feature
+  card — now scoped to `.nav > a`.)
