@@ -127,6 +127,24 @@ h1, h2 { font-family: Georgia, "Times New Roman", serif; }
   .hero-inner { padding: 52px 0 44px; }
 }
 
+/* Partner logos */
+.logo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 0; list-style: none; margin: 0 0 32px; }
+.logo-card { border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: #fff; display: flex; flex-direction: column; gap: 14px; }
+.logo-frame { height: 76px; display: flex; align-items: center; justify-content: center; }
+.logo-frame img { max-height: 72px; max-width: 100%; width: auto; height: auto; object-fit: contain; }
+.logo-frame.logo-tall { height: 100px; }
+.logo-frame.logo-tall img { max-height: 96px; }
+.logo-frame.logo-dark { background: var(--navy); border-radius: 8px; padding: 10px 14px; }
+.logo-fallback-text { font-weight: 800; color: var(--navy); font-size: 17px; line-height: 1.25; text-align: center; }
+.logo-name { font-weight: 700; color: var(--navy); font-size: 15px; line-height: 1.3; }
+.logo-role { color: var(--muted); font-size: 13px; margin: 4px 0 0; }
+@media (max-width: 1020px) {
+  .logo-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .logo-grid { grid-template-columns: 1fr; }
+}
+
 /* ---------- Modern navigation: dropdowns, mega menu, mobile menu ---------- */
 .nav-wrap { position: relative; display: flex; align-items: center; }
 .nav-item { position: relative; }

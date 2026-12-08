@@ -26,6 +26,17 @@ const stats = [
   { value: "12", label: "Publications & reports listed" },
 ];
 
+const featuredPartners = [
+  { name: "Geneva Centre for Security Sector Governance (DCAF)", role: "Funder & technical partner", logo: "/images/partners/dcaf.png", dark: true },
+  { name: "International Code of Conduct Association (ICoCA)", role: "CSO member since September 2016", logo: "/images/partners/icoca.png", dark: true },
+  { name: "Saferworld", role: "Founding member & programme partner", logo: "/images/partners/saferworld.png" },
+  { name: "National Police Service (NPS)", role: "Partner", logo: "/images/partners/nps-kenya.png" },
+  { name: "Independent Policing Oversight Authority (IPOA)", role: "Partner", logo: "/images/partners/ipoa-kenya.png" },
+  { name: "Kenya National Commission on Human Rights (KNCHR)", role: "Partner", logo: "/images/partners/knchr.png", dark: true },
+  { name: "Kenya Private Sector Alliance (KEPSA)", role: "Partner" },
+  { name: "United Nations Development Programme (UNDP)", role: "Funder, ESAP", logo: "/images/partners/undp.svg", tall: true },
+];
+
 export default function Home() {
   return (
     <>
@@ -173,15 +184,22 @@ export default function Home() {
             Usalama works through partnerships — with oversight bodies, government,
             the private sector and civil society across Kenya and East Africa.
           </p>
-          <ul className="badge-list">
-            <li>Geneva Centre for Security Sector Governance (DCAF)<span>Funder &amp; technical partner</span></li>
-            <li>International Code of Conduct Association (ICoCA)<span>CSO member since September 2016</span></li>
-            <li>Saferworld<span>Founding member &amp; programme partner</span></li>
-            <li>National Police Service (NPS)<span>Partner</span></li>
-            <li>Independent Policing Oversight Authority (IPOA)<span>Partner</span></li>
-            <li>Kenya National Commission on Human Rights (KNCHR)<span>Partner</span></li>
-            <li>Kenya Private Sector Alliance (KEPSA)<span>Partner</span></li>
-            <li>United Nations Development Programme (UNDP)<span>Funder, ESAP</span></li>
+          <ul className="logo-grid">
+            {featuredPartners.map((p) => (
+              <li className="logo-card" key={p.name}>
+                <div className={`logo-frame${p.dark ? " logo-dark" : ""}${p.tall ? " logo-tall" : ""}`}>
+                  {p.logo ? (
+                    <img src={p.logo} alt={`${p.name} logo`} loading="lazy" />
+                  ) : (
+                    <span className="logo-fallback-text">{p.name}</span>
+                  )}
+                </div>
+                <div>
+                  <div className="logo-name">{p.name}</div>
+                  <p className="logo-role">{p.role}</p>
+                </div>
+              </li>
+            ))}
           </ul>
           <div className="btn-row" style={{ marginTop: 28 }}>
             <Link href="/partners" className="btn" style={{ border: "1px solid var(--line)" }}>All partners, funders &amp; memberships</Link>

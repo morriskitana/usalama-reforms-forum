@@ -25,11 +25,11 @@ leadership, programmes, publications and contact details.
 
 ## Deliberate non-claims
 
-- **No partner logos yet:** no partner logos were supplied or verified.
-  Partners, funders and members are shown as styled text badges, with a note
-  on the Partners page that logos will be added once confirmed by the Forum.
-  Partners are not presented as donors unless a source explicitly marks them
-  as funders.
+- **Partner logos:** real official logos, taken from the organisations'
+  official websites or Wikimedia Commons (sources in "Partner logos"
+  below). Organisations with no genuine standalone logo are shown as
+  styled text badges — no logo was drawn or recreated. Partners are not
+  presented as donors unless a source explicitly marks them as funders.
 - **No phone number:** the two numbers in public sources conflict, and the
   newer one is printed without a country code. No phone is published.
 - **No social media links:** no verified social-media account for the Forum
@@ -73,6 +73,54 @@ is the only source for the site's facts. Key sources:
 - ICoCA Kenya Mission Report (6 March 2023): https://icoca.ch/2023/03/06/kenya-mission-report/
 - Voluntary Principles 2025 annual report (PDF, submitted 10 April 2026): https://www.voluntaryprinciples.org/wp-content/uploads/2026/07/Usalama-Reformsn-Forum-Annual-Report-2025.pdf
 - Akvo RSR organisation listing: http://rsr.akvo.org/en/organisation/2441/
+
+## Partner logos
+
+The logos on `/partners` and the home page "Working with others" strip are
+the organisations' own official marks, downloaded 8 December 2026 from
+their official websites or Wikimedia Commons (where the file is the
+organisation's genuine logo). Files live in `public/images/partners/`.
+Logos remain the property of their owners.
+
+| Organisation | File | Source |
+|---|---|---|
+| DCAF | `dcaf.png` | https://www.dcaf.ch/sites/default/files/DCAFlogo-2026.png |
+| UK Government (CSSF) | `uk-government.svg` | https://upload.wikimedia.org/wikipedia/en/8/88/UK_Government_logo.svg (from an official gov.uk publication) |
+| UNDP | `undp.svg` | https://upload.wikimedia.org/wikipedia/commons/9/9f/UNDP_logo.svg |
+| Open Society Foundations (OSIEA) | `osiea.svg` | https://upload.wikimedia.org/wikipedia/commons/4/4b/Open_Society_Foundations_Logo.svg |
+| ICoCA | `icoca.png` | https://icoca.ch/wp-content/uploads/2024/05/ICoCA_2022_Full-White-Text@3x-1024x459.png |
+| National Police Service (NPS) | `nps-kenya.png` | http://www.nationalpolice.go.ke/sites/default/files/nps-logo_1_0.png |
+| National Police Service Commission (NPSC) | `npsc-kenya.png` | https://npsc.go.ke/wp-content/uploads/2020/07/npsclogo.png |
+| Independent Policing Oversight Authority (IPOA) | `ipoa-kenya.png` | https://www.ipoa.go.ke/frontAssets/uploads/2020/05/logo-dark.png |
+| Kenya National Commission on Human Rights (KNCHR) | `knchr.png` | https://www.knchr.org/Portals/0/Logo.png |
+| National Crime Research Centre (NCRC) | `ncrc-kenya.png` | https://www.crimeresearch.go.ke/wp-content/uploads/2025/02/UpdatedNCRC_Logo.jpg |
+| Fight for Peace International | `fight-for-peace.png` | https://fightforpeace.net/wp-content/uploads/2026/09/cropped-FFP-New-Logo-No-Background-192x192.png |
+| Embassy of Switzerland in Nairobi | `switzerland.svg` | https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_Switzerland.svg (Swiss federal arms; the FDFA site blocked downloads) |
+| Democracy Without Borders | `democracy-without-borders.svg` | https://www.democracywithoutborders.org/files/dwb_logo.svg |
+| Saferworld | `saferworld.png` | https://graph.facebook.com/Saferworld/picture?width=500&height=500 (official Facebook avatar — the "S" mark only; the full wordmark could not be retrieved, saferworld sites block downloads) |
+| African Private Security Governance Observatory | `psg-observatory.png` | https://www.privatesecurityobservatory.org/media/images/logo/en.png |
+| Africa Coalition for Corporate Accountability (ACCA) | `acca.png` | https://accahumanrights.org/images/logo/accalogo.png |
+| Voluntary Principles Initiative (VPI) | `vpi.png` | https://www.voluntaryprinciples.org/wp-content/themes/voluntaryprinciples2019/img/logo@2x.png |
+| Grassroots Justice Network | `grassroots-justice-network.png` | https://grassrootsjusticenetwork.org/wp-content/uploads/2026/06/navigation-logo-black.png |
+| Ethical Trading Initiative (ETI) | `eti.svg` | https://www.ethicaltrade.org/themes/custom/eti/dist/images/svg/logos/eti/eti-logo.svg |
+
+Display notes: DCAF and ICoCA serve white versions of their marks, so they
+are shown on navy tiles; KNCHR's orange mark is also on a navy tile for
+contrast. UNDP's lockup is vertical, so it gets a taller frame. The
+Observatory logo has a solid green background. ACCA (220px) and Grassroots
+Justice Network (196px) are the only sizes their official sites serve.
+VPI's official logo is greyscale.
+
+Text-badge fallbacks (no genuine standalone logo found — shown as a styled
+text badge, not a drawn logo):
+- DCAF SHRIM — a multi-donor trust fund with no own mark.
+- NPS Internal Affairs Unit — uses the NPS crest; no standalone logo.
+- Commission for the Implementation of the Constitution — defunct (wound up 2015); archived logo unreachable (archive rate-limited).
+- KEPSA — genuine logo exists at kepsa.or.ke but the site blocks downloads (Vercel checkpoint); recoverable later via a browser session.
+- Police Reforms Working Group–Kenya — coalition with no website or logo.
+- Centre for Research and Innovations in East Africa (CRI-EA) — no wordmark on its site.
+- Outstanding Police Service Awards (OPSA) Steering Committee — an awards programme, not an organisation with a brand.
+- Private security providers and industry associations — a generic grouping, not one organisation.
 
 ## Develop
 
