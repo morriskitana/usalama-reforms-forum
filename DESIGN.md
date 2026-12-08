@@ -108,8 +108,8 @@ Body measure for reading copy: 62–68ch. Never set body below 15px.
   sub-pages.
 - **Numbered rows** (`.num-row`): hairline top rule, big Fraunces
   number (01–06) in green-dark, thumb at left (120px, square
-  corners), title + body + "Read more →". Used for programmes
-  (after the feature) and How we work.
+  corners), title + body + "Read more →". Used for How we work
+  on the home page. Programme listings are cards, not rows.
 - **Feature row** (`.feature-row`): 7/5 split — photo left, text
   right, hairline rule above and below. The lead item of a list.
 - **Section eyebrow lockup** (`.section-kicker`): an 8px green bar
