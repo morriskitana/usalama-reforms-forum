@@ -28,13 +28,6 @@ export default function Programmes() {
                 <span className="more">Read more →</span>
               </Link>
             ))}
-          </div>
-          <div className="note-box">
-            <p><strong>How this page was built:</strong> programme details come
-            from public profiles and the Forum&apos;s own reports hosted by
-            ICoCA, DCAF, Saferworld and the Voluntary Principles Initiative. The
-            Forum should confirm which strands are current before a public launch.</p>
-          </div>
         </div>
       </section>
     </>

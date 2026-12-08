@@ -185,15 +185,6 @@ export default function Partners() {
       </section>
       <section className="section">
         <div className="wrap">
-          <div className="note-box">
-            <p><strong>About logos:</strong> the logos below are the
-            organisations&apos; own official marks, taken from their official
-            websites or Wikimedia Commons (sources listed in the site README).
-            A few organisations have no standalone logo — those are shown as
-            text badges with their full name. Logos remain the property of
-            their owners.</p>
-          </div>
-
           <h2>Funders — financial support stated explicitly</h2>
           <ul className="logo-grid">
             {funders.map((org) => (
