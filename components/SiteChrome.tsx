@@ -117,13 +117,38 @@ export function SiteHeader() {
   // toggle it shut again. The first click after a hover-open only
   // confirms it open; the next click closes it.
   const openedByHover = useRef(false);
-  const openByHover = (id: Exclude<MenuId, null>) => {
-    if (openMenu !== id) {
-      setOpenMenu(id);
-      openedByHover.current = true;
+  const hoverTimer = useRef<number | null>(null);
+  const cancelHoverTimer = () => {
+    if (hoverTimer.current !== null) {
+      window.clearTimeout(hoverTimer.current);
+      hoverTimer.current = null;
     }
   };
+  const openByHover = (id: Exclude<MenuId, null>) => {
+    if (openMenu === id) {
+      cancelHoverTimer();
+      openedByHover.current = true;
+      return;
+    }
+    if (!openMenu) {
+      // Nothing open: open instantly.
+      cancelHoverTimer();
+      setOpenMenu(id);
+      openedByHover.current = true;
+      return;
+    }
+    // A menu is already open: wait briefly before switching, so a
+    // diagonal move across the nav row on the way to the open panel
+    // doesn't kill it mid-flight.
+    cancelHoverTimer();
+    hoverTimer.current = window.setTimeout(() => {
+      hoverTimer.current = null;
+      setOpenMenu(id);
+      openedByHover.current = true;
+    }, 120);
+  };
   const toggle = (id: Exclude<MenuId, null>) => {
+    cancelHoverTimer();
     if (openMenu === id && openedByHover.current) {
       openedByHover.current = false;
       return;
@@ -132,6 +157,7 @@ export function SiteHeader() {
     setOpenMenu((cur) => (cur === id ? null : id));
   };
   const closeMenus = () => {
+    cancelHoverTimer();
     openedByHover.current = false;
     setOpenMenu(null);
   };
@@ -174,7 +200,7 @@ export function SiteHeader() {
         </button>
       </div>
       {openMenu === id && id !== "programmes" && (
-        <div className="dropdown" onKeyDown={onPanelKeyDown}>
+        <div className="dropdown" onKeyDown={onPanelKeyDown} onMouseEnter={cancelHoverTimer}>
           {(id === "about" ? aboutLinks : researchLinks).map((l) => (
             <Link href={l.href} key={l.href} className="dropdown-link" onClick={() => setOpenMenu(null)}>
               <span className="menu-icon"><l.Icon className="menu-icon-svg" /></span>
@@ -252,7 +278,7 @@ export function SiteHeader() {
       </div>
 
       {openMenu === "programmes" && (
-        <div className="mega-menu" onKeyDown={onPanelKeyDown}>
+        <div className="mega-menu" onKeyDown={onPanelKeyDown} onMouseEnter={cancelHoverTimer}>
           <div className="wrap mega-inner">
             <div className="mega-grid">
               {programmeLinks.map((l) => (

@@ -324,3 +324,13 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
   the mega menu was broken. (The earlier claim that "clicking inside
   the mega menu counts as an outside-click, desired on navigation
   anyway" was wrong — it killed the navigation.)
+
+## Diagonal moves must not kill the open menu (2026-12-08)
+
+- Hovering a nav item opens its menu instantly when nothing is open,
+  but switching to another menu waits 120ms. A fast diagonal move
+  from the open item toward its panel crosses a neighbouring nav item;
+  without the wait that transit switched menus and the panel the
+  pointer was heading for vanished mid-flight, so the click missed.
+  The pending switch is cancelled when the pointer enters the open
+  panel, leaves the header, scrolls, or uses the chevron.
