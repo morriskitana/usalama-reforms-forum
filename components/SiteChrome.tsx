@@ -33,7 +33,16 @@ export function SiteHeader() {
   const [openMenu, setOpenMenu] = useState<MenuId>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileSection, setMobileSection] = useState<MenuId>(null);
+  const [scrolled, setScrolled] = useState(false);
   const navRef = useRef<HTMLDivElement>(null);
+
+  // Tighten the header (smaller logo, stronger shadow) once the page scrolls.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   // Close on Escape and on clicks outside the nav.
   useEffect(() => {
@@ -118,7 +127,7 @@ export function SiteHeader() {
   );
 
   return (
-    <header className="site-header">
+    <header className={`site-header${scrolled ? " scrolled" : ""}`}>
       <div className="wrap header-inner">
         <Link href="/" className="brand" aria-label="Usalama Reforms Forum — home">
           <img src="/logo.webp" alt="The Usalama Reforms Forum" className="brand-logo" />

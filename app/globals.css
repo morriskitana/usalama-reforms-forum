@@ -207,11 +207,15 @@ h1, h2 { font-family: Georgia, "Times New Roman", serif; }
 /* ---------- Hero slider ---------- */
 .slider { position: relative; overflow: hidden; background: var(--navy); }
 .slide {
-  position: relative; min-height: 560px; display: none;
+  position: absolute; inset: 0; min-height: 560px;
   background-size: cover; background-position: center; color: #fff;
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.7s ease, visibility 0s linear 0.7s;
 }
-.slide.active { display: block; animation: slideIn 0.6s ease; }
-@keyframes slideIn { from { opacity: 0.4; } to { opacity: 1; } }
+.slide.active {
+  position: relative; opacity: 1; visibility: visible;
+  transition: opacity 0.7s ease;
+}
 .slide-inner { padding: 96px 24px 110px; max-width: 820px; }
 .slide h1 { font-size: clamp(34px, 5.4vw, 58px); margin: 0 0 18px; text-shadow: 0 2px 18px rgba(0,0,0,0.35); }
 .slide .lede { font-size: 20px; color: #e6eef4; margin: 0 0 28px; max-width: 680px; text-shadow: 0 1px 12px rgba(0,0,0,0.4); }
@@ -277,7 +281,103 @@ h1, h2 { font-family: Georgia, "Times New Roman", serif; }
   .cta-inner { padding: 48px 24px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .slide.active { animation: none; }
+  .slide, .slide.active { transition: none; }
   .card-link:hover { transform: none; }
   html { scroll-behavior: auto; }
+}
+
+/* ---------- Modern header, menu & motion (Dec 2026) ---------- */
+
+/* Header: slides in on load, tightens and gains a shadow on scroll. */
+.site-header { transition: box-shadow 0.3s ease, background 0.3s ease; animation: headerIn 0.5s ease both; }
+@keyframes headerIn { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: none; } }
+.site-header.scrolled { box-shadow: 0 8px 30px rgba(10,37,64,0.12); }
+.header-inner { transition: padding 0.3s ease; }
+.site-header.scrolled .header-inner { padding: 8px 0; }
+.brand-logo { transition: height 0.3s ease; }
+.site-header.scrolled .brand-logo { height: 56px; }
+
+/* Nav links: green underline draws in on hover; CTA is a pill that lifts. */
+.nav a:not(.cta) { position: relative; }
+.nav a:not(.cta)::after {
+  content: ""; position: absolute; left: 12px; right: 12px; bottom: 3px; height: 2px;
+  background: var(--green); border-radius: 2px;
+  transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease;
+}
+.nav a:not(.cta):hover::after { transform: scaleX(1); }
+.nav-top-link { position: relative; }
+.nav-top-link::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 2px;
+  background: var(--green); border-radius: 2px;
+  transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease;
+}
+.nav-top-link:hover::after { transform: scaleX(1); }
+.nav a.cta { border-radius: 999px; padding: 9px 18px; box-shadow: 0 4px 14px rgba(15,157,106,0.35); transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease; }
+.nav a.cta:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(15,157,106,0.4); }
+.nav a.cta:active { transform: translateY(0) scale(0.98); }
+
+/* Dropdowns & mega menu: fade-and-drop entrance, links stagger in. */
+.dropdown { animation: menuIn 0.22s ease both; transform-origin: top left; }
+.mega-menu { animation: megaIn 0.28s ease both; }
+@keyframes menuIn { from { opacity: 0; transform: translateY(-6px) scale(0.98); } to { opacity: 1; transform: none; } }
+@keyframes megaIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+.dropdown-link, .mega-link { animation: menuItemIn 0.3s ease both; }
+.dropdown-link:nth-child(2), .mega-link:nth-child(2) { animation-delay: 0.04s; }
+.dropdown-link:nth-child(3), .mega-link:nth-child(3) { animation-delay: 0.08s; }
+.dropdown-link:nth-child(4), .mega-link:nth-child(4) { animation-delay: 0.12s; }
+.dropdown-link:nth-child(5), .mega-link:nth-child(5) { animation-delay: 0.16s; }
+.mega-link:nth-child(6) { animation-delay: 0.2s; }
+@keyframes menuItemIn { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+.mega-feature { transition: background 0.2s ease, transform 0.2s ease; }
+.mega-feature:hover { transform: translateY(-2px); }
+
+/* Mobile menu: slides in from the right; submenus fade down. */
+.mobile-menu { animation: mobileIn 0.3s ease both; }
+@keyframes mobileIn { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+.mobile-submenu { animation: menuIn 0.25s ease both; }
+.mobile-link { transition: color 0.15s ease, padding-left 0.15s ease; }
+.mobile-link:hover { color: var(--green-dark); padding-left: 6px; }
+
+/* Hero & page-hero entrance: eyebrow, headline, lede and buttons stagger in. */
+@keyframes heroIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.slide.active .eyebrow { animation: heroIn 0.6s ease both 0.05s; }
+.slide.active h1 { animation: heroIn 0.6s ease both 0.15s; }
+.slide.active .lede { animation: heroIn 0.6s ease both 0.28s; }
+.slide.active .btn-row { animation: heroIn 0.6s ease both 0.4s; }
+.page-hero-inner h1 { animation: heroIn 0.6s ease both 0.05s; }
+.page-hero-inner p { animation: heroIn 0.6s ease both 0.18s; }
+.hero-inner .eyebrow { animation: heroIn 0.6s ease both 0.05s; }
+.hero-inner h1 { animation: heroIn 0.6s ease both 0.15s; }
+.hero-inner p.lede { animation: heroIn 0.6s ease both 0.28s; }
+.hero-inner .btn-row { animation: heroIn 0.6s ease both 0.4s; }
+
+/* Buttons: lift on hover, press on click. */
+.btn { transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(10,37,64,0.18); }
+.btn:active { transform: translateY(0) scale(0.98); }
+
+/* Cards & list rows: "read more" nudges right; rows slide on hover. */
+.card .more { transition: transform 0.2s ease; }
+.card-link:hover .more { transform: translateX(4px); }
+.pub-list li, .news-list li { transition: transform 0.2s ease; }
+.pub-list li:hover, .news-list li:hover { transform: translateX(4px); }
+
+/* Slider controls: dots grow smoothly, arrows lift on hover. */
+.slider-dot { transition: width 0.25s ease, background 0.25s ease; }
+.slider-arrow { transition: background 0.15s ease, transform 0.15s ease; }
+.slider-arrow:hover { transform: scale(1.08); }
+
+/* Scroll reveal (driven by components/Reveal.tsx). */
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.in-view { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header { animation: none; }
+  .dropdown, .mega-menu, .mobile-menu, .mobile-submenu { animation: none; }
+  .dropdown-link, .mega-link { animation: none; }
+  .slide.active .eyebrow, .slide.active h1, .slide.active .lede, .slide.active .btn-row,
+  .page-hero-inner h1, .page-hero-inner p,
+  .hero-inner .eyebrow, .hero-inner h1, .hero-inner p.lede, .hero-inner .btn-row { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .btn:hover, .nav a.cta:hover { transform: none; }
 }
