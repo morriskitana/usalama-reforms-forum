@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EyeIcon, PeopleIcon, ScaleIcon, ShieldIcon } from "../../../components/icons";
 
 export default function CommunitySafetyProgramme() {
   return (
@@ -32,18 +33,22 @@ export default function CommunitySafetyProgramme() {
           </p>
           <div className="grid-2">
             <div className="card">
+              <span className="card-icon"><ScaleIcon className="card-icon-svg" /></span>
               <h3>1. Access to justice</h3>
               <p>Working through court users committees and elders to make justice reachable for communities.</p>
             </div>
             <div className="card">
+              <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
               <h3>2. Access to policing &amp; accountability</h3>
               <p>An accountability team connecting communities with policing services — and a way to challenge them.</p>
             </div>
             <div className="card">
+              <span className="card-icon"><PeopleIcon className="card-icon-svg" /></span>
               <h3>3. Community safety initiatives</h3>
               <p>Youth-based prevention (including out-of-school youth in informal business), school-based prevention (guidance and counselling teachers, student delinquency) and women and gender-based prevention.</p>
             </div>
             <div className="card">
+              <span className="card-icon"><EyeIcon className="card-icon-svg" /></span>
               <h3>4. Crime Observatory — the “crime clock”</h3>
               <p>The chief, children&apos;s officer, Administration Police and Kenya Police sharing data on crime trends.</p>
             </div>

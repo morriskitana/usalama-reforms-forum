@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChartIcon, EyeIcon, PeopleIcon, PickIcon, ScaleIcon, ShieldIcon } from "../../../components/icons";
 
 export default function WhoWeAre() {
   return (
@@ -26,12 +27,21 @@ export default function WhoWeAre() {
             across six strands of work:
           </p>
           <div className="grid-3">
-            <Link href="/programmes/police-reform" className="card card-link"><h3>Police reform &amp; accountability</h3><p>Constitutional input, submissions on policing legislation, and the 2012–2015 programme with Saferworld.</p><span className="more">Read more →</span></Link>
-            <Link href="/programmes/private-security" className="card card-link"><h3>Private security governance</h3><p>Research and advocacy for a regulated private security industry, from the 2019 Baseline Study to the 2022 guide.</p><span className="more">Read more →</span></Link>
-            <Link href="/programmes/community-safety" className="card card-link"><h3>Community safety</h3><p>The Community Safety Model: people-centred policing through Community Safety Forums.</p><span className="more">Read more →</span></Link>
-            <Link href="/programmes/countering-violent-extremism" className="card card-link"><h3>Countering violent extremism</h3><p>The 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience.</p><span className="more">Read more →</span></Link>
-            <Link href="/programmes/extractive-sectors" className="card card-link"><h3>Human rights in extractive sectors</h3><p>Voluntary Principles work with communities, security providers and companies.</p><span className="more">Read more →</span></Link>
-            <Link href="/programmes/crime-research" className="card card-link"><h3>Crime research &amp; surveys</h3><p>Studies of police stations, the state of police reform and organised crime.</p><span className="more">Read more →</span></Link>
+            {[
+              { href: "/programmes/police-reform", title: "Police reform & accountability", body: "Constitutional input, submissions on policing legislation, and the 2012–2015 programme with Saferworld.", Icon: ShieldIcon },
+              { href: "/programmes/private-security", title: "Private security governance", body: "Research and advocacy for a regulated private security industry, from the 2019 Baseline Study to the 2022 guide.", Icon: ScaleIcon },
+              { href: "/programmes/community-safety", title: "Community safety", body: "The Community Safety Model: people-centred policing through Community Safety Forums.", Icon: PeopleIcon },
+              { href: "/programmes/countering-violent-extremism", title: "Countering violent extremism", body: "The 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience.", Icon: EyeIcon },
+              { href: "/programmes/extractive-sectors", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies.", Icon: PickIcon },
+              { href: "/programmes/crime-research", title: "Crime research & surveys", body: "Studies of police stations, the state of police reform and organised crime.", Icon: ChartIcon },
+            ].map((c) => (
+              <Link href={c.href} className="card card-link" key={c.href}>
+                <span className="card-icon"><c.Icon className="card-icon-svg" /></span>
+                <h3>{c.title}</h3>
+                <p>{c.body}</p>
+                <span className="more">Read more →</span>
+              </Link>
+            ))}
           </div>
           <p style={{ marginTop: 32 }}>
             <Link href="/about">← Back to About Usalama</Link> · <Link href="/about/history">Our history →</Link>

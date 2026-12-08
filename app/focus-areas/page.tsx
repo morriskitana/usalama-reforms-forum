@@ -1,14 +1,15 @@
 import Link from "next/link";
+import { ChartIcon, DocumentIcon, EyeIcon, MegaphoneIcon, PeopleIcon, PickIcon, ScaleIcon, ShieldIcon } from "../../components/icons";
 
 const areas = [
-  { href: "/programmes/police-reform", title: "Police reform & accountability", body: "Advocating for police reforms, professionalism and accountability, and for oversight mechanisms that make reform stick." },
-  { href: "/programmes/police-reform", title: "Oversight mechanisms", body: "Working with and alongside oversight institutions — including IPOA, the National Police Service Commission and the Internal Affairs Unit." },
-  { href: "/programmes/private-security", title: "Private security governance", body: "Promoting responsible private security: the ICoCA Code, the Montreux Document and effective implementation of the Private Security Regulation Act, 2016, including a harmonised training curriculum." },
-  { href: "/programmes/community-safety", title: "Community safety", body: "The Community Safety Model: people-centred policing, community policing policies and stronger police–public trust." },
-  { href: "/programmes/crime-research", title: "Crime & violence prevention", body: "Evidence-based research on crime and violence prevention, and on strengthening community safety models and access to justice." },
-  { href: "/programmes/extractive-sectors", title: "Human rights & responsible security", body: "The UN Guiding Principles on Business and Human Rights and the Voluntary Principles on Security and Human Rights — including training and engagement in extractive and high-risk sectors." },
-  { href: "/programmes/police-reform", title: "Policy development", body: "Submissions and advocacy on policing legislation, and policy work to align national frameworks with international human rights standards." },
-  { href: "/programmes/countering-violent-extremism", title: "Countering violent extremism", body: "Community resilience work — including the 2016 pilot in Eastleigh (Nairobi), Garissa town and Kondele (Kisumu) on reducing radicalisation and strengthening institutional engagement." },
+  { href: "/programmes/police-reform", title: "Police reform & accountability", Icon: ShieldIcon, body: "Advocating for police reforms, professionalism and accountability, and for oversight mechanisms that make reform stick." },
+  { href: "/programmes/police-reform", title: "Oversight mechanisms", Icon: EyeIcon, body: "Working with and alongside oversight institutions — including IPOA, the National Police Service Commission and the Internal Affairs Unit." },
+  { href: "/programmes/private-security", title: "Private security governance", Icon: ScaleIcon, body: "Promoting responsible private security: the ICoCA Code, the Montreux Document and effective implementation of the Private Security Regulation Act, 2016, including a harmonised training curriculum." },
+  { href: "/programmes/community-safety", title: "Community safety", Icon: PeopleIcon, body: "The Community Safety Model: people-centred policing, community policing policies and stronger police–public trust." },
+  { href: "/programmes/crime-research", title: "Crime & violence prevention", Icon: ChartIcon, body: "Evidence-based research on crime and violence prevention, and on strengthening community safety models and access to justice." },
+  { href: "/programmes/extractive-sectors", title: "Human rights & responsible security", Icon: PickIcon, body: "The UN Guiding Principles on Business and Human Rights and the Voluntary Principles on Security and Human Rights — including training and engagement in extractive and high-risk sectors." },
+  { href: "/programmes/police-reform", title: "Policy development", Icon: DocumentIcon, body: "Submissions and advocacy on policing legislation, and policy work to align national frameworks with international human rights standards." },
+  { href: "/programmes/countering-violent-extremism", title: "Countering violent extremism", Icon: MegaphoneIcon, body: "Community resilience work — including the 2016 pilot in Eastleigh (Nairobi), Garissa town and Kondele (Kisumu) on reducing radicalisation and strengthening institutional engagement." },
 ];
 
 export default function FocusAreas() {
@@ -25,6 +26,7 @@ export default function FocusAreas() {
           <div className="grid-2">
             {areas.map((a) => (
               <Link href={a.href} className="card card-link" key={a.title}>
+                <span className="card-icon"><a.Icon className="card-icon-svg" /></span>
                 <h3>{a.title}</h3>
                 <p>{a.body}</p>
                 <span className="more">Read more →</span>

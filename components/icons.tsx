@@ -142,3 +142,89 @@ export function PlayIcon({ className }: IconProps) {
     </Base>
   );
 }
+
+export function CompassIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M15.5 8.5l-2 5-5 2 2-5 5-2z" />
+    </Base>
+  );
+}
+
+export function TargetIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="12" r="5" />
+      <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+    </Base>
+  );
+}
+
+export function HeartIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z" />
+    </Base>
+  );
+}
+
+export function DocumentIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M7 3h7l4 4v14H7V3z" />
+      <path d="M14 3v4h4" />
+      <path d="M10 12h5" />
+      <path d="M10 16h5" />
+    </Base>
+  );
+}
+
+export function NewsIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M4 5h13v14H6a2 2 0 01-2-2V5z" />
+      <path d="M17 8h2a1 1 0 011 1v9a2 2 0 01-2 2" />
+      <path d="M8 9h5" />
+      <path d="M8 13h5" />
+    </Base>
+  );
+}
+
+export function ClockIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3.5 2" />
+    </Base>
+  );
+}
+
+export function LayersIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M12 3l9 5-9 5-9-5 9-5z" />
+      <path d="M3 13l9 5 9-5" />
+    </Base>
+  );
+}
+
+export function MegaphoneIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M3 11v3l4 1 2 4h2l-1.5-4" />
+      <path d="M7 11l10-6v12L7 14" />
+      <path d="M20 9a4 4 0 010 6" />
+    </Base>
+  );
+}
+
+export function SlashIcon({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M6 6l12 12" />
+    </Base>
+  );
+}

@@ -1,11 +1,12 @@
 import Link from "next/link";
+import { ClockIcon, CompassIcon, EyeIcon, LayersIcon, PeopleIcon, SlashIcon } from "../../components/icons";
 
 const aboutPages = [
-  { href: "/about/who-we-are", title: "Who we are", desc: "A Nairobi-based public policy and research organisation" },
-  { href: "/about/history", title: "Our history", desc: "From the 2008 coalition to today" },
-  { href: "/about/vision-mission-values", title: "Vision, mission & values", desc: "What guides the Forum's work" },
-  { href: "/about/leadership", title: "Leadership", desc: "National Coordinator and the team" },
-  { href: "/about/what-we-are-not", title: "What we are not", desc: "Clearing up common confusions" },
+  { href: "/about/who-we-are", title: "Who we are", desc: "A Nairobi-based public policy and research organisation", Icon: CompassIcon },
+  { href: "/about/history", title: "Our history", desc: "From the 2008 coalition to today", Icon: ClockIcon },
+  { href: "/about/vision-mission-values", title: "Vision, mission & values", desc: "What guides the Forum's work", Icon: EyeIcon },
+  { href: "/about/leadership", title: "Leadership", desc: "National Coordinator and the team", Icon: PeopleIcon },
+  { href: "/about/what-we-are-not", title: "What we are not", desc: "Clearing up common confusions", Icon: SlashIcon },
 ];
 
 export default function About() {
@@ -31,12 +32,14 @@ export default function About() {
           <div className="grid-3">
             {aboutPages.map((p) => (
               <Link key={p.href} href={p.href} className="card card-link">
+                <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
                 <h3>{p.title}</h3>
                 <p>{p.desc}</p>
                 <span className="more">Read more →</span>
               </Link>
             ))}
             <Link href="/programmes" className="card card-link">
+              <span className="card-icon"><LayersIcon className="card-icon-svg" /></span>
               <h3>Our programmes</h3>
               <p>Six strands of work: police reform, private security, community safety, countering violent extremism, extractive sectors and crime research.</p>
               <span className="more">Explore programmes →</span>

@@ -2,7 +2,11 @@ import Link from "next/link";
 import HeroSlider from "../components/HeroSlider";
 import {
   ChartIcon,
+  CompassIcon,
+  DocumentIcon,
   EyeIcon,
+  LayersIcon,
+  NewsIcon,
   PeopleIcon,
   PickIcon,
   ScaleIcon,
@@ -57,6 +61,7 @@ export default function Home() {
         <div className="wrap">
           <div className="grid-2">
             <div className="card card-feature">
+              <span className="card-icon"><CompassIcon className="card-icon-svg" /></span>
               <h2>Who we are</h2>
               <p>
                 Usalama Reforms Forum is a Nairobi-based public policy and
@@ -71,6 +76,7 @@ export default function Home() {
               </p>
             </div>
             <div className="card card-feature">
+              <span className="card-icon"><LayersIcon className="card-icon-svg" /></span>
               <h2>What we do</h2>
               <p>
                 Research, policy submissions, community safety forums and
@@ -153,22 +159,31 @@ export default function Home() {
           </p>
           <ul className="pub-list">
             <li>
+              <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
+              <div>
               <div className="pub-meta">2025 · Voluntary Principles Initiative</div>
               <h3>Annual Report to the Voluntary Principles on Security and Human Rights Initiative — 2025</h3>
               <p>Community engagement in resource-rich regions, capacity building for security actors, and advocacy on violations from mining sites in western Kenya.</p>
               <p style={{ marginTop: 10 }}><a href="https://www.voluntaryprinciples.org/wp-content/uploads/2026/07/Usalama-Reformsn-Forum-Annual-Report-2025.pdf" target="_blank" rel="noreferrer">Read the report (PDF) →</a></p>
+              </div>
             </li>
             <li>
+              <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
+              <div>
               <div className="pub-meta">March 2022 · Usalama, DCAF &amp; Private Security Governance Observatory</div>
               <h3>Private security governance challenges and the relevance of international norms and best practices: a guide for civil society and media, Kenya</h3>
               <p>A 76-page guide for civil society and media on private security governance, with an accompanying online course.</p>
               <p style={{ marginTop: 10 }}><a href="https://www.privatesecurityobservatory.org/media/pdf/baseline-studies/2022-03-private-security-governance-challenges-kenya.pdf" target="_blank" rel="noreferrer">Read the guide (PDF) →</a></p>
+              </div>
             </li>
             <li>
+              <span className="list-icon"><DocumentIcon className="card-icon-svg" /></span>
+              <div>
               <div className="pub-meta">2019 · Usalama Reforms Forum</div>
               <h3>Baseline Study on the Private Security Industry in Kenya</h3>
               <p>Challenges and implementation of the new regulatory framework — launched 15 May 2019 at Ngong Hills Hotel, Nairobi.</p>
               <p style={{ marginTop: 10 }}><a href="https://www.privatesecurityobservatory.org/media/legacy/Baseline%20Study_Kenya.pdf" target="_blank" rel="noreferrer">Read the study (PDF) →</a></p>
+              </div>
             </li>
           </ul>
           <div className="btn-row" style={{ marginTop: 28 }}>
@@ -216,21 +231,30 @@ export default function Home() {
           </p>
           <ul className="news-list">
             <li>
+              <span className="list-icon"><NewsIcon className="card-icon-svg" /></span>
+              <div>
               <div className="news-meta">10 September 2026 · Police Reforms Working Group–Kenya</div>
               <h3>Statement on forced business shutdowns for non-Kenyans</h3>
               <p>Usalama Reforms Forum is listed among the member organisations of the Police Reforms Working Group–Kenya in this press statement.</p>
               <p style={{ marginTop: 10 }}><a href="https://defenderscoalition.org/press/enforcing-forced-business-shutdowns-for-non-kenyans-without-clear-statutory-backing-or-transitional-guidelines-poses-severe-risks/" target="_blank" rel="noreferrer">Read the statement →</a></p>
+              </div>
             </li>
             <li>
+              <span className="list-icon"><NewsIcon className="card-icon-svg" /></span>
+              <div>
               <div className="news-meta">February 2025 · The Standard</div>
               <h3>Kenyan officer killed in Haiti as mission faces huge challenges</h3>
               <p>Caleb Wanga of Usalama Reforms Forum is quoted on the challenges of the Haiti mission, beyond legal and logistical issues.</p>
+              </div>
             </li>
             <li>
+              <span className="list-icon"><NewsIcon className="card-icon-svg" /></span>
+              <div>
               <div className="news-meta">13 September 2024 · The Standard</div>
               <h3>LSK vows to explore legal options if Masengeli defies court&apos;s jail order</h3>
               <p>Usalama Executive Director Caleb Wanga is quoted in coverage of the Masengeli court-order case.</p>
               <p style={{ marginTop: 10 }}><a href="https://www.standardmedia.co.ke/national/article/2001502724/lsk-vows-to-explore-legal-options-if-masengeli-defies-courts-jail-order" target="_blank" rel="noreferrer">Read the article →</a></p>
+              </div>
             </li>
           </ul>
           <div className="btn-row" style={{ marginTop: 28 }}>
