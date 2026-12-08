@@ -2,12 +2,12 @@ import Link from "next/link";
 import { ChartIcon, EyeIcon, PeopleIcon, PickIcon, ScaleIcon, ShieldIcon } from "../../components/icons";
 
 const strands = [
-  { href: "/programmes/police-reform", title: "Police reform & accountability", body: "The Forum's founding work: constitutional input, submissions on policing legislation, the 2012–2015 Saferworld programme, and monitoring of police recruitment and police stations.", Icon: ShieldIcon },
-  { href: "/programmes/private-security", title: "Private security governance", body: "Engagement since 2010, the Private Security Regulation Act 2016, the 2019 Baseline Study, training, regional mapping and the 2022 civil society guide.", Icon: ScaleIcon },
-  { href: "/programmes/community-safety", title: "Community safety", body: "The Community Safety Model — people-centred policing through Community Safety Forums, safety audits and a Crime Observatory.", Icon: PeopleIcon },
-  { href: "/programmes/countering-violent-extremism", title: "Countering violent extremism", body: "A 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience and an early-warning platform.", Icon: EyeIcon },
-  { href: "/programmes/extractive-sectors", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies in western Kenya, the coast and Migori County.", Icon: PickIcon },
-  { href: "/programmes/crime-research", title: "Crime research & surveys", body: "Studies of police stations, the state of police reform, organised crime, and community perceptions of safety.", Icon: ChartIcon },
+  { href: "/programmes/police-reform", image: "/images/programmes/police-reform.webp", title: "Police reform & accountability", body: "The Forum's founding work: constitutional input, submissions on policing legislation, the 2012–2015 Saferworld programme, and monitoring of police recruitment and police stations.", Icon: ShieldIcon },
+  { href: "/programmes/private-security", image: "/images/slide-2.jpg", title: "Private security governance", body: "Engagement since 2010, the Private Security Regulation Act 2016, the 2019 Baseline Study, training, regional mapping and the 2022 civil society guide.", Icon: ScaleIcon },
+  { href: "/programmes/community-safety", image: "/images/slide-1.jpg", title: "Community safety", body: "The Community Safety Model — people-centred policing through Community Safety Forums, safety audits and a Crime Observatory.", Icon: PeopleIcon },
+  { href: "/programmes/countering-violent-extremism", image: "/images/programmes/countering-violent-extremism.webp", title: "Countering violent extremism", body: "A 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience and an early-warning platform.", Icon: EyeIcon },
+  { href: "/programmes/extractive-sectors", image: "/images/slide-3.jpg", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies in western Kenya, the coast and Migori County.", Icon: PickIcon },
+  { href: "/programmes/crime-research", image: "/images/programmes/crime-research.webp", title: "Crime research & surveys", body: "Studies of police stations, the state of police reform, organised crime, and community perceptions of safety.", Icon: ChartIcon },
 ];
 
 export default function Programmes() {
@@ -23,11 +23,14 @@ export default function Programmes() {
         <div className="wrap">
           <div className="grid-2">
             {strands.map((s) => (
-              <Link href={s.href} className="card card-link" key={s.href}>
-                <span className="card-icon"><s.Icon className="card-icon-svg" /></span>
-                <h3>{s.title}</h3>
-                <p>{s.body}</p>
-                <span className="more">Read more →</span>
+              <Link href={s.href} className="card card-link card-media" key={s.href}>
+                <span className="card-media-img"><img src={s.image} alt="" loading="lazy" /></span>
+                <span className="card-body">
+                  <span className="card-icon"><s.Icon className="card-icon-svg" /></span>
+                  <h3>{s.title}</h3>
+                  <p>{s.body}</p>
+                  <span className="more">Read more →</span>
+                </span>
               </Link>
             ))}
           </div>
