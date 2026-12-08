@@ -28,6 +28,7 @@ export default function Programmes() {
                 <span className="more">Read more →</span>
               </Link>
             ))}
+          </div>
         </div>
       </section>
     </>
