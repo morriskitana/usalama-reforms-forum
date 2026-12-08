@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   title: "Usalama Reforms Forum — Democratic policing for Kenya",
   description:
     "Usalama Reforms Forum is a Kenyan public policy and research organisation working on security sector governance and reform, police accountability, private security governance and community safety.",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
