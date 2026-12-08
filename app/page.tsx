@@ -109,31 +109,19 @@ export default function Home() {
           <p className="section-intro">
             Built over more than fifteen years — from constitutional
             submissions to community safety forums and research that feeds
-            policy. The founding strand leads; the rest follow in number.
+            policy.
           </p>
-          <div className="feature-row">
-            <img src={programmes[0].image} alt="" loading="lazy" />
-            <div>
-              <span className="card-icon"><ShieldIcon className="card-icon-svg" /></span>
-              <h3><Link href={programmes[0].href}>{programmes[0].title}</Link></h3>
-              <p>{programmes[0].body}</p>
-              <p style={{ marginTop: 12 }}>
-                <Link href={programmes[0].href} className="more">Read more →</Link>
-              </p>
-            </div>
-          </div>
-          <div>
-            {programmes.slice(1).map((p, i) => (
-              <div className="num-row" key={p.href}>
-                <span className="num-row-num">0{i + 1}</span>
-                <img className="num-row-thumb" src={p.image} alt="" loading="lazy" />
-                <div>
+          <div className="card-grid">
+            {programmes.map((p) => (
+              <Link href={p.href} className="card card-link card-media" key={p.href}>
+                <span className="card-media-img"><img src={p.image} alt="" loading="lazy" /></span>
+                <span className="card-body">
                   <span className="card-icon"><p.Icon className="card-icon-svg" /></span>
-                  <h3><Link href={p.href}>{p.title}</Link></h3>
+                  <h3>{p.title}</h3>
                   <p>{p.body}</p>
-                  <Link href={p.href} className="more">Read more →</Link>
-                </div>
-              </div>
+                  <span className="more">Read more →</span>
+                </span>
+              </Link>
             ))}
           </div>
         </div>
