@@ -15,10 +15,7 @@ export default function Leadership() {
         <div className="wrap">
           <p>
             <strong>Caleb Wanga — National Coordinator.</strong> That is the
-            title the organisation itself uses. He signed the Forum&apos;s most
-            recent public report, the Voluntary Principles annual report for
-            2025, submitted on 10 April 2026. He was also listed as National
-            Coordinator for a speaker event on 11 April 2026.
+            title the organisation itself uses.
           </p>
           <p>
             Wanga is also founder and Secretary of Democracy Without Borders–Kenya.
