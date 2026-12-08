@@ -96,7 +96,16 @@ Body measure for reading copy: 62–68ch. Never set body below 15px.
 - **Cards**: 1px hairline border, radius 2px, paper background.
   No shadow on hover — border turns green instead. Cards are for
   genuinely discrete objects only (destinations with a photo);
-  rows of text are numbered rows, not cards.
+  rows of text are numbered rows, not cards. Card grids: `.card-grid`
+  (3 columns) and `.grid-2` (2 columns). Listing pages (Programmes,
+  Focus areas, About, Who we are, Vision/Mission/Values, Community
+  safety) keep card layouts; the home page keeps numbered rows for
+  programmes and How we work.
+- **Detail-page hero** (`.page-hero--media`): the page heading sits
+  on a banner image (the page's own representative photo) under a
+  navy gradient (97% → 62% left to right) so the white heading stays
+  legible. Used on all six programme detail pages and the five About
+  sub-pages.
 - **Numbered rows** (`.num-row`): hairline top rule, big Fraunces
   number (01–06) in green-dark, thumb at left (120px, square
   corners), title + body + "Read more →". Used for programmes

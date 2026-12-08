@@ -4,7 +4,7 @@ import { ChartIcon, EyeIcon, PeopleIcon, PickIcon, ScaleIcon, ShieldIcon } from 
 export default function WhoWeAre() {
   return (
     <>
-      <section className="page-hero">
+      <section className="page-hero page-hero--media" style={{ backgroundImage: "linear-gradient(90deg, rgba(10,37,64,0.97) 0%, rgba(10,37,64,0.88) 60%, rgba(10,37,64,0.62) 100%), url(/images/kenya/nairobi-skyline.jpg)" }}>
         <div className="wrap page-hero-inner">
           <div className="section-kicker"><span>About · Who we are</span></div>
           <h1>Who we are</h1>
@@ -27,7 +27,7 @@ export default function WhoWeAre() {
             Research, policy submissions, community safety forums and advocacy
             across six strands of work:
           </p>
-          <div>
+          <div className="card-grid">
             {[
               { href: "/programmes/police-reform", image: "/images/programmes/police-reform.webp", title: "Police reform & accountability", body: "Constitutional input, submissions on policing legislation, and the 2012–2015 programme with Saferworld.", Icon: ShieldIcon },
               { href: "/programmes/private-security", image: "/images/real/guard-gate.jpg", title: "Private security governance", body: "Research and advocacy for a regulated private security industry, from the 2019 Baseline Study to the 2022 guide.", Icon: ScaleIcon },
@@ -35,17 +35,16 @@ export default function WhoWeAre() {
               { href: "/programmes/countering-violent-extremism", image: "/images/programmes/countering-violent-extremism.webp", title: "Countering violent extremism", body: "The 2016 pilot in Eastleigh, Garissa town and Kondele, building community resilience.", Icon: EyeIcon },
               { href: "/programmes/extractive-sectors", image: "/images/slide-3.jpg", title: "Human rights in extractive sectors", body: "Voluntary Principles work with communities, security providers and companies.", Icon: PickIcon },
               { href: "/programmes/crime-research", image: "/images/programmes/crime-research.webp", title: "Crime research & surveys", body: "Studies of police stations, the state of police reform and organised crime.", Icon: ChartIcon },
-            ].map((c, i) => (
-              <div className="num-row" key={c.href}>
-                <span className="num-row-num">0{i + 1}</span>
-                <img className="num-row-thumb" src={c.image} alt="" loading="lazy" />
-                <div>
+            ].map((c) => (
+              <Link href={c.href} className="card card-link card-media" key={c.href}>
+                <span className="card-media-img"><img src={c.image} alt="" loading="lazy" /></span>
+                <span className="card-body">
                   <span className="card-icon"><c.Icon className="card-icon-svg" /></span>
-                  <h3><Link href={c.href}>{c.title}</Link></h3>
+                  <h3>{c.title}</h3>
                   <p>{c.body}</p>
-                  <Link href={c.href} className="more">Read more →</Link>
-                </div>
-              </div>
+                  <span className="more">Read more →</span>
+                </span>
+              </Link>
             ))}
           </div>
           <p style={{ marginTop: 32 }}>

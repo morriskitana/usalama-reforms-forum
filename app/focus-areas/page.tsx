@@ -24,18 +24,17 @@ export default function FocusAreas() {
       </section>
       <section className="section">
         <div className="wrap">
-          <div>
-            {areas.map((a, i) => (
-              <div className="num-row" key={a.title}>
-                <span className="num-row-num">0{i + 1}</span>
-                <img className="num-row-thumb" src={a.image} alt="" loading="lazy" />
-                <div>
+          <div className="grid-2">
+            {areas.map((a) => (
+              <Link href={a.href} className="card card-link card-media" key={a.title}>
+                <span className="card-media-img"><img src={a.image} alt="" loading="lazy" /></span>
+                <span className="card-body">
                   <span className="card-icon"><a.Icon className="card-icon-svg" /></span>
-                  <h3><Link href={a.href}>{a.title}</Link></h3>
+                  <h3>{a.title}</h3>
                   <p>{a.body}</p>
-                  <Link href={a.href} className="more">Read more →</Link>
-                </div>
-              </div>
+                  <span className="more">Read more →</span>
+                </span>
+              </Link>
             ))}
           </div>
           <h2 style={{ marginTop: 48 }}>International frameworks we work with</h2>

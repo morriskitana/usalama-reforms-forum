@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function CVE() {
   return (
     <>
-      <section className="page-hero">
+      <section className="page-hero page-hero--media" style={{ backgroundImage: "linear-gradient(90deg, rgba(10,37,64,0.97) 0%, rgba(10,37,64,0.88) 60%, rgba(10,37,64,0.62) 100%), url(/images/programmes/countering-violent-extremism.webp)" }}>
         <div className="wrap page-hero-inner">
           <Link href="/programmes" className="back-link" style={{ color: "#8fe3bd" }}>← All programmes</Link>
           <div className="section-kicker"><span>Programmes · 04</span></div>
