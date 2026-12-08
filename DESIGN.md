@@ -289,3 +289,15 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
 - Contact CTA keeps white text when it is the active page
   (`.nav a.cta.active`); the generic active green-dark colour made
   the label unreadable on the green button.
+
+## Chevron fix, corrected (2026-12-08)
+
+- The first attempt (43f3be2) only landed the toggle half: the two
+  nav-item `onMouseEnter` handlers still called `setOpenMenu`
+  directly, so `openedByHover` was never set and the click still
+  toggled a hover-opened menu shut. The live check caught it.
+  Fixed properly here: both handlers call `openByHover`, which sets
+  the ref. No `onMouseLeave` on the header — it would close the mega
+  menu the moment the mouse crosses the header's bottom edge into it
+  (the menu hangs below the header box), so menus close via Escape,
+  outside click, link click, or the chevron.

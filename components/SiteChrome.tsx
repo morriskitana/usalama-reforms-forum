@@ -146,7 +146,7 @@ export function SiteHeader() {
   const menuButton = (id: Exclude<MenuId, null>, label: string, href: string, active: boolean, Icon: NavIcon) => (
     <div
       className="nav-item"
-      onMouseEnter={() => setOpenMenu(id)}
+      onMouseEnter={() => openByHover(id)}
     >
       <div className="nav-top">
         <Link href={href} className={`nav-top-link${active ? " active" : ""}`} onClick={() => setOpenMenu(null)}>
@@ -201,7 +201,7 @@ export function SiteHeader() {
 
             <div
               className="nav-item"
-              onMouseEnter={() => setOpenMenu("programmes")}
+              onMouseEnter={() => openByHover("programmes")}
                     >
               <div className="nav-top">
                 <Link href="/programmes" className={`nav-top-link${section === "programmes" ? " active" : ""}`} onClick={() => setOpenMenu(null)}>
