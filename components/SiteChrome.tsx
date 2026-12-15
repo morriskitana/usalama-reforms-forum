@@ -417,6 +417,12 @@ export function SiteFooter() {
             security sector governance and reform in Kenya and East Africa.
           </p>
           <p>Nairobi, Kenya · <a href="mailto:info@usalamaforum.org">info@usalamaforum.org</a></p>
+          <p className="footer-social">
+            <span>Follow us</span>
+            <a href="https://www.facebook.com/usalamaReforms" target="_blank" rel="noreferrer">Facebook</a>
+            <a href="https://x.com/usalamaforum" target="_blank" rel="noreferrer">X</a>
+            <a href="https://www.youtube.com/@usalamaforum" target="_blank" rel="noreferrer">YouTube</a>
+          </p>
         </div>
         <div>
           <h4>Explore</h4>

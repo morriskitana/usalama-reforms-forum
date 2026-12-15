@@ -349,3 +349,12 @@ numbered 1.–4.). Partner logo cards stay white; ruled lists
   for fixed descendants — so `bottom: 0` resolved against the header,
   not the viewport. `headerIn` is now opacity-only, so the header
   never retains a transform.
+
+## Footer social links (2026-12-15)
+
+- The footer brand column carries a "Follow us" row linking the
+  Forum's confirmed accounts: Facebook (facebook.com/usalamaReforms),
+  X (@usalamaforum) and YouTube (@usalamaforum). TikTok and LinkedIn
+  do not exist yet — add them to the same row once created and
+  confirmed, never before. Note the Facebook username is
+  "usalamaReforms", not "usalamaforum" like X/YouTube.
