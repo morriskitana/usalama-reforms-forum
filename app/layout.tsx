@@ -20,8 +20,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <SiteHeader />
         <Reveal />
-        <main>{children}</main>
-        <SocialEveryPage />
+        <main><SocialEveryPage>{children}</SocialEveryPage></main>
         <SiteFooter />
       </body>
     </html>

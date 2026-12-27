@@ -21,9 +21,9 @@ export default function SocialSideRail() {
           </div>
           <iframe
             title="Usalama Reforms Forum Facebook timeline"
-            src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FusalamaReforms&tabs=timeline&width=340&height=520&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"
+            src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FusalamaReforms&tabs=timeline&width=340&height=430&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"
             width="340"
-            height="520"
+            height="430"
             loading="lazy"
             scrolling="no"
             frameBorder="0"
