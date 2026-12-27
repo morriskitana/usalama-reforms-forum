@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteFooter, SiteHeader } from "../components/SiteChrome";
 import Reveal from "../components/Reveal";
+import SocialEveryPage from "../components/SocialEveryPage";
 
 export const metadata: Metadata = {
   title: "Usalama Reforms Forum — Democratic policing for Kenya",
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <Reveal />
         <main>{children}</main>
+        <SocialEveryPage />
         <SiteFooter />
       </body>
     </html>

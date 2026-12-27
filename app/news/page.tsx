@@ -1,4 +1,3 @@
-import SocialSideRail from "../../components/SocialSideRail";
 
 const items: {
   date: string;
@@ -86,8 +85,6 @@ export default function News() {
       </section>
       <section className="section">
         <div className="wrap">
-          <div className="social-layout">
-            <div className="social-main">
           <p className="section-intro">This page collects public mentions of the Forum in the press and in coalition statements. It is not the Forum&apos;s own blog — the Forum can supply its own news and announcements for this page.</p>
           <article className="card card-media news-feature">
             <span className="card-media-img"><img src={featured.image} alt={featured.imageAlt} /></span>
@@ -115,9 +112,6 @@ export default function News() {
                 </span>
               </article>
             ))}
-          </div>
-            </div>
-            <SocialSideRail />
           </div>
         </div>
       </section>
