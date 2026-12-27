@@ -1,5 +1,6 @@
 import Link from "next/link";
 import HeroSlider from "../components/HeroSlider";
+import SocialSideRail from "../components/SocialSideRail";
 import StatCounter from "../components/StatCounter";
 import {
   ChartIcon,
@@ -254,6 +255,8 @@ export default function Home() {
             Public mentions of the Forum — press commentary and coalition
             statements, not the Forum&apos;s own blog. <Link href="/news">All updates →</Link>
           </p>
+          <div className="social-layout">
+            <div className="social-main">
           <ul className="news-list">
             <li>
               <span className="list-icon"><NewsIcon className="card-icon-svg" /></span>
@@ -285,6 +288,9 @@ export default function Home() {
           <div className="btn-row" style={{ marginTop: 28 }}>
             <Link href="/news" className="btn btn-primary">All updates</Link>
             <Link href="/contact" className="btn" style={{ border: "1px solid var(--line)" }}>Get in touch</Link>
+          </div>
+            </div>
+            <SocialSideRail />
           </div>
         </div>
       </section>

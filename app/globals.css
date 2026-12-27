@@ -210,6 +210,35 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .news-feature h3 { font-family: "Fraunces", Georgia, serif; font-size: 26px; line-height: 1.25; }
 .card-date { color: var(--green-dark); font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 10px; }
 .news-badge { display: inline-block; align-self: flex-start; background: var(--green); color: var(--paper-text); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; padding: 4px 10px; border-radius: 2px; margin-bottom: 12px; }
+/* Live social embeds side rail */
+.social-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 32px; align-items: start; }
+.social-main { min-width: 0; }
+.social-rail { position: sticky; top: 150px; display: grid; gap: 18px; }
+.social-rail-head { border-top: 2px solid var(--navy); padding-top: 14px; }
+.social-rail-head span { color: var(--green-dark); font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.social-rail-head h3 { margin: 4px 0 0; color: var(--navy); font-size: 24px; }
+.social-embed { border: 1px solid var(--line); border-radius: 2px; background: var(--paper); overflow: hidden; }
+.social-embed-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.social-embed-head strong { color: var(--navy); }
+.social-embed-head a, .social-fallback a { color: var(--green-dark); font-weight: 700; }
+.social-embed iframe { display: block; width: 100%; max-width: 100%; border: 0; background: transparent; position: relative; z-index: 1; }
+.social-frame-wrap { position: relative; min-height: 520px; background: var(--paper); }
+.social-frame-fallback { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 28px; text-align: center; color: var(--muted); }
+.social-frame-fallback img { width: 150px; max-width: 70%; height: auto; }
+.social-frame-fallback strong { color: var(--navy); }
+.social-x-fallback { display: grid; place-content: center; min-height: 480px; padding: 28px; text-align: center; color: var(--navy); font-weight: 700; text-decoration: none; }
+.social-x-wrap { min-height: 520px; padding: 8px 10px 0; }
+.social-x-wrap iframe { width: 100% !important; }
+.social-fallback { margin: 0; padding: 10px 14px 14px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
+@media (max-width: 1020px) {
+  .social-layout { grid-template-columns: 1fr; }
+  .social-rail { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .social-rail-head { grid-column: 1 / -1; }
+}
+@media (max-width: 700px) {
+  .social-rail { grid-template-columns: 1fr; }
+  .social-x-wrap { min-height: 460px; }
+}
 /* Research library */
 .research-spotlight { margin-bottom: 20px; }
 @media (max-width: 820px) {
