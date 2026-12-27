@@ -12,25 +12,26 @@ export default function SocialSideRail() {
   const xRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const loadX = () => window.twttr?.widgets?.load?.(xRef.current ?? undefined);
+    const loadX = () => { window.twttr?.widgets?.load?.(); window.twttr?.widgets?.load?.(xRef.current ?? undefined); };
     if (window.twttr?.widgets) {
       loadX();
       return;
     }
     const existing = document.querySelector<HTMLScriptElement>(
-      'script[src="https://platform.twitter.com/widgets.js"]'
+      'script[src="https://platform.x.com/widgets.js"]'
     );
     if (existing) {
       existing.addEventListener("load", loadX, { once: true });
       return () => existing.removeEventListener("load", loadX);
     }
+    const timers = [500, 1500, 3000].map((ms) => window.setTimeout(loadX, ms));
     const script = document.createElement("script");
-    script.src = "https://platform.twitter.com/widgets.js";
+    script.src = "https://platform.x.com/widgets.js";
     script.async = true;
     script.charset = "utf-8";
     script.addEventListener("load", loadX, { once: true });
     document.body.appendChild(script);
-    return () => script.removeEventListener("load", loadX);
+    return () => { timers.forEach((t) => window.clearTimeout(t)); script.removeEventListener("load", loadX); };
   }, []);
 
   return (
@@ -86,7 +87,9 @@ export default function SocialSideRail() {
             data-height="520"
             data-theme="light"
             data-chrome="noheader nofooter noborders transparent"
-            href="https://twitter.com/usalamaforum?ref_src=twsrc%5Etfw"
+            data-dnt="true"
+            data-tweet-limit="5"
+            href="https://x.com/usalamaforum?ref_src=twsrc%5Etfw"
           >
             Posts by @usalamaforum
           </a>
