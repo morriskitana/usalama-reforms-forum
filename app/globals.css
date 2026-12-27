@@ -226,9 +226,17 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .social-frame-fallback { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 28px; text-align: center; color: var(--muted); }
 .social-frame-fallback img { width: 150px; max-width: 70%; height: auto; }
 .social-frame-fallback strong { color: var(--navy); }
-.social-x-fallback { display: grid; place-content: center; min-height: 480px; padding: 28px; text-align: center; color: var(--navy); font-weight: 700; text-decoration: none; }
-.social-x-wrap { min-height: 520px; padding: 8px 10px 0; }
-.social-x-wrap iframe { width: 100% !important; }
+.social-x-card { background: var(--paper); }
+.social-x-cover { display: block; width: 100%; height: 150px; object-fit: cover; }
+.social-x-body { display: grid; gap: 8px; padding: 18px; }
+.social-x-logo { width: 150px; max-width: 70%; height: auto; }
+.social-x-body strong { color: var(--navy); font-size: 20px; line-height: 1.2; }
+.social-x-handle { color: var(--muted); font-weight: 700; }
+.social-x-body p { margin: 0; color: var(--ink); line-height: 1.55; }
+.social-x-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 6px; }
+.social-x-tags span { border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; color: var(--navy); font-size: 13px; font-weight: 700; background: var(--panel); }
+.social-x-button { display: block; padding: 13px 16px; border-radius: 2px; background: var(--navy); color: #fff; font-weight: 800; text-align: center; text-decoration: none; }
+.social-x-button:hover { background: var(--green-dark); }
 .social-fallback { margin: 0; padding: 10px 14px 14px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
 @media (max-width: 1020px) {
   .social-layout { grid-template-columns: 1fr; }
@@ -237,7 +245,6 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 }
 @media (max-width: 700px) {
   .social-rail { grid-template-columns: 1fr; }
-  .social-x-wrap { min-height: 460px; }
 }
 /* Research library */
 .research-spotlight { margin-bottom: 20px; }
